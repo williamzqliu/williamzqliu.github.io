@@ -1362,6 +1362,76 @@ const facts = [
     }
   }
 
+  /* The ends of the rail fade out, so a card cut by the edge reads as the
+     next one along rather than as a crop. Only on a side that still has cards
+     past it: at the start the first card stands whole, and at the end so does
+     the last. The script sets the two attributes from the scroll position.
+
+     A mask, so it is real transparency over whatever is behind the rail. The
+     widths are registered so the fade can ease in as the rail leaves an end
+     instead of switching on. A mask also clips anything painted outside the
+     rail's box, which includes its focus ring, so the fade steps aside while
+     the rail has keyboard focus. */
+  @property --rail-fade-l {
+    syntax: '<length>';
+    inherits: false;
+    initial-value: 0px;
+  }
+
+  @property --rail-fade-r {
+    syntax: '<length>';
+    inherits: false;
+    initial-value: 0px;
+  }
+
+  .card-rail {
+    --rail-fade: var(--sp-64);
+    --rail-fade-l: 0px;
+    --rail-fade-r: 0px;
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent 0,
+      #000 var(--rail-fade-l),
+      #000 calc(100% - var(--rail-fade-r)),
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      to right,
+      transparent 0,
+      #000 var(--rail-fade-l),
+      #000 calc(100% - var(--rail-fade-r)),
+      transparent 100%
+    );
+    transition:
+      --rail-fade-l var(--dur-base) var(--ease-out),
+      --rail-fade-r var(--dur-base) var(--ease-out);
+  }
+
+  .card-rail[data-more-left] {
+    --rail-fade-l: var(--rail-fade);
+  }
+
+  .card-rail[data-more-right] {
+    --rail-fade-r: var(--rail-fade);
+  }
+
+  .card-rail:focus-visible {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  @media (min-width: 1024px) {
+    .card-rail {
+      --rail-fade: var(--sp-96);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .card-rail {
+      transition: none;
+    }
+  }
+
   .card-rail::-webkit-scrollbar {
     display: none;
   }
@@ -3375,8 +3445,11 @@ const facts = [
     const MIN_THUMB = 48;
 
     const measure = () => {
-      if (!bar || !thumb) return;
       const travel = rail.scrollWidth - rail.clientWidth;
+      // Which ends still have cards past them, for the fades in the styles.
+      rail.toggleAttribute('data-more-left', travel >= 2 && rail.scrollLeft > 1);
+      rail.toggleAttribute('data-more-right', travel >= 2 && rail.scrollLeft < travel - 1);
+      if (!bar || !thumb) return;
       bar.hidden = travel < 2;
       if (bar.hidden) return;
       const track = bar.clientWidth;
