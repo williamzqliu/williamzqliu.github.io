@@ -13,7 +13,14 @@ draft: false
 stack:
   - Figma
   - Adobe Photoshop
-links: {}
+# The one-page summary board of the whole system, from the mark and palette to
+# the applications, the booklet and three strategic ideas. A poster in kind,
+# but named for what it is. The file's own title is set to the project, not the
+# Figma export name.
+links:
+  poster:
+    href: /media/suzhou-classical-gardens/visual-summary.pdf
+    label: Visual Summary
 cover:
   # The photo mockup of the site sign, at its own 3:2. The head's 2.1:1
   # banner would cut the roofs or the bases off the panels.
