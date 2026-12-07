@@ -16,9 +16,9 @@ stack:
   - pandas
   - Dimensions
 links:
-  paper:
-    href: "https://arxiv.org/abs/2609.01432"
-    label: "Preprint"
+  # The published EMNLP 2026 paper through its DOI, which replaced the arXiv
+  # preprint once the proceedings were out; the kind's own label reads Paper.
+  paper: "https://doi.org/10.18653/2026.emnlp-main.725"
   code: "https://github.com/liu-yi-xuan/llm_citation_intent/"
 cover:
   wide: "/media/citing-less-critically/cover-wide.webp"
