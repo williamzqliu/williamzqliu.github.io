@@ -13,6 +13,9 @@ stack:
   - SVG
 links:
   demo: https://nu-center-for-design.github.io/CPL_AI_Ethics_Network/
+  # The team's CHR 2027 paper, which presents the tool. The DOI, not the
+  # anthology page, so the link outlives a change of host.
+  paper: https://doi.org/10.63744/JHddObHIwmVe
   # NOT for CODE_LINKS_ENABLED. The repository belongs to the centre and is
   # private, so this URL 404s for anyone signed out. It stays as the record of
   # where the work lives; the demo above is the public artifact.
@@ -28,7 +31,7 @@ quickFacts:
   - label: "Role"
     value: "Visualization design, interaction specification, and implementation"
   - label: "Outcome"
-    value: "Deployed research tool featured in the team’s manuscript draft"
+    value: "Deployed research tool presented in a CHR 2027 paper"
 credits:
   skills:
     - Network visualization
@@ -335,8 +338,8 @@ styles, serializes it, and downloads it named after the current view.
 
 ## Research use and remaining limits
 
-The tool is deployed, and the team’s manuscript draft, which is not yet published,
-introduces it in its own section with examples of exploring the network.
+The tool is deployed and is presented in the team’s paper at CHR 2027, which introduces
+it in its own section with examples of exploring the network.
 
 Search and tracing connections back to individual papers remain unfinished; the tracing
 needs a mapping from papers to keywords that the dataset does not include. No independent study outside the project team has yet assessed how
