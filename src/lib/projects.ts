@@ -194,6 +194,9 @@ const MAIN_ORDER = [
   'ai-ethics-network',
   'ripples-into-silence',
   'tod-boston',
+  // Moved up from the archive with its visual storytelling rewrite. Once
+  // Games for Life has its case study, it goes ahead of this one.
+  'suzhou-classical-gardens',
   // Coming soon, after the last of the 2026 projects.
   'games-for-life',
   'whats-going-on-in-there',
@@ -203,7 +206,6 @@ const MAIN_ORDER = [
 
 // Newest first, except where two pairs are swapped by hand.
 const ARCHIVE_ORDER = [
-  'suzhou-classical-gardens',
   'not-always-more-for-more',
   'dont-skip-this-major',
   'dui-invisible-bill',
