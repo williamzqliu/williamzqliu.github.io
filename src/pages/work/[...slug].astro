@@ -1210,6 +1210,78 @@ const facts = [
     margin-top: 0;
   }
 
+  /* Before and after in one frame. Two pictures of the same size stacked in
+     one grid cell; the second (after) shows only to the right of the divider,
+     at `--compare-at`. A range input covers the frame: it is what the keyboard
+     and a screen reader reach, and `initCompare` turns a press or drag
+     anywhere on the frame into a position, so every engine behaves the same.
+     With no script the divider stays at the middle, half of each.
+
+     The handle is the clip toggle's dark plate at the same full tap target,
+     because it sits over screenshots of any colour. It takes the focus ring
+     from the input, which is invisible. Opt-in per figure:
+     `<div class="compare">` holding two `<img>` and an `<input type="range">`. */
+  .prose .compare {
+    --compare-at: 50%;
+    position: relative;
+    display: grid;
+  }
+
+  .prose .compare > img {
+    grid-area: 1 / 1;
+    width: 100%;
+    height: auto;
+  }
+
+  .prose .compare > img + img {
+    clip-path: inset(0 0 0 var(--compare-at));
+  }
+
+  .prose .compare::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: var(--compare-at);
+    width: 2px;
+    transform: translateX(-1px);
+    background: #fff;
+    pointer-events: none;
+  }
+
+  .prose .compare::after {
+    content: '\2039\00a0\203A';
+    position: absolute;
+    top: 50%;
+    left: var(--compare-at);
+    display: grid;
+    place-items: center;
+    width: var(--tap);
+    height: var(--tap);
+    transform: translate(-50%, -50%);
+    border: var(--rule-hair) solid rgb(255 255 255 / 0.28);
+    background: rgb(8 8 18 / 0.72);
+    color: #fff;
+    font: var(--fw-medium) var(--fs-body) / 1 var(--font-body);
+    pointer-events: none;
+  }
+
+  .prose .compare:has(> input:focus-visible)::after {
+    outline: 2px solid var(--accent-2);
+    outline-offset: 2px;
+  }
+
+  .prose .compare > input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: ew-resize;
+    touch-action: pan-y;
+  }
+
 
   /* A caption sits under the left edge of its picture, which is right until
      the picture has no left edge. The network plate is a circle on a
@@ -3756,16 +3828,53 @@ const facts = [
     });
   }
 
+  /* Before and after (`.compare`, styled in the global block). The range
+     input keeps the keyboard and screen readers; a press or drag on it sets
+     the divider where the pointer is, which native range inputs do not do
+     consistently across engines. `touch-action: pan-y` on the input leaves
+     vertical swipes to the page. */
+  function initCompare() {
+    for (const box of document.querySelectorAll<HTMLElement>('.prose .compare')) {
+      const input = box.querySelector<HTMLInputElement>('input[type="range"]');
+      if (!input || box.dataset.ready) continue;
+      box.dataset.ready = 'true';
+      const set = (value: number) => {
+        const at = Math.min(100, Math.max(0, value));
+        input.value = String(at);
+        box.style.setProperty('--compare-at', `${at}%`);
+      };
+      const fromPointer = (event: PointerEvent) => {
+        const frame = box.getBoundingClientRect();
+        set(Math.round(((event.clientX - frame.left) / frame.width) * 1000) / 10);
+      };
+      input.addEventListener('input', () => set(Number(input.value)));
+      input.addEventListener('pointerdown', (event) => {
+        // Capture keeps a drag that leaves the frame attached to it. A
+        // pointer the browser cannot capture still places the divider.
+        try {
+          input.setPointerCapture(event.pointerId);
+        } catch {}
+        fromPointer(event);
+      });
+      input.addEventListener('pointermove', (event) => {
+        if (input.hasPointerCapture(event.pointerId)) fromPointer(event);
+      });
+      set(Number(input.value));
+    }
+  }
+
   document.addEventListener('astro:page-load', () => {
     initToc();
     smoothDisclosures();
     playVisibleClips();
     initCardPicker();
+    initCompare();
     openOutboundInNewTab();
   });
   initToc();
   smoothDisclosures();
   playVisibleClips();
   initCardPicker();
+  initCompare();
   openOutboundInNewTab();
 </script>

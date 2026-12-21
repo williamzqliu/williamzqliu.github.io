@@ -182,7 +182,8 @@ const SELECTED_ORDER = [
   'barboard',
   'barvision',
   'citing-less-critically',
-  // Under way, no case study yet: a coming-soon card at the end of the list.
+  // Joined the list as a coming-soon card and kept its place at the end once
+  // the case study arrived.
   'games-for-life',
 ];
 
@@ -194,11 +195,11 @@ const MAIN_ORDER = [
   'ai-ethics-network',
   'ripples-into-silence',
   'tod-boston',
-  // Moved up from the archive with its visual storytelling rewrite. Once
-  // Games for Life has its case study, it goes ahead of this one.
-  'suzhou-classical-gardens',
-  // Coming soon, after the last of the 2026 projects.
+  // The last of the 2026 projects, ahead of Suzhou now that it has a case
+  // study rather than a coming-soon card.
   'games-for-life',
+  // Moved up from the archive with its visual storytelling rewrite.
+  'suzhou-classical-gardens',
   'whats-going-on-in-there',
   'comgrand',
   'melovision',
