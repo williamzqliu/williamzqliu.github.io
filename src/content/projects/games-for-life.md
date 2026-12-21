@@ -1,5 +1,5 @@
 ---
-title: "Games for Life"
+title: "Games for Life Website"
 year: 2026
 dates: "Sep 2026 – Dec 2026"
 blurb: "A new website for Northeastern’s Games for Life lab, rebuilt around its games and designed for the older players it studies."

@@ -179,28 +179,31 @@ export async function allProjects(): Promise<Project[]> {
  */
 const SELECTED_ORDER = [
   'inside-the-institution',
-  'barboard',
-  'barvision',
-  'citing-less-critically',
-  // Joined the list as a coming-soon card and kept its place at the end once
-  // the case study arrived.
+  // Second since December 2026: the only shipped work for a real organization,
+  // which is the evidence product design roles look for first.
   'games-for-life',
+  'barboard',
+  'citing-less-critically',
+  // Last while the report is under embargo and its page shows placeholders.
+  // Barvision left this list in December 2026 to make room and stays in the
+  // main list.
+  'games-for-life-report',
 ];
 
 const MAIN_ORDER = [
   'inside-the-institution',
-  // The report half of the Games for Life work, split from the website case
-  // study in December 2026 while the report is under embargo.
-  'games-for-life-report',
+  // Follows its place on the home page.
+  'games-for-life',
   'barboard',
   'citing-less-critically',
+  // The report half of the Games for Life work, split from the website case
+  // study in December 2026; last of the selected projects, as on the home page.
+  'games-for-life-report',
+  // First after the selected projects since it left the home page.
   'barvision',
   'ai-ethics-network',
   'ripples-into-silence',
   'tod-boston',
-  // The last of the 2026 projects, ahead of Suzhou now that it has a case
-  // study rather than a coming-soon card.
-  'games-for-life',
   // Moved up from the archive with its visual storytelling rewrite.
   'suzhou-classical-gardens',
   // Moved up from the archive to follow Suzhou in visual storytelling.
