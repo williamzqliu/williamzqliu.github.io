@@ -56,7 +56,7 @@ credits:
         - Celia Pearce
         - Casper Harteveld
         - Miso Kim
-  note: "The research, data, findings, games, photos, and videos belong to the Games for Life team. Claude Code wrote most of the site’s code and test scripts and helped with report text drafts, chart assets, and Figma cleanup, all to my specifications, and an AI design-review tool supplied the critique of the earlier report page; I set the requirements, made the design decisions, and debugged and verified each change."
+  note: "The research, data, findings, games, photos, and videos belong to the Games for Life team. I led the site’s design and implementation, defining requirements, making design decisions, and reviewing, debugging, and verifying changes throughout the process. AI tools, including Claude Code, supported parts of the coding, content preparation, and design-review process."
   collapse: false
 ---
 
