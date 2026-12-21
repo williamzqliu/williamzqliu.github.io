@@ -189,6 +189,9 @@ const SELECTED_ORDER = [
 
 const MAIN_ORDER = [
   'inside-the-institution',
+  // The report half of the Games for Life work, split from the website case
+  // study in December 2026 while the report is under embargo.
+  'games-for-life-report',
   'barboard',
   'citing-less-critically',
   'barvision',

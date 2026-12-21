@@ -2,7 +2,7 @@
 title: "Games for Life"
 year: 2026
 dates: "Sep 2026 – Dec 2026"
-blurb: "A redesigned and launched website for Northeastern’s Games for Life lab, built for older players, and the design of its 2026 industry report."
+blurb: "A redesigned and launched website for Northeastern’s Games for Life lab, built for older players."
 tags: ["information-design"]
 tracks: ["design"]
 category: "interfaces-experiences"
@@ -12,7 +12,6 @@ stack:
   - WordPress
   - HTML and CSS
   - JavaScript
-  - Figma
 links:
   demo:
     href: "https://gamesforlife.sites.northeastern.edu/"
@@ -28,23 +27,21 @@ cover:
   caption: "The new home page, live since December 20, 2026."
 quickFacts:
   - label: "Role"
-    value: "Information architecture, web design, report design, and data visualization"
+    value: "Information architecture, web design, and data visualization"
   - label: "Outcome"
-    value: "17-page website, launched December 20, 2026; 28-page industry report"
+    value: "17-page website, launched December 20, 2026"
 credits:
   skills:
     - Information architecture
     - Web design
     - Data visualization
-    - Editorial design
     - Accessibility review
   tools:
     - WordPress block editor
     - HTML, CSS, and JavaScript
     - Chrome DevTools and Lighthouse
-    - Figma
   team:
-    - group: Website and report design
+    - group: Website design
       people:
         - Zhuoqi Liu
     - group: Supervising
@@ -62,7 +59,7 @@ credits:
 
 ## A lab that makes games, presented as a list of papers
 
-Games for Life is a Northeastern lab that studies play across the life span and makes games for older players. From September to December 2026 I worked there part-time on two things: the lab's website, which launched in December, and the design of its 2026 industry report.
+Games for Life is a Northeastern lab that studies play across the life span and makes games for older players. From September to December 2026 I worked there part-time on the lab's website, which launched in December, and on the design of its 2026 industry report, which has [its own case study](/work/games-for-life-report/).
 
 When I joined, the site's navigation had five items: Home, Get Connected!, Publications, Our Team, and Contact Us. No page was given to the games. Four projects appeared partway down the home page, after a set of statistics and a mission statement.
 
@@ -162,7 +159,7 @@ I designed the site on the premise that many of its readers are older players li
 
 I then checked 12 of the 17 pages against these rules on desktop and phone and fixed every miss.
 
-## A report readers can open on a phone
+## The 2025 report, rebuilt for phones
 
 The lab's 2025 industry report existed as a two-page-spread PDF, which is hard to read on a phone. I rebuilt it as a web page. The bar charts are now real tables that a script draws as bars, so screen readers and search engines get the numbers as text. I redrew three charts that had no printed values to the proportions measured from the PDF's own shapes, so they show the same picture without suggesting numbers the report never gave.
 
@@ -198,24 +195,4 @@ The merged version was tested in every interaction state (default, hover, keyboa
 
 I launched the new site on December 20, 2026. Before switching, I archived the old site. The two WordPress sites have no tool to copy pages between them, so the 17 pages and the two shared patterns were rebuilt on the live site one at a time. A logged-out comparison with the staging copy then matched element by element. I also wrote a handoff guide covering how the pages and patterns fit together, which IDs belong to which page, and what not to delete.
 
-## A report template and six rounds of review
-
-Games for Life publishes an industry report for game developers on how older adults play, and the first edition came out in 2025. That edition had no design source file that could be reused, so the 2026 edition needed a new template. I designed it in Figma: 28 pages, a multiple of four so it can be printed as a stapled booklet. The research and data are the team's, and Bob De Schutter, who supervised my work, had the final say on the text.
-
-Bob and I worked in short loops. He reviewed the report six times between mid-November and mid-December, first as text drafts and then as laid-out pages. For each round I mapped every comment to the page it affected, changed the pages, and sent back a merged PDF so the next review started from the whole book. The analysis itself was updated while the pages were being laid out, so every chart had to be rebuilt from the newer data at least once.
-
-## One color system for every chart
-
-I set up the report's colors as Figma variables: 43 swatches in ramps, plus 25 named roles such as text, rule, and each chart series, and every page draws from them. Charts that compare two groups use purple and teal. The first purple ramp looked heavier than the teal at the same step, so I recalculated it in OKLCH, a color space built around how light a color looks, until each pair of steps matched in lightness and saturation.
-
-I then ran the whole book through a color-blindness simulation (the Brettel 1997 model used by common simulators). It showed that two dark reds and one gold were the weak points. I compared fix options side by side and adjusted those three values, so key text stays at a 4.5:1 contrast ratio or better under each of the three types of color blindness simulated.
-
-Some of the decisions are only a point wide. Segments in a stacked bar are separated by exactly 1 pt, even when the segment widths fall on fractions. Percentage labels inside bars are centered and then moved 1 pt to the right, because the % sign pulls the visual center left. Every size and position in the file is a whole number or a half, aligned to the page guides.
-
-## Checking the charts and handing over the file
-
-I checked every chart against the team's analysis file. Wherever a draft and a newer file disagreed, I followed the newer file and noted what it replaced. When Bob's feedback changed wording or numbers, I applied his latest text exactly and did not rewrite the findings.
-
-Before my contract ended in December, I reorganized the Figma file so the team could edit it without me. Each of the 28 pages is now a component in page order, and the final page holds instances that export single pages, spreads, and a booklet imposition. The style guide page, the color variables, and the text styles are documented in English. I also wrote a handoff guide, a photo list with the Adobe Stock IDs, and a reference list.
-
-The report is under embargo until its release. Bob De Schutter is expected to present and release it at GDC 2027 in March, and the finished pages will be added here after that.
+The 2026 industry report I designed for the lab in the same months is a separate case study: [Games for Life 2026 Industry Report](/work/games-for-life-report/).
