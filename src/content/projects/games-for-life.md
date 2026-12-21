@@ -2,7 +2,7 @@
 title: "Games for Life"
 year: 2026
 dates: "Sep 2026 – Dec 2026"
-blurb: "A redesigned and launched website for Northeastern’s Games for Life lab, built for older players."
+blurb: "A new website for Northeastern’s Games for Life lab, rebuilt around its games and designed for the older players it studies."
 tags: ["information-design"]
 tracks: ["design"]
 category: "interfaces-experiences"
@@ -27,7 +27,7 @@ cover:
   caption: "The new home page, live since December 20, 2026."
 quickFacts:
   - label: "Role"
-    value: "Information architecture, web design, and data visualization"
+    value: "Information architecture and web design"
   - label: "Outcome"
     value: "17-page website, launched December 20, 2026"
 credits:
@@ -194,5 +194,3 @@ The site had to outlast my contract. Early pages each carried their own copy of 
 The merged version was tested in every interaction state (default, hover, keyboard focus, press, and open menu) across all 17 pages at 17 screen widths, on desktop and on touch screens, and at six of those widths with reduced motion. The test found seven regressions, and all of them were fixed before launch.
 
 I launched the new site on December 20, 2026. Before switching, I archived the old site. The two WordPress sites have no tool to copy pages between them, so the 17 pages and the two shared patterns were rebuilt on the live site one at a time. A logged-out comparison with the staging copy then matched element by element. I also wrote a handoff guide covering how the pages and patterns fit together, which IDs belong to which page, and what not to delete.
-
-The 2026 industry report I designed for the lab in the same months is a separate case study: [Games for Life 2026 Industry Report](/work/games-for-life-report/).
