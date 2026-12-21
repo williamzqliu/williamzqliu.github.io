@@ -99,14 +99,6 @@ The name came out of a brainstorm. Starting from the 2025 theme, *Re frame*, we 
 <figure>
   <div class="media-pair" data-stack style="--pair-split: repeat(3, minmax(0, 1fr))">
     <img
-      src="/media/space-between/early-space-between.webp"
-      alt="An early poster: Space [Between] in rough brush capitals over two torn-paper profiles in orange and brown facing each other across a gap, with the line Autonomy defined by designs."
-      width="1294"
-      height="2000"
-      loading="lazy"
-      decoding="async"
-    />
-    <img
       src="/media/space-between/early-uncovered.webp"
       alt="An early poster: a large black un joined to covered, tangled, and bound in teal, violet, and pink, with a beam bending through the letters like light through a prism."
       width="1294"
@@ -122,19 +114,52 @@ The name came out of a brainstorm. Starting from the 2025 theme, *Re frame*, we 
       loading="lazy"
       decoding="async"
     />
+    <img
+      src="/media/space-between/early-space-between.webp"
+      alt="An early poster: Space [Between] in rough brush capitals over two torn-paper profiles in orange and brown facing each other across a gap, with the line Autonomy defined by designs."
+      width="1294"
+      height="2000"
+      loading="lazy"
+      decoding="async"
+    />
   </div>
-  <figcaption>Three of the early poster experiments, each built on a different name: a torn-paper <em>Space [Between]</em>, <em>Uncovered, Untangled, Unbound</em> bent like light through a prism, and <em>Kaleidoscope</em>.</figcaption>
+  <figcaption>Three of the early poster experiments, each built on a different name: <em>Uncovered, Untangled, Unbound</em> bent like light through a prism, <em>Kaleidoscope</em>, and a torn-paper <em>Space [Between]</em>.</figcaption>
 </figure>
 
 The statement went through three drafts. The first described the brackets as an open array, with each project as an answer placed inside. The second treated *between* as an index pointing to the gap. The third, shown above, approached *between* as a site the designers choose to enter.
 
 </details>
 
-## Icons, type, and color for ten theses
+## A style guide for ten theses
 
 Each of the ten theses has an icon based on its subject. A thesis on communicating through a leash became a dog holding its own leash; one on emotional communication in Alzheimer’s care became the word *fade* dissolving into the background. A spiral inside an eye represents a thesis on visual illusions in charts.
 
 The poster at the top of this page brings all ten icons together: cream-colored silhouettes set against rounded squares in the exhibition’s accent colors, with details cut out to reveal the color beneath.
+
+<figure>
+  <div class="media-pair" data-stack style="--pair-split: 0.705fr 0.933fr">
+    <img
+      src="/media/space-between/style-guide-specs.webp"
+      alt="The first part of the style guide: the text logo, PP Neue Montreal heading and body styles, neutral, accent, and light-background colors with HEX and CMYK values, and six example icons."
+      width="803"
+      height="1140"
+      loading="lazy"
+      decoding="async"
+    />
+    <img
+      src="/media/space-between/style-guide-blocks.webp"
+      alt="The second part of the style guide: the Space [Between] title repeated seven times, each with brackets in a different color."
+      width="803"
+      height="860"
+      loading="lazy"
+      decoding="async"
+    />
+  </div>
+  <figcaption>The first section of the style guide presents the type styles in PP Neue Montreal, the color palette with HEX values for screens and CMYK values for print, and examples of the thesis icons. The second section shows the exhibition title and its brackets in seven colors.</figcaption>
+</figure>
+
+<details>
+<summary>How the typeface was chosen</summary>
 
 Before settling on PP Neue Montreal for the style guide, we explored several typefaces for the title and exhibition statement, including Termina, IvyMode, New Astro, and Parabolica.
 
@@ -160,27 +185,7 @@ Before settling on PP Neue Montreal for the style guide, we explored several typ
   <figcaption>The light trial shows an initial pairing of Termina with IvyMode, followed by an experiment with New Astro; the dark trial pairs Termina with Parabolica, followed by PP Neue Montreal.</figcaption>
 </figure>
 
-<figure>
-  <div class="media-pair" data-stack style="--pair-split: 0.705fr 0.933fr">
-    <img
-      src="/media/space-between/style-guide-specs.webp"
-      alt="The first part of the style guide: the text logo, PP Neue Montreal heading and body styles, neutral, accent, and light-background colors with HEX and CMYK values, and six example icons."
-      width="803"
-      height="1140"
-      loading="lazy"
-      decoding="async"
-    />
-    <img
-      src="/media/space-between/style-guide-blocks.webp"
-      alt="The second part of the style guide: the Space [Between] title repeated seven times, each with brackets in a different color."
-      width="803"
-      height="860"
-      loading="lazy"
-      decoding="async"
-    />
-  </div>
-  <figcaption>The first section of the style guide presents the type styles in PP Neue Montreal, the color palette with HEX values for screens and CMYK values for print, and examples of the thesis icons. The second section shows the exhibition title and its brackets in seven colors.</figcaption>
-</figure>
+</details>
 
 ## The identity in use
 
