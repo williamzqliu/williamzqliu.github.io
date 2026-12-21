@@ -2637,6 +2637,41 @@ const facts = [
     color: var(--text-3);
   }
 
+  /* A text the project itself produced, quoted in full: an exhibition
+     statement, a wall label. Verbatim like a participant quote, but several
+     paragraphs long, so it stays at copy size behind the same rule, with the
+     source underneath in the same label register. Not a blockquote, which this
+     article reserves for the callout. */
+  .prose .source-text {
+    max-width: calc(var(--measure) * 0.9);
+    margin-block: var(--sp-32);
+    padding-left: var(--sp-20);
+    border-left: var(--rule-heavy) solid var(--accent);
+    font-size: var(--fs-copy);
+  }
+
+  .prose .source-text p {
+    margin-top: var(--sp-12);
+    color: var(--text);
+  }
+
+  .prose .source-text p:first-child {
+    margin-top: 0;
+  }
+
+  .prose .source-text cite {
+    display: block;
+    margin-top: var(--sp-16);
+    font-family: var(--font-mono);
+    font-size: calc(var(--fs-micro) + 1px);
+    font-style: normal;
+    font-weight: var(--fw-mono);
+    line-height: var(--lh-micro);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-3);
+  }
+
   /* A finding from testing and the change it points to. A definition list
      because that is what the pair is: the term is the problem, the description
      is the response. Two columns from 640px so a pair reads across in one
