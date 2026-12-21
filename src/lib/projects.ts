@@ -200,6 +200,8 @@ const MAIN_ORDER = [
   'games-for-life',
   // Moved up from the archive with its visual storytelling rewrite.
   'suzhou-classical-gardens',
+  // Moved up from the archive to follow Suzhou in visual storytelling.
+  'space-between',
   'whats-going-on-in-there',
   'comgrand',
   'melovision',
@@ -207,7 +209,6 @@ const MAIN_ORDER = [
 
 // Newest first, except where two pairs are swapped by hand.
 const ARCHIVE_ORDER = [
-  'space-between',
   'not-always-more-for-more',
   'dont-skip-this-major',
   'dui-invisible-bill',

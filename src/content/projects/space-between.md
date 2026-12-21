@@ -5,9 +5,8 @@ dates: "Jan 2026 – Apr 2026"
 blurb: "Visual identity for Northeastern’s 2026 MFA thesis exhibition, built on a square bracket that frames the gap between two words."
 tags: []
 tracks: ["design"]
+category: visual-storytelling
 published: true
-archive: true
-archiveLabel: "Exhibition identity"
 compact: true
 draft: false
 stack:
@@ -20,7 +19,7 @@ cover:
   caption: "The display wall at the Center for Design during the show: the screen loop by Haolan Zhang at left and the icon poster in the lightbox at right."
 quickFacts:
   - label: "Role"
-    value: "Exhibition identity, poster, style guide, icon, and layout grid design"
+    value: "Exhibition identity and statement, poster, style guide, icons, and layout grid"
   - label: "Outcome"
     value: "Identity used on posters, screens, Instagram, and thesis panels"
 credits:
@@ -35,8 +34,11 @@ credits:
   team:
     - group: Visual identity
       people:
+        - Zhuoqi Liu
         - Haolan Zhang
         - Jasmine Sun
+    - group: Exhibition statement
+      people:
         - Zhuoqi Liu
     - group: Screen loop
       people:
@@ -46,9 +48,9 @@ credits:
         - Carmen Quintos
     - group: Photos
       people:
-        - Carmen Quintos
-        - Haolan Zhang
         - Zhuoqi Liu
+        - Haolan Zhang
+        - Carmen Quintos
     - group: Faculty guidance
       people:
         - Thomas Starr
@@ -58,6 +60,20 @@ credits:
 Space Between was the 2026 MFA thesis exhibition at Northeastern University, a joint show of the Experience Design (XD) and Information Design and Data Visualization (IDDV) programs. It was open to the public at the Center for Design in Boston from April 21 to 30. Haolan Zhang, Jasmine Sun, and I were its visual team. We designed the identity together in one shared Figma file: the concept, the main poster, the style guide, the thesis icons, and the layout grid.
 
 The identity rests on one mark, the square bracket. The title borrows array notation, Space\[Between\], and the brackets point at the gap between two things. The same pair can frame any phrase in any of seven colors, so one system could carry ten theses on unrelated topics across posters, screens, Instagram, and each designer's thesis panels.
+
+I wrote the exhibition statement for the title wall, which puts the same idea into words. It starts from code, where a space can be an array of distinct things whose gaps usually go unnoticed, and treats *between* as a site the designers enter on purpose, where meaning is made. Each thesis enters one such site, and the statement ends on the question the ten answer together: “across all of these between, what can design hold?”
+
+<figure data-width="prose">
+  <img
+    src="/media/space-between/title-wall.webp"
+    alt="The title wall: a black panel with the Space [Between] title and a column of brackets in six colors at left, and at right the exhibition name, the two programs, the ten exhibiting designers, and the three-paragraph statement."
+    width="1239"
+    height="1230"
+    loading="lazy"
+    decoding="async"
+  />
+  <figcaption>The title wall during the show, with the exhibition statement at right.</figcaption>
+</figure>
 
 <figure>
   <div class="media-pair" data-stack style="--pair-split: 0.800fr 0.871fr">
@@ -78,7 +94,7 @@ The identity rests on one mark, the square bracket. The title borrows array nota
       decoding="async"
     />
   </div>
-  <figcaption>The main poster, left, and the icon poster, right. Each thesis has its own icon: a cream silhouette on a rounded square of one accent color, with details cut out so the color shows through.</figcaption>
+  <figcaption>The main poster, left, and the icon poster, right. We based each of the ten icons on the theme of one thesis in the show and drew it as a cream silhouette on a rounded square of one accent color, with details cut out so the color shows through.</figcaption>
 </figure>
 
 <figure>
@@ -103,7 +119,27 @@ The identity rests on one mark, the square bracket. The title borrows array nota
   <figcaption>The style guide, shown in two parts: type styles in PP Neue Montreal, colors in HEX for screens and CMYK for print, and example icons, left; the seven bracket colors, right.</figcaption>
 </figure>
 
-The exhibiting designers laid out their thesis panels in our grid, and Carmen Quintos made the show's Instagram posts with the identity. It also went on the Center for Design's glass doors.
+The exhibiting designers laid out their thesis panels in our grid. On the display wall, Haolan Zhang's screen loop ran across the two left screens, one phrase on each, as a pair of brackets opened to show each detail and closed to clear it.
+
+<figure>
+  <video
+    src="/media/space-between/screen-loop.mp4"
+    poster="/media/space-between/screen-loop-poster.webp"
+    width="1440"
+    height="402"
+    muted
+    loop
+    playsinline
+    controls
+    preload="none"
+    data-player="autoplay"
+    data-nozoom
+    aria-label="The screen loop on a dark background: pairs of colored brackets open on Space Between and MFA Thesis Exhibition, then on the exhibition dates and hours, the Center for Design, and the opening reception, and close again to clear each one."
+  ></video>
+  <figcaption>The screen loop by Haolan Zhang, shown here as the two screens side by side: the title and exhibition name, then the dates, venue, and opening reception, each framed by brackets.</figcaption>
+</figure>
+
+The identity also went on the Center for Design's glass doors, and Carmen Quintos made the show's Instagram posts with it.
 
 <figure>
   <div class="media-pair" data-stack style="--pair-split: 1.500fr 0.750fr">
