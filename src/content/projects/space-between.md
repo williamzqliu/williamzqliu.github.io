@@ -55,7 +55,6 @@ credits:
       people:
         - Zhuoqi Liu
         - Haolan Zhang
-        - Carmen Quintos
     - group: Faculty guidance
       people:
         - Thomas Starr
@@ -135,32 +134,14 @@ The statement went through three drafts. The first described the brackets as an 
 Each of the ten theses has an icon based on its subject. A thesis on communicating through a leash became a dog holding its own leash; one on emotional communication in Alzheimer’s care became the word *fade* dissolving into the background. A spiral inside an eye represents a thesis on visual illusions in charts.
 
 <figure data-width="prose">
-  <div class="media-pair" data-stack style="--pair-split: repeat(3, minmax(0, 1fr))">
-    <img
-      src="/media/space-between/icon-dog.webp"
-      alt="A cream silhouette of a seated dog holding its own leash in its mouth, on a rounded green square."
-      width="338"
-      height="338"
-      loading="lazy"
-      decoding="async"
-    />
-    <img
-      src="/media/space-between/icon-fade.webp"
-      alt="The word fade in cream letters, breaking into wavy lines below, on a rounded green square."
-      width="337"
-      height="338"
-      loading="lazy"
-      decoding="async"
-    />
-    <img
-      src="/media/space-between/icon-eye.webp"
-      alt="A cream eye shape with a spiral for its iris, on a rounded blue-violet square."
-      width="337"
-      height="337"
-      loading="lazy"
-      decoding="async"
-    />
-  </div>
+  <img
+    src="/media/space-between/icons-three.webp"
+    alt="Three icons on rounded squares: a cream seated dog holding its own leash in its mouth on green, the word fade in cream letters breaking into wavy lines on green, and a cream eye with a spiral for its iris on blue-violet."
+    width="1122"
+    height="392"
+    loading="lazy"
+    decoding="async"
+  />
   <figcaption>The three icons described above: the dog holding its own leash, the word <em>fade</em> dissolving, and the spiral inside an eye.</figcaption>
 </figure>
 
