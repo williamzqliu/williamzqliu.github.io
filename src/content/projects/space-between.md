@@ -2,7 +2,7 @@
 title: "Space [Between]"
 year: 2026
 dates: "Jan 2026 – Apr 2026"
-blurb: "Visual identity for Northeastern’s 2026 MFA thesis exhibition, using a pair of square brackets borrowed from code to hold ten theses together."
+blurb: "Visual identity for Northeastern’s 2026 MFA thesis exhibition, using a pair of square brackets borrowed from code to bring ten theses together."
 tags: []
 tracks: ["design"]
 category: visual-storytelling
@@ -12,7 +12,8 @@ stack:
   - Figma
 links: {}
 cover:
-  wide: "/media/space-between/cover-posters.webp"
+  wide: "/media/space-between/cover-card.webp"
+  heroWide: "/media/space-between/cover-posters.webp"
   heroWhole: true
   tone: "light"
   alt: "The main poster and the icon poster side by side on a cream background: the Space [Between] title over a column of colored brackets, and ten thesis icons on rounded squares of color."
@@ -61,13 +62,17 @@ credits:
   collapse: false
 ---
 
-Space \[Between\] was Northeastern University’s 2026 MFA thesis exhibition, a joint show of the Experience Design (XD) and Information Design and Data Visualization (IDDV) programs. It was open to the public at the Center for Design in Boston from April 21 to 30. Haolan Zhang, Jasmine Sun, and I were its visual team. We worked out the concept, the main poster, the style guide, and the layout grid together in one shared Figma file, and I designed most of the thesis icons.
+**Space \[Between\]** was Northeastern University’s 2026 MFA thesis exhibition, bringing together work from the Experience Design (XD) and Information Design and Data Visualization (IDDV) programs. The exhibition was open to the public at the Center for Design in Boston from April 21 to 30.
 
-## The concept: a bracket and a statement
+Haolan Zhang, Jasmine Sun, and I formed the visual design team. We collaboratively developed the concept, main poster, style guide, and layout grid in a shared Figma file. I also designed most of the thesis icons.
 
-The name came out of a brainstorm of several dozen candidates. It started from the 2025 show’s theme, Re frame, with words like Reboot and Refract, and moved on to names such as Kaleidoscope and Matters of Care. The identity rests on one mark, the square bracket. The title borrows array notation, Space\[Between\], and the brackets point at the gap between two things. The same pair can frame any phrase in any of the palette’s accent colors. That let one system carry ten theses on different topics across posters, screens, Instagram, and each designer’s thesis panels.
+## The idea behind the brackets
 
-I wrote the exhibition statement, which puts the same idea into words, and it ran on the title wall and on the display wall’s screens. The first of three drafts called the brackets an open array, with each project an answer placed inside. The second made *between* an index that points at the gap, and the third, below, treats *between* as a site the designers choose to enter.
+The name emerged from a brainstorm of several candidates. Starting with the 2025 exhibition theme, *Re frame*, we explored variations like *Reboot* and *Refract*, before moving on to names such as *Kaleidoscope* and *Matters of Care*.
+
+The identity centers on a single mark: the square bracket. The title borrows from array notation, becoming *Space\[Between\]*. The brackets point to the gap between two things. The same pair can frame any phrase in any of the palette’s accent colors, allowing one visual system to bring together ten theses on different topics across posters, screens, Instagram, and individual thesis panels.
+
+I wrote the exhibition statement to put this idea into words. It appeared on the title wall and on the screens along the display wall. The first of three drafts described the brackets as an open array, with each project as an answer placed inside. The second treated *between* as an index pointing to the gap. The third, shown below, approached *between* as a site the designers choose to enter.
 
 <div class="source-text">
   <p><em>Space [Between]</em> borrows a simple idea from code: <em>Space</em> can be an array, holding distinct entities — an object, a person, a phenomenon. The gap between them often goes unnoticed. We believe it shouldn’t. <em>Between</em> is our way of pointing to it.</p>
@@ -90,9 +95,11 @@ I wrote the exhibition statement, which puts the same idea into words, and it ra
 
 ## Icons, type, and color for ten theses
 
-Each of the ten theses has an icon drawn from its theme. A thesis on communicating through a leash became a dog holding its own leash, and one on emotional communication in Alzheimer’s care became the word *fade* dissolving. A spiral inside an eye stands for a thesis on visual illusions in charts. The icon poster at the top of this page shows all ten: cream silhouettes on rounded squares of accent color, with details cut out so the color shows through.
+Each of the ten theses has an icon based on its subject. A thesis on communicating through a leash became a dog holding its own leash; one on emotional communication in Alzheimer’s care became the word *fade* dissolving into the background. A spiral inside an eye represents a thesis on visual illusions in charts.
 
-Before we chose PP Neue Montreal for the style guide, we set the title and the statement in other typefaces, among them Termina, IvyMode, New Astro, and Parabolica.
+The poster at the top of this page brings all ten icons together: cream-colored silhouettes set against rounded squares in the exhibition’s accent colors, with details cut out to reveal the color beneath.
+
+Before settling on PP Neue Montreal for the style guide, we explored several typefaces for the title and exhibition statement, including Termina, IvyMode, New Astro, and Parabolica.
 
 <figure data-width="prose">
   <div class="media-pair" data-stack style="--pair-split: 0.592fr 0.480fr">
@@ -113,7 +120,7 @@ Before we chose PP Neue Montreal for the style guide, we set the title and the s
       decoding="async"
     />
   </div>
-  <figcaption>The left trial pairs Termina with IvyMode and then tries New Astro; the right pairs Termina with Parabolica and then tries PP Neue Montreal. I re-spaced the right one from the Figma file so its layers sit apart.</figcaption>
+  <figcaption>The left shows an initial pairing of Termina with IvyMode, followed by an experiment with New Astro; the right pairs Termina with Parabolica, followed by PP Neue Montreal.</figcaption>
 </figure>
 
 <figure>
@@ -135,24 +142,10 @@ Before we chose PP Neue Montreal for the style guide, we set the title and the s
       decoding="async"
     />
   </div>
-  <figcaption>The left part of the style guide covers type styles in PP Neue Montreal, colors in HEX for screens and CMYK for print, and example icons. The right part repeats the title with its brackets in seven colors; the last, a dark blue, is one the guide lists for light backgrounds.</figcaption>
+  <figcaption>The left section of the style guide presents the type styles in PP Neue Montreal, the color palette with HEX values for screens and CMYK values for print, and examples of the thesis icons. The right section shows the exhibition title and its brackets in seven colors.</figcaption>
 </figure>
 
 ## The identity in use
-
-The exhibiting designers laid out their thesis panels in our grid. On the display wall, Haolan Zhang’s screen loop ran across the two left screens, one phrase on each. A pair of brackets opened to show each detail and closed again to clear it.
-
-<figure>
-  <img
-    src="/media/space-between/display-wall.webp"
-    alt="A brick wall with three wall-mounted screens showing the exhibition dates, the venue, and the Space [Between] title in blue, beside a campus map and a lightbox poster of colorful square icons."
-    width="2400"
-    height="1600"
-    loading="lazy"
-    decoding="async"
-  />
-  <figcaption>The display wall at the Center for Design during the show: the screen loop at left and the icon poster in the lightbox at right.</figcaption>
-</figure>
 
 <figure>
   <video
@@ -169,10 +162,8 @@ The exhibiting designers laid out their thesis panels in our grid. On the displa
     data-nozoom
     aria-label="The screen loop on a dark background: pairs of colored brackets open on Space Between and MFA Thesis Exhibition, then on the exhibition dates and hours, the Center for Design, and the opening reception, and close again to clear each one."
   ></video>
-  <figcaption>Haolan Zhang’s screen loop, with the two screens shown side by side. Brackets frame the title and exhibition name, then the dates, venue, and opening reception.</figcaption>
+  <figcaption>The screen loop, made by Haolan Zhang and shown across two screens. Brackets frame the exhibition title, followed by the dates, venue, and opening reception details.</figcaption>
 </figure>
-
-The identity also went on the Center for Design's glass doors, and Carmen Quintos made the show's Instagram posts with it.
 
 <figure>
   <div class="media-pair" data-stack style="--pair-split: 1.500fr 0.750fr">
@@ -193,7 +184,19 @@ The identity also went on the Center for Design's glass doors, and Carmen Quinto
       decoding="async"
     />
   </div>
-  <figcaption>The identity on the Center for Design’s glass doors, left, and a closer view, right, with my thesis panel for <a href="/work/inside-the-institution/">Inside the Institution</a> behind the glass.</figcaption>
+  <figcaption>The exhibition identity on the Center for Design’s glass doors (left), and a closer view (right), with my thesis panel for <a href="/work/inside-the-institution/">Inside the Institution</a> visible behind the glass.</figcaption>
+</figure>
+
+<figure>
+  <img
+    src="/media/space-between/display-wall.webp"
+    alt="A brick wall with three wall-mounted screens showing the exhibition dates, the venue, and the Space [Between] title in blue, beside a campus map and a lightbox poster of colorful square icons."
+    width="2400"
+    height="1600"
+    loading="lazy"
+    decoding="async"
+  />
+  <figcaption>The display wall at the Center for Design during the exhibition, with the screen loop on the left and the icon poster in the lightbox on the right.</figcaption>
 </figure>
 
 <figure>
@@ -223,5 +226,5 @@ The identity also went on the Center for Design's glass doors, and Carmen Quinto
       decoding="async"
     />
   </div>
-  <figcaption>Instagram posts by Carmen Quintos: the show announcement and the openers of two series, one introducing the designers and one behind the scenes.</figcaption>
+  <figcaption>Instagram posts by Carmen Quintos: the exhibition announcement and the opening posts for two series, one introducing the designers and the other offering a behind-the-scenes look.</figcaption>
 </figure>
