@@ -47,7 +47,7 @@ credits:
         - Celia Pearce
         - Casper Harteveld
         - Miso Kim
-  note: "The research, data, findings, photos, and final text belong to the Games for Life team. I designed the template, the charts, and the color system, and made the design decisions. AI tools, including Claude Code, drafted parts of the report text and the chart files, wrote checking scripts, and carried out parts of the Figma reorganization under my direction."
+  note: "The research, data, findings, photos, and final text belong to the Games for Life team. I led the report’s design and data visualization, building the template and color system, making design decisions, and reviewing and verifying every chart against the team’s data throughout the process. AI tools, including Claude Code, supported parts of the text drafting, chart production, data checks, and Figma reorganization."
   collapse: false
 ---
 
