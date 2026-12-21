@@ -68,11 +68,9 @@ Haolan Zhang, Jasmine Sun, and I formed the visual design team. We collaborative
 
 ## The idea behind the brackets
 
-The name emerged from a brainstorm of several candidates. Starting with the 2025 exhibition theme, *Re frame*, we explored variations like *Reboot* and *Refract*, before moving on to names such as *Kaleidoscope* and *Matters of Care*.
+The identity centers on one mark, the square bracket. In code, brackets hold an array of distinct items; here they point to the space between them. The same pair can frame any phrase in any accent color, so one system could carry ten theses across posters, screens, Instagram, and thesis panels.
 
-The identity centers on a single mark: the square bracket. The title borrows from array notation, becoming *Space\[Between\]*. The brackets point to the gap between two things. The same pair can frame any phrase in any of the palette’s accent colors, allowing one visual system to bring together ten theses on different topics across posters, screens, Instagram, and individual thesis panels.
-
-I wrote the exhibition statement to put this idea into words. It appeared on the title wall and on the screens along the display wall. The first of three drafts described the brackets as an open array, with each project as an answer placed inside. The second treated *between* as an index pointing to the gap. The third, shown below, approached *between* as a site the designers choose to enter.
+I wrote the exhibition statement to put this idea into words. It ran on the title wall and on the display screens.
 
 <div class="source-text">
   <p><em>Space [Between]</em> borrows a simple idea from code: <em>Space</em> can be an array, holding distinct entities — an object, a person, a phenomenon. The gap between them often goes unnoticed. We believe it shouldn’t. <em>Between</em> is our way of pointing to it.</p>
@@ -92,6 +90,45 @@ I wrote the exhibition statement to put this idea into words. It appeared on the
   />
   <figcaption>The statement on the display wall’s screens during the show, its key words picked out in light blue.</figcaption>
 </figure>
+
+<details>
+<summary>How the name and statement developed</summary>
+
+The name came out of a brainstorm. Starting from the 2025 theme, *Re frame*, we tried variations like *Reboot* and *Refract*, then moved to names such as *Kaleidoscope* and *Matters of Care*. We chose *Space [Between]* because it suited a design exhibition and carried a metaphor: like an array, the show holds distinct works, and the brackets point to the gaps between them. The empty brackets also left room for variation, and the other exhibiting designers liked the name as well.
+
+<figure>
+  <div class="media-pair" data-stack style="--pair-split: repeat(3, minmax(0, 1fr))">
+    <img
+      src="/media/space-between/early-space-between.webp"
+      alt="An early poster: Space [Between] in rough brush capitals over two torn-paper profiles in orange and brown facing each other across a gap, with the line Autonomy defined by designs."
+      width="1294"
+      height="2000"
+      loading="lazy"
+      decoding="async"
+    />
+    <img
+      src="/media/space-between/early-uncovered.webp"
+      alt="An early poster: a large black un joined to covered, tangled, and bound in teal, violet, and pink, with a beam bending through the letters like light through a prism."
+      width="1294"
+      height="2000"
+      loading="lazy"
+      decoding="async"
+    />
+    <img
+      src="/media/space-between/early-kaleidoscope.webp"
+      alt="An early poster: Kaleidoscope in white across a magenta block on black, above wedges of yellow, green, blue, and coral."
+      width="1294"
+      height="2000"
+      loading="lazy"
+      decoding="async"
+    />
+  </div>
+  <figcaption>Three of the early poster experiments, each built on a different name: a torn-paper <em>Space [Between]</em>, <em>Uncovered, Untangled, Unbound</em> bent like light through a prism, and <em>Kaleidoscope</em>.</figcaption>
+</figure>
+
+The statement went through three drafts. The first described the brackets as an open array, with each project as an answer placed inside. The second treated *between* as an index pointing to the gap. The third, shown above, approached *between* as a site the designers choose to enter.
+
+</details>
 
 ## Icons, type, and color for ten theses
 
