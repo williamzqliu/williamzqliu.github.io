@@ -120,7 +120,7 @@ Before settling on PP Neue Montreal for the style guide, we explored several typ
       decoding="async"
     />
   </div>
-  <figcaption>The left shows an initial pairing of Termina with IvyMode, followed by an experiment with New Astro; the right pairs Termina with Parabolica, followed by PP Neue Montreal.</figcaption>
+  <figcaption>The light trial shows an initial pairing of Termina with IvyMode, followed by an experiment with New Astro; the dark trial pairs Termina with Parabolica, followed by PP Neue Montreal.</figcaption>
 </figure>
 
 <figure>
@@ -142,7 +142,7 @@ Before settling on PP Neue Montreal for the style guide, we explored several typ
       decoding="async"
     />
   </div>
-  <figcaption>The left section of the style guide presents the type styles in PP Neue Montreal, the color palette with HEX values for screens and CMYK values for print, and examples of the thesis icons. The right section shows the exhibition title and its brackets in seven colors.</figcaption>
+  <figcaption>The first section of the style guide presents the type styles in PP Neue Montreal, the color palette with HEX values for screens and CMYK values for print, and examples of the thesis icons. The second section shows the exhibition title and its brackets in seven colors.</figcaption>
 </figure>
 
 ## The identity in use
@@ -184,7 +184,7 @@ Before settling on PP Neue Montreal for the style guide, we explored several typ
       decoding="async"
     />
   </div>
-  <figcaption>The exhibition identity on the Center for Design’s glass doors (left), and a closer view (right), with my thesis panel for <a href="/work/inside-the-institution/">Inside the Institution</a> visible behind the glass.</figcaption>
+  <figcaption>The exhibition identity on the Center for Design’s glass doors, and a closer view with my thesis panel for <a href="/work/inside-the-institution/">Inside the Institution</a> visible behind the glass.</figcaption>
 </figure>
 
 <figure>

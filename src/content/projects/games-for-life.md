@@ -110,7 +110,7 @@ I rebuilt the home page around what the lab makes. Video of players opens the pa
       decoding="async"
     />
   </div>
-  <figcaption>Featured work, just below the opening video, left; the opening on a phone, right.</figcaption>
+  <figcaption>Featured work, just below the opening video, and the opening on a phone.</figcaption>
 </figure>
 
 <figure>

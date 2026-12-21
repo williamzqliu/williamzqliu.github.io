@@ -80,9 +80,16 @@
     }
   }
 
+  /* On desktop the control sits in the middle of the right-hand gutter, so it
+     never lands on a caption, the credits or a line of text. The gutter is the
+     page padding until the 1200px column leaves more room than that. `100%` in
+     `right` is the viewport without its scrollbar, which `100vw` would count.
+     On wide screens it stops at the original 48px from the edge.
+     Phones and tablets have 18px and 32px gutters, narrower than the 36px
+     control, so there it keeps its corner over the page. */
   @media (min-width: 1024px) {
     .totop {
-      right: var(--sp-48);
+      right: min(var(--sp-48), calc((max(var(--pad), (100% - var(--container)) / 2) - 36px) / 2));
       bottom: var(--sp-32);
     }
   }

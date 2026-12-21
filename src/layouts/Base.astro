@@ -14,9 +14,10 @@ interface Props {
 
 const { title, description, current = '/' } = Astro.props;
 
-// One tab name across the whole site, sub-pages included. The per-page `title`
-// prop is still used for og:title, where a specific string helps link previews.
-const documentTitle = "Zhuoqi Liu’s Portfolio";
+// Each page's tab shows its own title, so several open tabs, bookmarks and
+// search results can tell the pages apart. The home page keeps the site's
+// name; its `title` prop stays the longer string used for og:title.
+const documentTitle = current === '/' ? "Zhuoqi Liu’s Portfolio" : title;
 
 // Three registers, one job each.
 // Display  — Bricolage Grotesque: the character. Three axes (opsz 12-96,
