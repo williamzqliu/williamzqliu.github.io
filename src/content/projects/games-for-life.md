@@ -44,6 +44,9 @@ credits:
     - Chrome DevTools and Lighthouse
     - Figma
   team:
+    - group: Website and report design
+      people:
+        - Zhuoqi Liu
     - group: Supervising
       people:
         - Bob De Schutter
