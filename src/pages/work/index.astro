@@ -52,7 +52,7 @@ const options = [
           list. See lib/loop.ts. */}
       <div class="work__list" data-filter-list data-totop-from data-loop="main">
         {
-          projects.map((project) => (
+          projects.map((project, i) => (
             <div class="work__item" data-category={project.data.category}>
             <ProjectRow
               title={project.data.title}
@@ -67,6 +67,7 @@ const options = [
               links={cardLinks(project)}
               comingSoon={project.data.comingSoon}
               headingLevel={2}
+              priority={i === 0}
             />
             </div>
           ))

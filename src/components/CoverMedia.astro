@@ -35,10 +35,25 @@ interface Props {
   /** Draw the plate without its working labels, for a card that is public
       before its artwork exists. */
   quiet?: boolean;
+  /** The picture is in the first screen: fetch it with the page, at high
+      priority, instead of waiting until layout shows it is near. Lazy loading
+      is right for everything below; on the one picture a reader sees first it
+      only delays the first screen. Set by the caller that knows where the
+      picture sits: the case study head, and the first row on /work/. */
+  priority?: boolean;
 }
 
-const { tone, ratio = 'responsive', label = 'cover loop', src, mobileSrc, stillSrc, alt = '', quiet = false } =
-  Astro.props;
+const {
+  tone,
+  ratio = 'responsive',
+  label = 'cover loop',
+  src,
+  mobileSrc,
+  stillSrc,
+  alt = '',
+  quiet = false,
+  priority = false,
+} = Astro.props;
 
 /* The exact opposite of the condition under which ProjectRow zooms a cover
    on hover: no fine pointer that hovers, or reduced motion. Keep the two in
@@ -108,7 +123,8 @@ const loopSources = loop ? videoSources(src) : undefined;
             width={main?.width}
             height={main?.height}
             alt={alt}
-            loading="lazy"
+            loading={priority ? 'eager' : 'lazy'}
+            fetchpriority={priority ? 'high' : undefined}
             decoding="async"
           />
         </picture>

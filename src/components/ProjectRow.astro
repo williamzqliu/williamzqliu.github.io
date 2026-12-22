@@ -47,6 +47,9 @@ interface Props {
       sits under. 3 under the home page's Selected work; 2 on /work/, where
       the rows sit straight under the page title. The look is the same. */
   headingLevel?: 2 | 3;
+  /** The row is the first on its page and its cover is in the first screen:
+      fetch it with the page rather than lazily (see CoverMedia). */
+  priority?: boolean;
 }
 
 const {
@@ -64,6 +67,7 @@ const {
   emphasiseStack,
   comingSoon = false,
   headingLevel = 3,
+  priority = false,
 } = Astro.props;
 const Heading = `h${headingLevel}` as const;
 const figure = index === undefined ? undefined : String(index).padStart(2, '0');
@@ -153,7 +157,7 @@ const liveLinks = links.filter((link) => link.href !== '#');
     {/* Clips the cover so its hover scale stays inside the frame. */}
     {COVERS_ENABLED && (
       <div class="prow__mediacol">
-        <CoverMedia tone={tone} src={coverSrc} stillSrc={coverStill} alt={coverAlt} quiet={comingSoon} />
+        <CoverMedia tone={tone} src={coverSrc} stillSrc={coverStill} alt={coverAlt} quiet={comingSoon} priority={priority} />
       </div>
     )}
   </div>
