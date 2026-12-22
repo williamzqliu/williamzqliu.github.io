@@ -27,14 +27,21 @@ interface Props {
   src?: string;
   /** Used below 640px when the wide composition would crop badly. */
   mobileSrc?: string;
+  /** Used where the listing row does not zoom on hover (see STILL). */
+  stillSrc?: string;
   alt?: string;
   /** Draw the plate without its working labels, for a card that is public
       before its artwork exists. */
   quiet?: boolean;
 }
 
-const { tone, ratio = 'responsive', label = 'cover loop', src, mobileSrc, alt = '', quiet = false } =
+const { tone, ratio = 'responsive', label = 'cover loop', src, mobileSrc, stillSrc, alt = '', quiet = false } =
   Astro.props;
+
+/* The exact opposite of the condition under which ProjectRow zooms a cover
+   on hover: no fine pointer that hovers, or reduced motion. Keep the two in
+   step; a card built for the zoom only makes sense where the zoom happens. */
+const STILL = 'not all and (hover: hover) and (pointer: fine), (prefers-reduced-motion: reduce)';
 
 /* A loop is a cover that happens to move, not a different kind of thing, so
    it is the same `src` field and the extension decides the element. It plays
@@ -57,6 +64,7 @@ const loop = /\.(mp4|webm)$/i.test(src ?? '');
         <video src={src} autoplay muted loop playsinline preload="metadata" aria-label={alt || undefined} />
       ) : src ? (
         <picture>
+          {stillSrc && <source media={STILL} srcset={stillSrc} />}
           {mobileSrc && <source media="(max-width: 639px)" srcset={mobileSrc} />}
           <img src={src} alt={alt} loading="lazy" decoding="async" />
         </picture>

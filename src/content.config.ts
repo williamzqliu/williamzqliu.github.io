@@ -94,6 +94,12 @@ const projects = defineCollection({
       .default({}),
     cover: z.object({
       wide: z.string(),
+      /* The card for where the row does not zoom: touch screens, and reduced
+         motion. A card composed for the 1.1 hover zoom (a screenshot set on a
+         plate at 1/1.1 so the zoom brings it to the full frame) has nothing to
+         grow into there, so it names the plain picture here. Leave it out and
+         every device gets `wide`. */
+      wideStill: z.string().optional(),
       /* Art direction for the case study head, both optional. The listing card
          always uses `wide`; a hero that needs a different composition — a
          portrait project, an installation view, a wide arrangement of details

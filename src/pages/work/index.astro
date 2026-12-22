@@ -39,6 +39,11 @@ const options = [
     <div class="container">
       <div class="work__head">
         <h1 class="work__heading" id="work-heading">Work</h1>
+      </div>
+
+      {/* The filters in a bar of their own, so they can stay under the header
+          while the heading scrolls away. */}
+      <div class="work__bar">
         <FilterRow options={options} />
       </div>
 
@@ -56,6 +61,7 @@ const options = [
               href={caseStudyHref(project)}
               tone={project.data.cover.tone}
               coverSrc={shippedMedia(project.data.cover.wide)}
+              coverStill={shippedMedia(project.data.cover.wideStill)}
               coverAlt={project.data.cover.alt}
               links={cardLinks(project)}
               comingSoon={project.data.comingSoon}
@@ -203,8 +209,21 @@ const options = [
         const fade = [primaryList, archiveSection].filter(Boolean) as HTMLElement[];
         const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+        // With the bar stuck, the reader is somewhere down the list; a new
+        // filter starts them at its top, just under the bar, instead of
+        // wherever the shorter list happens to leave them. At rest nothing
+        // moves. The jump happens while the list is faded out.
+        const bar = document.querySelector<HTMLElement>('.work__bar');
+        const head = document.querySelector<HTMLElement>('.work__head');
+        const stuck =
+          bar && head && head.getBoundingClientRect().bottom < parseFloat(getComputedStyle(bar).top);
+
         const commit = () => {
           show(filter);
+          if (stuck && head) {
+            const top = head.getBoundingClientRect().bottom + window.scrollY - parseFloat(getComputedStyle(bar!).top);
+            window.scrollTo({ top, behavior: 'instant' });
+          }
           for (const el of fade) delete el.dataset.fading;
         };
 
@@ -234,13 +253,24 @@ const options = [
     padding-top: var(--sp-48);
   }
 
-  /* The list's start line lives here, not on the list itself: the list fades
-     when a filter changes and the line must not fade with it. */
   .work__head {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: var(--sp-16);
+  }
+
+  /* The filters stay in reach: sticky under the header, as the case study's
+     section bar is, and on the same layer (header 50, this bar 30, the list
+     under both). The list's start line lives here, not on the list itself:
+     the list fades when a filter changes and the line must not fade with it.
+     The top padding is the gap that used to sit between heading and filters,
+     so the page at rest is unchanged. */
+  .work__bar {
+    position: sticky;
+    top: var(--header-h);
+    z-index: 30;
+    background: var(--bg);
+    padding-top: var(--sp-16);
     padding-bottom: var(--sp-16);
     border-bottom: var(--rule-hair) solid color-mix(in srgb, var(--rule) 50%, transparent);
   }

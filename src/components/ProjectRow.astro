@@ -35,6 +35,8 @@ interface Props {
   tone: 'dark' | 'light' | 'neutral';
   /** The project's 16:9 cover. Omit while the artwork is still the tone plate. */
   coverSrc?: string;
+  /** The cover where the row does not zoom; see `cover.wideStill`. */
+  coverStill?: string;
   coverAlt?: string;
   links: ProjectLink[];
   /** Passed to KeywordTags as `emphasise`: more prominent stack chips. */
@@ -52,6 +54,7 @@ const {
   href,
   tone,
   coverSrc,
+  coverStill,
   coverAlt,
   links,
   emphasiseStack,
@@ -144,7 +147,7 @@ const liveLinks = links.filter((link) => link.href !== '#');
     {/* Clips the cover so its hover scale stays inside the frame. */}
     {COVERS_ENABLED && (
       <div class="prow__mediacol">
-        <CoverMedia tone={tone} src={coverSrc} alt={coverAlt} quiet={comingSoon} />
+        <CoverMedia tone={tone} src={coverSrc} stillSrc={coverStill} alt={coverAlt} quiet={comingSoon} />
       </div>
     )}
   </div>

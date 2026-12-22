@@ -89,6 +89,7 @@ const projects = await selectedProjects();
               href={caseStudyHref(project)}
               tone={project.data.cover.tone}
               coverSrc={shippedMedia(project.data.cover.wide)}
+              coverStill={shippedMedia(project.data.cover.wideStill)}
               coverAlt={project.data.cover.alt}
               links={cardLinks(project)}
               comingSoon={project.data.comingSoon}
