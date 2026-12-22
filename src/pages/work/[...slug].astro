@@ -395,15 +395,16 @@ const facts = [
   /* ---- table of contents ---- */
 
   /* Sticky at both sizes, for the same reason: the sections stay reachable
-     from anywhere in the article. Layering is explicit — header and progress
-     line at 50, this bar at 30, the article under both. */
+     from anywhere in the article. Layering is explicit: header and progress
+     line on --layer-header, this bar on --layer-sticky, the article under
+     both. */
   .cs__toc {
     /* Animated by the same script as the article's disclosures; see the note
        on `.prose details`. */
     overflow-anchor: none;
     position: sticky;
     top: var(--header-h);
-    z-index: 30;
+    z-index: var(--layer-sticky);
     background: var(--bg);
     font-size: var(--fs-small);
     font-weight: var(--fw-medium);
@@ -440,11 +441,12 @@ const facts = [
      
      Three things make this seam-proof, and none of them is a line:
      
-     1. The bar starts 2px *inside* the header rather than flush against its
-        bottom edge. The header is 50 and paints over those two pixels, and
-        both surfaces are --bg, so the overlap cannot be seen — where a gap of
-        half a pixel, which is what a fractional header height leaves on a
-        real device, shows a stripe of moving article text.
+     1. The bar tucks --header-overlap (2px) *inside* the header rather than
+        sitting flush against its bottom edge. The header is on a higher layer
+        and paints over those pixels, and both surfaces are --bg, so the
+        overlap cannot be seen, where a gap of half a pixel, which sub-pixel
+        rounding of the header's height can leave on a real device, shows a
+        stripe of moving article text.
      2. The background bleeds to both screen edges. The case study's cover
         plate above it is full-bleed, so a bar the width of the text column
         would let the plate slide past through the page gutters.
@@ -457,7 +459,7 @@ const facts = [
      first line of text, which reads as a light edge hanging off the bar. */
   @media (--phone) {
     .cs__toc {
-      top: calc(var(--header-h) - 2px);
+      top: calc(var(--header-h) - var(--header-overlap));
       margin-inline: calc(var(--pad) * -1);
       padding-inline: var(--pad);
       border-top: var(--rule-hair) solid var(--rule-strong);

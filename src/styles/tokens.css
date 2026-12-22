@@ -177,14 +177,33 @@
 
 :root {
   --radius: 0;              /* everywhere, no exceptions */
-  /* Header height, measured. Two rows on a phone, one from 640px up. Anything
-     that has to clear the sticky header — anchor offsets, a second sticky
-     element — resolves against this rather than repeating a number that was
-     only ever right at one width. */
+  /* Header height. Anything that has to clear the sticky header (anchor
+     offsets, a second sticky element) resolves against this rather than
+     repeating a number. The header's script measures the real height and
+     writes it here, so it follows the header when its contents change; these
+     values (two rows on a phone, one from the tablet breakpoint up) are only
+     the starting guess before the script runs, and the answer without it. */
   --header-h: 97px;
+  /* How far a bar that parks under the header tucks in beneath it. The header
+     is on a higher layer and the same colour, so the overlap is invisible;
+     without it, sub-pixel rounding can leave a hairline of the page showing
+     between the two. */
+  --header-overlap: 2px;
 
   --rule-hair: 1px;
   --rule-heavy: 2px;        /* section boundaries only */
+}
+
+/* ---------- Layers ----------
+   The page-level stacking order, lowest first. Stacking inside a component
+   (a link raised over its own card, a pin over its neighbours) stays local
+   to that component. */
+
+:root {
+  --layer-sticky: 30;  /* bars that park under the header: section menu, filters */
+  --layer-totop:  40;  /* the back-to-top button */
+  --layer-header: 50;  /* the site header and its progress line */
+  --layer-skip:   100; /* the skip link, over everything once focused */
 }
 
 /* ---------- Spacing (4px base) ---------- */

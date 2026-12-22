@@ -67,7 +67,7 @@ const showNav = navLinks.length > 1;
   .nav {
     position: sticky;
     top: 0;
-    z-index: 50;
+    z-index: var(--layer-header);
     background: var(--bg);
     border-bottom: var(--rule-hair) solid transparent;
     transition: border-color var(--dur-base) var(--ease-out);
@@ -307,6 +307,25 @@ const showNav = navLinks.length > 1;
     if (target.origin === location.origin && normalize(target.pathname) === normalize(location.pathname) && target.search === location.search && target.hash === location.hash) event.preventDefault();
   }, { capture: true });
 
+  // --header-h is the header's real height, measured, so everything that
+  // clears the sticky header (bars that park under it, anchor offsets) follows
+  // it when its contents change: a longer name, another font, a line that
+  // wraps. The values in tokens.css are the starting guess before this runs.
+  // The header is re-found on each page load because client-side navigation
+  // can replace it.
+  let headerObserver: ResizeObserver | undefined;
+
+  function measureHeader() {
+    const header = document.querySelector<HTMLElement>('.nav');
+    headerObserver?.disconnect();
+    if (!header || !('ResizeObserver' in window)) return;
+    headerObserver = new ResizeObserver(([entry]) => {
+      const height = entry.borderBoxSize?.[0]?.blockSize ?? header.getBoundingClientRect().height;
+      document.documentElement.style.setProperty('--header-h', `${height}px`);
+    });
+    headerObserver.observe(header);
+  }
+
   // Reading position for the sticky header. Listeners are registered once;
   // the bar is re-queried on paint because client-side navigation replaces it.
   let queued = false;
@@ -359,10 +378,12 @@ const showNav = navLinks.length > 1;
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onScroll, { passive: true });
   document.addEventListener('astro:page-load', () => {
+    measureHeader();
     syncProgress();
     markScrolled();
     paint();
   });
+  measureHeader();
   syncProgress();
   markScrolled();
   paint();

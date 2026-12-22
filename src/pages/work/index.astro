@@ -265,27 +265,27 @@ const options = [
   }
 
   /* The filters stay in reach: sticky under the header, as the case study's
-     section bar is, and on the same layer (header 50, this bar 30, the list
-     under both). The list's start line lives here, not on the list itself:
+     section bar is, and on the same layer (--layer-sticky, under
+     --layer-header). The list's start line lives here, not on the list itself:
      the list fades when a filter changes and the line must not fade with it.
 
-     Parked, it starts 2px inside the header, as the case study's bar does on
-     phones: a fractional header height (96.84px against a 97px offset on a
-     phone) otherwise leaves a hairline of the list showing above it. The
-     header paints over the overlap and both are --bg.
+     Parked, it tucks --header-overlap under the header, as the case study's
+     bar does on phones, so sub-pixel rounding never leaves a hairline of the
+     list showing above it. The header paints over the overlap and both are
+     --bg.
 
      Spacing around the words, parked: inside the chip the tallest letters
      start 16px down (12px of tap-target padding, then the line's leading and
      the font's ascent above them) and the baseline sits 18px above the
-     chip's bottom. With 8px on top, less the 2px overlap, the letters sit
+     chip's bottom. With 8px on top, less --header-overlap (2px), the letters sit
      22px under the header's edge; with 6px below, the baseline sits 24px
      over the bottom rule, and the underline hangs 8 to 10px under the
      baseline inside that. The top was set to 8 by eye (2026-12-22), a touch
      tighter than the 24 that would mirror the bottom. */
   .work__bar {
     position: sticky;
-    top: calc(var(--header-h) - 2px);
-    z-index: 30;
+    top: calc(var(--header-h) - var(--header-overlap));
+    z-index: var(--layer-sticky);
     background: var(--bg);
     padding-top: 8px;
     padding-bottom: 6px;

@@ -230,7 +230,7 @@ em {
   position: absolute;
   left: var(--pad);
   top: 0;
-  z-index: 100;
+  z-index: var(--layer-skip);
   transform: translateY(-120%);
   background: var(--bg);
   color: var(--text);
