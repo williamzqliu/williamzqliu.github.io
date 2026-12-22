@@ -82,7 +82,7 @@ The type scale uses 12 pt body text and 10 pt chart labels, with standardized sp
 
 ## Six rounds of review
 
-Bob and I worked through six review rounds between November 18 and December 15. The first focused on the text draft; the following rounds covered progressively more of the report, from sample pages to the full 28-page layout. After each round, I tracked comments against the affected pages, made the revisions, and returned a single merged PDF for the next review.
+Bob and I worked through six rounds of review over several weeks. The first focused on the text draft; the following rounds covered progressively more of the report, from sample pages to the full 28-page layout. After each round, I tracked comments against the affected pages, made the revisions, and returned a single merged PDF for the next review.
 
 The analysis continued to evolve during layout, so I had to rebuild every chart at least once using updated data.
 
@@ -91,7 +91,7 @@ The analysis continued to evolve during layout, so I had to rebuild every chart 
     src="/media/games-for-life-report/review-rounds.webp"
     alt="A timeline of six review rounds: November 18, a text draft with comments in the draft; December 1, first sample pages; December 4, pages 1 to 17 with new analysis; December 7, updated written notes; December 10, a review meeting on pages 1 to 17; December 15, all 28 pages."
     width="1872"
-    height="461"
+    height="462"
     loading="lazy"
     decoding="async"
   />
