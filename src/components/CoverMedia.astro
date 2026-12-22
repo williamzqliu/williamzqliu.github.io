@@ -12,7 +12,7 @@
 
 import { COVERS_ENABLED } from '../lib/media';
 import { MEDIA } from '../lib/media-queries.mjs';
-import { describe } from '../lib/responsive-images.mjs';
+import { describe, videoSources } from '../lib/responsive-images.mjs';
 
 interface Props {
   tone: 'dark' | 'light' | 'neutral';
@@ -60,6 +60,8 @@ const [still, mobile, main] = await Promise.all([
   describe(mobileSrc),
   loop ? undefined : describe(src),
 ]);
+// A loop with a phone copy beside it offers that copy below the tablet width.
+const loopSources = loop ? videoSources(src) : undefined;
 ---
 
 {
@@ -72,7 +74,13 @@ const [still, mobile, main] = await Promise.all([
       aria-hidden={src ? undefined : 'true'}
     >
       {src && loop ? (
-        <video src={src} autoplay muted loop playsinline preload="metadata" aria-label={alt || undefined} />
+        loopSources ? (
+          <video autoplay muted loop playsinline preload="metadata" aria-label={alt || undefined}>
+            {loopSources.map((s) => <source src={s.src} media={s.media} type={s.type} />)}
+          </video>
+        ) : (
+          <video src={src} autoplay muted loop playsinline preload="metadata" aria-label={alt || undefined} />
+        )
       ) : src ? (
         <picture>
           {stillSrc && (

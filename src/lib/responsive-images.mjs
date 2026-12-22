@@ -12,7 +12,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
-import { MIN_SAVING, VARIANT_WIDTHS, isRaster, variantUrl } from './image-variants.mjs';
+import { MIN_SAVING, VARIANT_WIDTHS, isRaster, phoneVideoUrl, variantUrl } from './image-variants.mjs';
+import { MEDIA } from './media-queries.mjs';
 
 /**
  * Every picture is offered against the width of the viewport. That is never
@@ -48,6 +49,25 @@ export function describe(src) {
     known.set(src, answer);
   }
   return answer;
+}
+
+/**
+ * The `<source>` list for a video that has a phone copy beside it in public/
+ * (`name.w1280.mp4`), or undefined where it has none, which leaves the video
+ * as written. The original comes first, for screens from the tablet width
+ * up, and the copy second with no condition: a browser that ignores `media`
+ * on a video source takes the first, so it never gets the smaller file by
+ * mistake. Adding a phone copy is all it takes for any video to use one.
+ */
+export function videoSources(src) {
+  if (typeof src !== 'string' || !/^\/.+\.(mp4|webm)$/i.test(src)) return undefined;
+  const phone = phoneVideoUrl(src);
+  if (!fs.existsSync(publicFile(src)) || !fs.existsSync(publicFile(phone))) return undefined;
+  const type = `video/${src.split('.').pop().toLowerCase()}`;
+  return [
+    { src, media: MEDIA.tabletUp, type },
+    { src: phone, type },
+  ];
 }
 
 async function measure(src) {

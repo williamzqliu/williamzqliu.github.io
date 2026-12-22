@@ -47,6 +47,15 @@ export function parseVariant(url) {
   return { stem: url.slice(0, match.index), width: Number(match[1]), format: match[2].toLowerCase() };
 }
 
+/** A video's phone copy. Made ahead of time rather than by the build, since
+    encoding takes minutes, and committed beside the original under this name
+    (see lib/responsive-images.mjs, `videoSources`). */
+export const PHONE_VIDEO_WIDTH = 1280;
+
+export function phoneVideoUrl(src) {
+  return src.replace(/\.(mp4|webm)$/i, `.w${PHONE_VIDEO_WIDTH}.$1`);
+}
+
 /** The original a same-format copy was made from; any other path unchanged. */
 export function originalUrl(url) {
   return url.replace(VARIANT, '.$2');
