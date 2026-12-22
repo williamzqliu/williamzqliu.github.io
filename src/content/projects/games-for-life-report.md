@@ -55,7 +55,7 @@ credits:
 
 ## A template for the second edition
 
-Games for Life’s 2026 Industry Report examines how adults aged 50 and older play, with game developers as its primary audience. I designed the 28-page report and built a reusable Figma template for future editions, establishing a consistent visual system for layouts, typography, and charts to support clear reading and data comparison. I also worked on the lab’s new website, documented in [a separate case study](/work/games-for-life/).
+Games for Life’s 2026 Industry Report examines how adults aged 50 and older play, with game developers as its primary audience. I designed the 28-page report and built a reusable Figma template for future editions, establishing a consistent visual system for layouts, typography, and charts to support clear reading and data comparison. Alongside the report, I also redesigned the lab’s website, bringing its games and research into a more accessible online experience. See the [website case study](/work/games-for-life/) for the broader project.
 
 The research and data came from the Games for Life team. Bob De Schutter supervised the project and had final editorial approval. **The report remains under embargo until its release; the pages shown here use placeholder text and figures.**
 
