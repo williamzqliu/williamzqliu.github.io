@@ -2985,11 +2985,12 @@ const facts = [
   }
 
   /* A link inside a sentence should be findable without pulling the eye off
-     the sentence, so it rests a step back from the accent and comes up to it
-     under the pointer. The rule mixes toward the page rather than toward the
-     ink, so both themes soften the same way. */
+     the sentence. Its resting colour is --link: a step back from the accent
+     on the dark page, the accent itself on paper, where a paler orange falls
+     under AA. Under the pointer it comes up to the accent and takes its rule.
+     Colour alone marks it, by choice: no underline at rest. */
   .prose a {
-    color: color-mix(in srgb, var(--accent) 90%, var(--bg));
+    color: var(--link);
     /* Half a pixel over the hairline. The rule only shows on hover, and at 1
        it read as thin against the type it sits under. */
     border-bottom: 1.5px solid transparent;

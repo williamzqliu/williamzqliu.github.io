@@ -113,9 +113,11 @@ const { label, title, href, year } = Astro.props;
     line-height: var(--lh-display);
     font-weight: var(--fw-display);
     letter-spacing: -0.015em;
-    /* A step lighter than --text-3: #837D6F on the light page, 3.8 : 1. The
-       year below takes the same ink, so the row is one tone. */
-    color: color-mix(in srgb, var(--text-3) 85%, var(--bg));
+    /* The quietest ink, --text-3 itself: 5.2 : 1 on the light page and 4.8 : 1
+       on the dark one, so the year below, which takes the same ink at the
+       small size, reads at AA. A step lighter than this was 3.8 : 1. The row
+       is one tone. */
+    color: var(--text-3);
     transition: color var(--dur-hover-out) var(--ease-out);
   }
 
@@ -125,7 +127,7 @@ const { label, title, href, year } = Astro.props;
     font-size: var(--fs-small);
     font-weight: var(--fw-medium);
     line-height: var(--lh-small);
-    color: color-mix(in srgb, var(--text-3) 85%, var(--bg));
+    color: var(--text-3);
     font-variant-numeric: tabular-nums;
     transition: color var(--dur-hover-out) var(--ease-out);
   }
