@@ -2536,6 +2536,11 @@ const facts = [
   .prose .process-steps[data-stack] {
     grid-template-columns: minmax(0, 1fr);
     row-gap: 0;
+    /* Closed by the same rule that opens it, at the same distance the rows
+       keep from their dividers, so a list the reader goes down ends on a line
+       rather than running into the next paragraph. */
+    padding-bottom: var(--sp-20);
+    border-bottom: var(--rule-hair) solid var(--rule);
   }
 
   .prose .process-steps[data-stack] li {
