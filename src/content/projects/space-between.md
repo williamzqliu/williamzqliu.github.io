@@ -125,9 +125,9 @@ The statement went through three drafts. The first described the brackets as an 
 
 </details>
 
-## A style guide for ten theses
+## A visual system for ten theses
 
-Each of the ten theses has an icon based on its subject. A thesis on communicating through a leash became a dog holding its own leash; one on emotional communication in Alzheimer’s care became the word *fade* dissolving into the background. A spiral inside an eye represents a thesis on visual illusions in charts.
+Each of the ten theses was paired with an icon based on its subject. A project on communicating through a leash became a dog holding its own leash; one on emotional communication in Alzheimer’s care uses the word *fade*, dissolving into the background; and a thesis on visual illusions in charts is represented by a spiral inside an eye.
 
 <figure data-width="prose">
   <img
@@ -138,10 +138,10 @@ Each of the ten theses has an icon based on its subject. A thesis on communicati
     loading="lazy"
     decoding="async"
   />
-  <figcaption>The three icons described above: the dog holding its own leash, the word <em>fade</em> dissolving, and the spiral inside an eye.</figcaption>
+  <figcaption>Three thesis icons: a dog holding its own leash, the word <em>fade</em> dissolving, and a spiral inside an eye.</figcaption>
 </figure>
 
-The poster at the top of this page brings all ten icons together: cream-colored silhouettes set against rounded squares in the exhibition’s accent colors, with details cut out to reveal the color beneath.
+The icon poster brings all ten together as cream-colored silhouettes against rounded squares in the exhibition’s accent colors. Cutout details reveal the color beneath.
 
 <figure>
   <div class="media-pair" data-stack style="--pair-split: 0.705fr 0.933fr">
@@ -162,13 +162,13 @@ The poster at the top of this page brings all ten icons together: cream-colored 
       decoding="async"
     />
   </div>
-  <figcaption>The first section of the style guide presents the type styles in PP Neue Montreal, the color palette with HEX values for screens and CMYK values for print, and examples of the thesis icons. The second section shows the exhibition title and its brackets in seven colors.</figcaption>
+  <figcaption>The style guide specifies PP Neue Montreal type styles, screen and print color values, and thesis icon examples. The adjacent page shows the exhibition title and brackets in seven color variations.</figcaption>
 </figure>
 
 <details>
-<summary>How the typeface was chosen</summary>
+<summary>Typeface selection</summary>
 
-Before settling on PP Neue Montreal for the style guide, we explored several typefaces for the title and exhibition statement, including Termina, IvyMode, New Astro, and Parabolica.
+Before settling on PP Neue Montreal for the style guide, we tested several typefaces for the exhibition title and statement. The trials paired Termina with IvyMode, tested New Astro, and paired Termina with Parabolica.
 
 <figure data-width="prose">
   <div class="media-pair" data-stack style="--pair-split: 0.592fr 0.480fr">
@@ -189,12 +189,14 @@ Before settling on PP Neue Montreal for the style guide, we explored several typ
       decoding="async"
     />
   </div>
-  <figcaption>The light trial shows an initial pairing of Termina with IvyMode, followed by an experiment with New Astro; the dark trial pairs Termina with Parabolica, followed by PP Neue Montreal.</figcaption>
+  <figcaption>The light trial pairs Termina with IvyMode before testing New Astro; the dark trial pairs Termina with Parabolica before settling on PP Neue Montreal.</figcaption>
 </figure>
 
 </details>
 
 ## The identity in use
+
+The bracket system carried across the exhibition space and its digital communications, from the entrance signage and display wall to the screen loop and Instagram posts.
 
 <figure>
   <video
@@ -211,7 +213,7 @@ Before settling on PP Neue Montreal for the style guide, we explored several typ
     data-nozoom
     aria-label="The screen loop on a dark background: pairs of colored brackets open on Space Between and MFA Thesis Exhibition, then on the exhibition dates and hours, the Center for Design, and the opening reception, and close again to clear each one."
   ></video>
-  <figcaption>The screen loop, made by Haolan Zhang and shown across two screens. Brackets frame the exhibition title, followed by the dates, venue, and opening reception details.</figcaption>
+  <figcaption>The screen loop, designed by Haolan Zhang, ran across two displays. Brackets frame the exhibition title and the key event details, including dates, venue, and opening reception.</figcaption>
 </figure>
 
 <figure>
@@ -233,7 +235,7 @@ Before settling on PP Neue Montreal for the style guide, we explored several typ
       decoding="async"
     />
   </div>
-  <figcaption>The exhibition identity on the Center for Design’s glass doors, and a closer view with my thesis panel for <a href="/work/inside-the-institution/">Inside the Institution</a> visible behind the glass.</figcaption>
+  <figcaption>The exhibition identity on the Center for Design’s glass doors, with my thesis panel for <a href="/work/inside-the-institution/">Inside the Institution</a> visible behind the glass.</figcaption>
 </figure>
 
 <figure>
@@ -275,5 +277,5 @@ Before settling on PP Neue Montreal for the style guide, we explored several typ
       decoding="async"
     />
   </div>
-  <figcaption>Instagram posts by Carmen Quintos: the exhibition announcement and the opening posts for two series, one introducing the designers and the other offering a behind-the-scenes look.</figcaption>
+  <figcaption>Instagram posts by Carmen Quintos: the exhibition announcement and opening posts for two series, one introducing the designers and the other offering a behind-the-scenes look.</figcaption>
 </figure>
