@@ -60,7 +60,7 @@ credits:
     - group: Special thanks
       people:
         - Fellow Design for Dignity students
-  note: "Icons from Lucide (ISC license). The steps on the Practice cards draw on Marshall Rosenberg’s Nonviolent Communication. The Games for Life team and I developed the research and card content, while Jani and I made most of the design decisions together. Claude assisted with production based on my specifications."
+  note: "Icons from Lucide (ISC license). Practice-card steps draw on Nonviolent Communication by Marshall Rosenberg. The research and card content were developed by the Games for Life team and me, and Jani and I made most of the design decisions together. Claude assisted with production based on my specifications."
   collapse: false
 ---
 
