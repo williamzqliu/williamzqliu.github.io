@@ -10,7 +10,8 @@ published: true
 draft: false
 stack:
   - WordPress
-  - HTML and CSS
+  - HTML
+  - CSS
   - JavaScript
 links:
   demo:
@@ -18,10 +19,14 @@ links:
     label: "Live Site"
 cover:
   # The live home page, 1440 wide with the scrollbar gutter cut and the
-  # Northeastern bar above the navigation cropped off, framed at 16:9 so the
-  # card and the head show the same picture. The hero is a video; this is the
-  # frame at 2.5 seconds, chosen by the user for the fuller view of both faces.
-  wide: "/media/games-for-life/home-desktop.webp"
+  # Northeastern bar above the navigation cropped off. The hero is a video;
+  # this is the frame at 2.5 seconds, chosen by the user for the fuller view of
+  # both faces. The head shows it as it is. The card floats it, with a soft
+  # shadow, on the report card's pale blue-grey (237, 240, 246) at 1/1.1 of the
+  # frame, centred, so the row's 1.1 hover zoom brings the screenshot to
+  # exactly the full frame.
+  wide: "/media/games-for-life/cover-card.webp"
+  heroWide: "/media/games-for-life/home-desktop.webp"
   heroWhole: true
   tone: "dark"
   alt: "The Games for Life home page on a desktop screen: the team’s logo and introduction over a video still of two smiling people playing a console game, with a red See our work button."
@@ -53,40 +58,17 @@ credits:
         - Celia Pearce
         - Casper Harteveld
         - Miso Kim
-  note: "The research, data, findings, games, photos, and videos belong to the Games for Life team. I designed and built the site and verified every change. AI tools, including Claude Code, helped with parts of the code, content preparation, and design review."
+  note: "The research, data, findings, games, photos, and videos are from the Games for Life team. I designed and built the website and verified every change. AI tools, including Claude Code, assisted with parts of the development process."
   collapse: false
 ---
 
 ## Put games at the center
 
-Games for Life at Northeastern University studies and crafts games and experiences for players across their entire lifespan. The team focuses on players the industry often overlooks. Through interdisciplinary research, the team advocates for inclusive game design and builds bridges between generations of players. The team wanted its games and research to reach a wider audience. From September to December 2026, I worked part-time with the team to redesign its website around that goal. Alongside the website, I also designed the team’s 2026 Industry Report, covered in [a separate case study](/work/games-for-life-report/).
+Games for Life at Northeastern University studies play across the lifespan and develops games and experiences for players often overlooked by the industry. To bring its games and research to a wider audience, I worked with the team from September to December 2026 to redesign its website. Alongside the website, I also designed the team’s 2026 Industry Report, covered in [a separate case study](/work/games-for-life-report/).
 
 Before the redesign, the homepage opened with a mission statement and statistics. Four projects appeared farther down the page, and games had no dedicated place in the navigation.
 
 I reorganized the homepage around what the team makes. A video of players now opens the page, followed by featured work that places games alongside research reports. I also added dedicated Games and News tabs, giving visitors more direct access to the team’s games, research, and recent activities.
-
-<figure>
-  <div class="compare">
-    <img
-      src="/media/games-for-life/home-before.webp"
-      alt="Before: the old home page, with a five-item navigation and a long mission statement over a video still of two people playing a console game."
-      width="1425"
-      height="900"
-      loading="lazy"
-      decoding="async"
-    />
-    <img
-      src="/media/games-for-life/home-after.webp"
-      alt="After: the new home page, with the team’s logo, a shorter introduction, a See our work button, and a seven-item navigation that includes Games and Research."
-      width="1425"
-      height="900"
-      loading="lazy"
-      decoding="async"
-    />
-    <input type="range" min="0" max="100" step="0.1" value="50" aria-label="Divider between the old home page, left, and the new one, right" />
-  </div>
-  <figcaption>Before and after: the old homepage on the left and the redesigned homepage on the right.</figcaption>
-</figure>
 
 <figure>
   <div class="media-pair" data-stack style="--pair-split: 1.459fr 0.462fr">
@@ -98,36 +80,65 @@ I reorganized the homepage around what the team makes. A video of players now op
       loading="lazy"
       decoding="async"
     />
-    <img
-      src="/media/games-for-life/home-phone.webp"
-      alt="The home page on a phone: the Games for Life logo, a Menu button, the team’s introduction over a video still of a smiling older woman, and the See our work button."
+    <video
+      src="/media/games-for-life/home-phone-scroll.mp4"
+      poster="/media/games-for-life/home-phone-scroll-poster.webp"
       width="780"
       height="1688"
-      loading="lazy"
-      decoding="async"
-    />
+      muted
+      loop
+      playsinline
+      controls
+      preload="none"
+      data-controls
+      aria-label="The home page on a phone: a swipe up from the opening video to Featured work, three swipes across the cards from Restless to the 2025 industry report, Brukel, and SAGE, then a short swipe up to the See all games and See all research buttons."
+    ></video>
   </div>
   <figcaption>Featured work below the opening video, alongside the homepage on a phone.</figcaption>
 </figure>
 
 <figure>
-  <div class="media-pair" style="--pair-split: minmax(0, 1fr)">
+  <div class="compare">
     <img
-      src="/media/games-for-life/old-home-projects.webp"
+      src="/media/games-for-life/home-before.webp"
+      alt="Before: the old home page, with a five-item navigation and a long mission statement over a video still of two people playing a console game."
+      width="1425"
+      height="852"
+      loading="lazy"
+      decoding="async"
+    />
+    <img
+      src="/media/games-for-life/home-after.webp"
+      alt="After: the new home page, with the team’s logo, a shorter introduction, a See our work button, and a seven-item navigation that includes Games and Research."
+      width="1425"
+      height="852"
+      loading="lazy"
+      decoding="async"
+    />
+    <input type="range" min="0" max="100" step="0.1" value="50" aria-label="Divider between the old home page, left, and the new one, right" />
+  </div>
+  <figcaption>Before and after: the old homepage on the left and the redesigned homepage on the right.</figcaption>
+</figure>
+
+<figure>
+  <div class="compare">
+    <img
+      src="/media/games-for-life/games-before.webp"
       alt="Before: the Featured Projects section of the old home page, four cards for SAGE, Brukel, eBee, and Embrace, each with an image, an underlined title, and a long paragraph of description."
       width="1425"
-      height="715"
+      height="1192"
       loading="lazy"
       decoding="async"
     />
     <img
-      src="/media/games-for-life/games.webp"
+      src="/media/games-for-life/games-after.webp"
       alt="After: the Games page, with a side menu for Digital Games and Board Games, and entries for Restless, Brukel, and Embrace, each with a screenshot, a short description, genre and platform tags, and for Brukel a list of awards."
       width="1425"
-      height="1240"
+      height="1192"
       loading="lazy"
       decoding="async"
     />
+    <input type="range" min="0" max="100" step="0.1" value="50" aria-label="Divider between the old Featured Projects section, left, and the new Games page, right" />
   </div>
   <figcaption>Before and after: games among the four featured projects on the old homepage, and the new Games page, which gives each entry a consistent format, including its genre, platform, description, and awards.</figcaption>
 </figure>
@@ -218,7 +229,7 @@ Each research entry follows a consistent format: a title linked to its source or
     src="/media/games-for-life/ia-before-after.webp"
     alt="Two columns. Old site, five items: Home, Publications, Our Team, Get Connected!, and Contact Us, each with an arrow to its new tab. New site, seven tabs and 17 pages: Home; Games, new, one page for digital and board games; Research, with Projects, Papers, Reports, Articles, Guides, Related Papers, and the 2025 report; News, new, with Updates &amp; Events, In the Media, and Talks &amp; Videos; Team, with Team, Affiliates and Partners, and Our Imperative; Get involved; and Contact."
     width="1872"
-    height="927"
+    height="916"
     loading="lazy"
     decoding="async"
   />
