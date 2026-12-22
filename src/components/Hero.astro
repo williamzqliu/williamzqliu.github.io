@@ -6,7 +6,8 @@ import IdentityLine from './IdentityLine.astro';
 //      the name emphasised inside the sentence rather than lifted out of it.
 //   2. Two work statements, set identically so they read as two related
 //      thoughts rather than a headline and a subtitle.
-//   3. The pronunciation, small, tucked under the name.
+//   3. The pronunciation, small, tucked under the name, with the name to
+//      call me by on the line below it.
 //
 // The dictionary reference is carried by placement and treatment only — no
 // "pronounced", no separator, no part-of-speech labels.
@@ -20,13 +21,17 @@ interface Props {
   respelling?: string;
   /** Lead-in for the respelling — a label, so it sits a weight below it. */
   respellingLabel?: string;
+  /** Another name to call me by, on its own line under the respelling. */
+  alias?: string;
+  /** Lead-in for the alias, styled like `respellingLabel`. */
+  aliasLabel?: string;
   /** Two lines, styled identically. Authored here, so `<strong>` markup in
       them is trusted content rather than user input. */
   statements: string[];
   /** Omit until the numbers are real. An empty row is better than a wrong one. */
 }
 
-const { greeting, name, respelling, respellingLabel, statements } = Astro.props;
+const { greeting, name, respelling, respellingLabel, alias, aliasLabel, statements } = Astro.props;
 ---
 
 <section class="hero">
@@ -41,6 +46,8 @@ const { greeting, name, respelling, respellingLabel, statements } = Astro.props;
             name={name}
             respelling={respelling}
             respellingLabel={respellingLabel}
+            alias={alias}
+            aliasLabel={aliasLabel}
           />
         )
       }

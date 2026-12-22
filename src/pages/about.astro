@@ -18,7 +18,7 @@ const portrait = PORTRAIT_CANDIDATES.find((file) =>
 ---
 
 <Base
-  title="About — Zhuoqi Liu"
+  title="About — Zhuoqi (William) Liu"
   description="Product and information designer based in Boston, designing interfaces and visual explanations for complex information."
   current="/about"
 >
@@ -27,9 +27,10 @@ const portrait = PORTRAIT_CANDIDATES.find((file) =>
       {/* Same composition as the homepage, one size instead of two: on this
           page the line is a page title, not the opening moment. */}
       <div class="about__identity">
-        {/* Pronunciation parked for now — it still runs on the homepage, and
-            IdentityLine renders it again the moment `respelling` comes back. */}
-        <IdentityLine as="h1" greeting="Hi, I’m" name="Zhuoqi." />
+        {/* The homepage has already given the pronunciation and the name to
+            call me by, so this title carries the short name in brackets, the
+            same form as the site name, and no note under it. */}
+        <IdentityLine as="h1" greeting="Hi, I’m" name="Zhuoqi (Will)." />
       </div>
 
       <div class="about__grid" data-totop-from>

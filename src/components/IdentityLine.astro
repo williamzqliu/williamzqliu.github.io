@@ -13,6 +13,11 @@
 // that used to sit beside it was dropped — a transcription most readers cannot
 // parse is decoration, not help. The whole line is italic; the lead-in comes
 // in separately so it can sit a weight below the respelling it introduces.
+//
+// An optional second name, the one people can call me by, takes its own line
+// under the respelling in the same treatment: the name in the heading stays
+// the name, and the other one is offered, not swapped in. It lives inside the
+// same `.idl__say` block so the homepage intro reveals the two lines as one.
 
 interface Props {
   /** Stays in the main text colour. */
@@ -23,11 +28,15 @@ interface Props {
   respelling?: string;
   /** Lead-in for the respelling — a label, so it sits a weight below it. */
   respellingLabel?: string;
+  /** Another name to call me by, on its own line under the respelling. */
+  alias?: string;
+  /** Lead-in for the alias, styled like `respellingLabel`. */
+  aliasLabel?: string;
   /** `h1` on a page whose title this is, `p` where a heading already exists. */
   as?: 'h1' | 'h2' | 'p';
 }
 
-const { greeting, name, respelling, respellingLabel, as: Tag = 'p' } = Astro.props;
+const { greeting, name, respelling, respellingLabel, alias, aliasLabel, as: Tag = 'p' } = Astro.props;
 ---
 
 <Tag class="idl">
@@ -39,14 +48,31 @@ const { greeting, name, respelling, respellingLabel, as: Tag = 'p' } = Astro.pro
     <span class="idl__name">{name}</span>
 
     {
-      respelling && (
+      (respelling || alias) && (
         <span class="idl__say">
-          {respellingLabel && (
+          {respelling && (
             <>
-              <span class="idl__saylabel">{respellingLabel}</span>{' '}
+              {respellingLabel && (
+                <>
+                  <span class="idl__saylabel">{respellingLabel}</span>{' '}
+                </>
+              )}
+              {respelling}
             </>
           )}
-          {respelling}
+          {/* A word space before the block, so the two lines do not run
+              together when copied or read aloud. */}
+          {respelling && alias && ' '}
+          {alias && (
+            <span class="idl__alias">
+              {aliasLabel && (
+                <>
+                  <span class="idl__saylabel">{aliasLabel}</span>{' '}
+                </>
+              )}
+              {alias}
+            </span>
+          )}
         </span>
       )
     }
@@ -104,6 +130,12 @@ const { greeting, name, respelling, respellingLabel, as: Tag = 'p' } = Astro.pro
     font-weight: var(--fw-strong);
     letter-spacing: 0;
     color: color-mix(in srgb, var(--accent) 75%, var(--bg));
+  }
+
+  /* Its own line, same size and tint, no extra space: the respelling and the
+     alias are one note under the name, read top to bottom. */
+  .idl__alias {
+    display: block;
   }
 
   /* A step lighter and a shade paler than what it introduces: the label is not
