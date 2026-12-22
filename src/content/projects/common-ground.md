@@ -38,14 +38,14 @@ credits:
     - Figma Slides
     - Adobe Illustrator
   team:
-    - group: Market research, cards, logo, and service blueprint
+    - group: Market research, card design (All Ears, On Call, and House Call), logo, and service blueprint
       people:
         - Zhuoqi Liu
     - group: Territory map
       people:
         - Zhuoqi Liu
         - Harshita Rajesh Chawan
-    - group: Service accessories and storyboard art
+    - group: Home Base, Ground Rules, The Rotation, and storyboard illustrations
       people:
         - Janina Christopher
     - group: Persona design
@@ -57,7 +57,7 @@ credits:
         - Miso Kim
     - group: Special thanks
       people:
-        - Design for Dignity classmates
+        - Fellow Design for Dignity students
   note: "Icons from Lucide (ISC license). Practice-card steps draw on Nonviolent Communication by Marshall Rosenberg. The research and card content were developed by the Games for Life team and me, and Jani and I made most of the design decisions together. Claude assisted with building the Figma layouts and preparing print files based on my specifications."
   collapse: false
 ---
