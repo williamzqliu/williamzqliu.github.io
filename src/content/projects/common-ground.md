@@ -13,16 +13,14 @@ stack:
   - Figma Slides
 links: {}
 cover:
-  # Photos from the class test on December 14, 2026. The one photo that shows
-  # classmates' faces is not used. The card is the densest corner of the
-  # cards; the head keeps the board's own title and the cards below it, at
-  # 3:2 like Suzhou's head.
+  # Photo from the class test on December 14, 2026, cropped to the densest
+  # corner of the cards; the card and the head use the same picture. The one
+  # photo that shows classmates' faces is not used.
   wide: "/media/common-ground/cover-card.webp"
-  heroWide: "/media/common-ground/hero-kit.webp"
   heroWhole: true
   tone: "light"
-  alt: "A blank Home Base board on a classroom table, with All Ears cards spread along its lower edge: a stack of Reflect cards, an orange BTW card, a Topic card, and red Practice cards."
-  caption: "The kit on the table before House rules night: a blank Home Base and the All Ears cards."
+  alt: "All Ears cards spread on a classroom table beside the corner of a blank Home Base: a stack of Reflect cards, an orange BTW card, a Topic card, red Practice cards, and the How to play card."
+  caption: "The All Ears cards on the table before House rules night, beside the corner of a blank Home Base."
 quickFacts:
   - label: "Role"
     value: "Market research, card system and logo design, service blueprint"
@@ -71,7 +69,7 @@ credits:
 
 ## A kit for the talk no one wants to start
 
-The kit has six pieces: Home Base, a wall board; Ground Rules, a signed agreement; The Rotation, a chore chart; On Call, a monthly role; All Ears, a card deck; and House Call, an invite. Housemates print it and run it themselves, with no app and no staff in the home, so the rules on the board belong to the house.
+The kit has six pieces: Home Base, a wall board; Ground Rules, a signed agreement; The Rotation, a chore chart; On Call, a monthly role; All Ears, a card deck; and House Call, an invite. Housemates print it and run it themselves, with no app and no staff in the home, and the rules on the board belong to the house.
 
 <figure data-width="prose">
   <img
@@ -83,6 +81,20 @@ The kit has six pieces: Home Base, a wall board; Ground Rules, a signed agreemen
     decoding="async"
   />
   <figcaption>The six items in the kit, from our final presentation.</figcaption>
+</figure>
+
+I also designed the Common Ground logo. Its wordmark is set in Manjari, sized so the letter strokes match the outline of the mark, and it appears in slate on light backgrounds and in off-white on slate.
+
+<figure data-width="prose">
+  <img
+    src="/media/common-ground/logo-brand.webp"
+    alt="The Common Ground logo in color: a mark of three overlapping rings in terracotta, sage, and mustard around a small slate shape, beside the lowercase wordmark common ground in slate. Below it, six brand color swatches with names and hex values: forest green, sage, slate, terracotta, mustard, and off-white."
+    width="1200"
+    height="530"
+    loading="lazy"
+    decoding="async"
+  />
+  <figcaption>The logo and the six brand colors, which also color the kit and its card sets.</figcaption>
 </figure>
 
 <details>
@@ -101,7 +113,7 @@ I designed All Ears, On Call, and House Call.
 
 ## Why small problems grow
 
-I looked at four tools students already use, and each covers one moment: finding a roommate, splitting money, or dealing with a fight. Nothing helps with the dishes, guests, and noise in between. Our own roommate stories showed why that gap matters: small problems grow because no one wants to be the one who brings them up, so the kit had to make speaking up easy.
+I looked at four tools students already use, and each covers one moment: finding a roommate, splitting money, or dealing with a fight. Nothing helps with the dishes, guests, and noise in between. Our own roommate stories showed why that gap matters: no one wants to be the one who brings a problem up. The kit had to make speaking up easy.
 
 <figure>
   <img
@@ -112,7 +124,7 @@ I looked at four tools students already use, and each covers one moment: finding
     loading="lazy"
     decoding="async"
   />
-  <figcaption>Four tools by lease stage: Roomsurf before move-in, Splitwise for shared costs, Roompact and Northeastern’s mediation office for conflict.</figcaption>
+  <figcaption>Four tools and services by lease stage: Roomsurf before move-in, Splitwise for shared costs, Roompact and Northeastern’s mediation office for conflict.</figcaption>
 </figure>
 
 <details>
@@ -158,8 +170,8 @@ After our November 30 presentation, Professor Kim’s feedback was that the serv
       decoding="async"
     />
     <img
-      src="/media/common-ground/home-base-blank.webp"
-      alt="The printed Home Base board on a table, blank except for its title, home base, inside a thick black border."
+      src="/media/common-ground/home-base-design.webp"
+      alt="The Home Base design: a wide off-white board inside a dark green frame, with home base in large letters at the top left and the line let’s touch base at the top right, and the rest left blank."
       width="1200"
       height="800"
       loading="lazy"
@@ -204,7 +216,7 @@ To test the idea, we followed Mei, a 24-year-old graduate student who moves into
 
 ## Cards that make speaking up ordinary
 
-I designed the cards so that raising a problem feels like taking your turn in a game. Each card type has its own color from the team palette, so a house can tell at a glance which cards belong to which moment.
+I designed the cards so that raising a problem feels like taking your turn in a game. Each set of All Ears cards has its own color from the team palette: sage for Ask, terracotta for the Practice talk cards, mustard for the monthly topic and BTW cards, and forest green for Reflect. A house can tell at a glance which cards belong to which moment.
 
 <figure>
   <img
@@ -253,7 +265,7 @@ I designed the cards so that raising a problem feels like taking your turn in a 
       loading="lazy"
       decoding="async"
     />
-    <figcaption><strong>Practice.</strong> The blunt line is made up, so it is safe to practice on, and the house then agrees on how it wants to be reminded.</figcaption>
+    <figcaption><strong>Practice.</strong> The blunt line is made up, so practicing on it feels safe. The card also suggests asking a housemate to show how they would want to hear it.</figcaption>
   </figure>
   <figure>
     <img
@@ -298,6 +310,18 @@ House rules go stale when someone moves in or a new semester starts. The kit com
     decoding="async"
   />
   <figcaption>The service blueprint across five moments, from the first House Call to renewal.</figcaption>
+</figure>
+
+<figure>
+  <img
+    src="/media/common-ground/blueprint-lanes.webp"
+    alt="Two lanes of the service blueprint redrawn larger across six moments, from finding the kit to a new semester or renewal. Onstage, the housemate On Call takes the first turn at house rules night; checks supplies, runs the check-in, and passes the card on at the monthly check-in; and calls an extra check-in after a big change. Backstage, the Common Ground team keeps the kit up to date, and collecting shared rules and cards is marked as proposed."
+    width="1872"
+    height="710"
+    loading="lazy"
+    decoding="async"
+  />
+  <figcaption>The onstage and backstage lanes, redrawn larger from the blueprint: On Call steps in at three moments, and the team behind the kit only keeps it up to date.</figcaption>
 </figure>
 
 <details>
