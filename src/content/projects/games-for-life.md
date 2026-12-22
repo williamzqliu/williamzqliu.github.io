@@ -34,7 +34,6 @@ credits:
   skills:
     - Information architecture
     - Web design
-    - Data visualization
     - Accessibility review
   tools:
     - WordPress block editor
@@ -53,7 +52,7 @@ credits:
         - Celia Pearce
         - Casper Harteveld
         - Miso Kim
-  note: "The research, data, findings, games, photos, and videos belong to the Games for Life team. I led the site’s design and implementation, defining requirements, making design decisions, and reviewing, debugging, and verifying changes throughout the process. AI tools, including Claude Code, supported parts of the coding, content preparation, and design-review process."
+  note: "The research, data, findings, games, photos, and videos belong to the Games for Life team. I designed and built the site and verified every change. AI tools, including Claude Code, helped with parts of the code, content preparation, and design review."
   collapse: false
 ---
 
@@ -124,11 +123,23 @@ I rebuilt the home page around what the lab makes. Video of players opens the pa
 
 ## Collecting the team's past work
 
-The old site showed only part of what the team had done. I set out to gather every team member's public work related to the lab, going back to 2008: papers and reports, talks and podcasts, press coverage, articles the team wrote, games, awards, and grants. The result is one list of 95 resources, kept as a document the team can maintain. I decided which 90 went on the site and added them in batches, each one checked on the page before the next. Where the old site already described a paper or article, I carried its text over word for word, so the team's own descriptions stayed with each entry.
+The old site showed only part of the team's work. I gathered every team member's public work related to the lab, going back to 2008, from papers, talks, and press coverage to games, awards, and grants, into one list of 95 resources that the team can maintain. I chose the 90 that went on the site and added them in batches, checking each batch on the page before the next. Where the old site already described a paper or article, I kept its text word for word, so the team's own descriptions stayed with each entry.
 
-Links, dates, and author lists were checked against Crossref, OpenAlex, and arXiv by script, and I looked up by hand the dates those sources could not give. In the Media now links three news stories that the old site had copied in full to their original articles.
+I checked links, dates, and author lists against Crossref, OpenAlex, and arXiv with scripts, and looked up by hand the dates those sources could not give. The old site had copied three news stories in full. In the Media now links to the originals.
 
-The structure followed from what the list contained. Research became six pages (Projects, Papers, Reports, Articles, Guides, and Related Papers), each grouped by year, with recent key papers marked Featured. News became Updates & Events, In the Media, and Talks & Videos. Team became Team, Affiliates and Partners, and Our Imperative. I gave every research entry the same format: a title linked to the source or DOI and matching the DOI record, the venue, the type, and the authors with team members in bold.
+I rebuilt the navigation around that list, from five items to seven tabs and 17 pages, and gave every research entry one format: a title linked to its source or DOI and matching the DOI record, the venue, the type, and the authors, with team members in bold.
+
+<figure>
+  <img
+    src="/media/games-for-life/ia-before-after.webp"
+    alt="Two columns. Old site, five items: Home, Publications, Our Team, Get Connected!, and Contact Us, each with an arrow to its new tab. New site, seven tabs and 17 pages: Home; Games, new, one page for digital and board games; Research, with Projects, Papers, Reports, Articles, Guides, Related Papers, and the 2025 report; News, new, with Updates &amp; Events, In the Media, and Talks &amp; Videos; Team, with Team, Affiliates and Partners, and Our Imperative; Get involved; and Contact."
+    width="1872"
+    height="860"
+    loading="lazy"
+    decoding="async"
+  />
+  <figcaption>Each old item became one of the seven new tabs, and Games and News are new. Research pages are grouped by year, with recent key papers marked Featured.</figcaption>
+</figure>
 
 <figure>
   <div class="compare">
@@ -155,15 +166,32 @@ The structure followed from what the list contained. Research became six pages (
 
 ## Designing for the people the lab studies
 
-I designed the site on the premise that many of its readers are older players like the ones the lab works with, so I set rules for every page before polishing any single one. All text in the lab's part of each page is set at 18 pixels or larger, and text should meet WCAG AA contrast. Every link and control should be at least 44 pixels tall so it can be tapped reliably. Focus rings appear for keyboard users only, and the hero video has a pause button and starts paused when a visitor's system asks for reduced motion.
+I assumed many of the site's readers are older adults, like the players the lab works with, and set rules for every page before polishing any one of them:
+
+- Text at 18 px or larger, aiming for WCAG AA contrast
+- Links and controls at least 44 px tall
+- Focus rings for keyboard users only
+- A pause button on the hero video, which starts paused when a visitor's system asks for reduced motion
 
 I then checked 12 of the 17 pages against these rules on desktop and phone and fixed every miss.
 
+<figure>
+  <img
+    src="/media/games-for-life/a11y-details.webp"
+    alt="Four close-ups from the live home page: the navigation with a red focus ring around the Games tab; the introduction paragraph in large white text; the red See our work button; and the round pause button over the hero video."
+    width="1872"
+    height="1050"
+    loading="lazy"
+    decoding="async"
+  />
+  <figcaption>Close-ups from the live home page: a 44 px tab with its keyboard focus ring, 24 px introduction text, a 51 px button, and the 48 px pause button.</figcaption>
+</figure>
+
 ## The 2025 report, rebuilt for phones
 
-The lab's 2025 industry report existed as a two-page-spread PDF, which is hard to read on a phone. I rebuilt it as a web page. The bar charts are now real tables that a script draws as bars, so screen readers and search engines get the numbers as text. I redrew three charts that had no printed values to the proportions measured from the PDF's own shapes, so they show the same picture without suggesting numbers the report never gave.
+The lab's 2025 industry report existed as a two-page-spread PDF, which is hard to read on a phone. I rebuilt it as a web page. The bar charts are now real tables that a script draws as bars, so screen readers and search engines get the numbers as text. Three charts had no printed values. I redrew them from the shapes in the PDF, so they look the same without adding numbers the report never gave.
 
-Before the rebuild I ran an AI design-review tool over the earlier web version and chose from the options its critique raised: key findings at the top in the report's own wording, a contents bar that marks the current section, and no table repeating a chart.
+Before the rebuild, I ran an AI design-review tool over the earlier web version. It suggested several changes, and I kept three: key findings at the top in the report's own wording, a contents bar that marks the current section, and no table repeating a chart.
 
 <figure data-width="prose">
   <div class="media-pair" style="--pair-split: 1fr 1fr">
@@ -189,8 +217,33 @@ Before the rebuild I ran an AI design-review tool over the earlier web version a
 
 ## Making the site easy to hand over
 
-The site had to outlast my contract. Early pages each carried their own copy of the styles and scripts, which meant one change had to be made 17 times. I moved all of it into two shared WordPress patterns, so teammates edit ordinary blocks and one change to the style pattern reaches every page. That cut the stored page content from 1,977 KB to 295 KB.
+The site had to outlast my contract. Early pages each carried their own copy of the styles and scripts, and one change had to be made 17 times. I moved all of it into two shared WordPress patterns: teammates now edit ordinary blocks, and one change to the style pattern reaches every page. Stored page content fell from 1,977 KB to 295 KB.
 
-The merged version was tested in every interaction state (default, hover, keyboard focus, press, and open menu) across all 17 pages at 17 screen widths, on desktop and on touch screens, and at six of those widths with reduced motion. The test found seven regressions, and all of them were fixed before launch.
+I tested the merged version on all 17 pages at 17 screen widths, in every interaction state, on desktop and touch screens, and repeated six of the widths with reduced motion. The test found seven regressions, and I fixed all of them before launch.
 
-I launched the new site on December 20, 2026. Before switching, I archived the old site. The two WordPress sites have no tool to copy pages between them, so the 17 pages and the two shared patterns were rebuilt on the live site one at a time. A logged-out comparison with the staging copy then matched element by element. I also wrote a handoff guide covering how the pages and patterns fit together, which IDs belong to which page, and what not to delete.
+<div class="media-pair" data-stack style="--pair-split: 1fr 0.896fr">
+  <figure>
+    <img
+      src="/media/games-for-life/handoff-patterns.webp"
+      alt="Before: seventeen page tiles, each holding its own copy of styles and scripts, 1,977 KB of stored page content. After: two shared WordPress patterns, a style pattern and a script pattern, used by every page, 295 KB."
+      width="900"
+      height="900"
+      loading="lazy"
+      decoding="async"
+    />
+    <figcaption>The styles and scripts moved out of every page into two shared patterns.</figcaption>
+  </figure>
+  <figure>
+    <img
+      src="/media/games-for-life/handoff-tests.webp"
+      alt="A grid of 17 pages by 17 screen widths. Each cell was tested in five states, default, hover, keyboard focus, press, and open menu, on desktop and on touch screens, with six widths repeated under reduced motion. Seven regressions were found and fixed before launch."
+      width="900"
+      height="1004"
+      loading="lazy"
+      decoding="async"
+    />
+    <figcaption>The test covered 289 page and width pairs, each in five interaction states.</figcaption>
+  </figure>
+</div>
+
+I launched the new site on December 20, 2026. Before switching, I archived the old site. The two WordPress sites have no tool to copy pages between them, so I rebuilt the 17 pages and the two shared patterns on the live site one at a time. A logged-out comparison with the staging copy then matched element by element. I also wrote a handoff guide covering how the pages and patterns fit together, which IDs belong to which page, and what not to delete.
