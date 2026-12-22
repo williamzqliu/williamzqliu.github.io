@@ -272,8 +272,8 @@ I designed the cards to make raising a problem feel like taking a turn in a game
     <img
       src="/media/common-ground/house-call.webp"
       alt="The House Call card: a terracotta panel titled House Call with the words Snacks welcome, beside a form addressed to everyone in the house, with a line for the sender, two checkboxes for house rules night or an extra check-in, and a line for when."
-      width="716"
-      height="500"
+      width="2148"
+      height="1500"
       loading="lazy"
       decoding="async"
     />
@@ -283,8 +283,8 @@ I designed the cards to make raising a problem feel like taking a turn in a game
     <img
       src="/media/common-ground/ask.webp"
       alt="An Ask card on sage green, level 1, reading: What would make this place feel like home to you?"
-      width="358"
-      height="500"
+      width="1074"
+      height="1500"
       loading="lazy"
       decoding="async"
     />
@@ -297,8 +297,8 @@ I designed the cards to make raising a problem feel like taking a turn in a game
     <img
       src="/media/common-ground/practice-groceries.webp"
       alt="A Practice card on terracotta, level 2, titled Groceries, with a blunt line about someone using your groceries without asking, three numbered steps to say it your way, and an example answer printed upside down."
-      width="358"
-      height="500"
+      width="1074"
+      height="1500"
       loading="lazy"
       decoding="async"
     />
@@ -308,8 +308,8 @@ I designed the cards to make raising a problem feel like taking a turn in a game
     <img
       src="/media/common-ground/on-call.webp"
       alt="The On Call card: a mustard panel with lines for who is on call this month, who is next, and the next check-in date, beside a list of duties for most days, when a rule is broken, and when something big changes."
-      width="716"
-      height="500"
+      width="2148"
+      height="1500"
       loading="lazy"
       decoding="async"
     />
