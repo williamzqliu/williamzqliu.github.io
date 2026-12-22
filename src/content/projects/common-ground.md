@@ -43,10 +43,10 @@ credits:
       people:
         - Zhuoqi Liu
         - Harshita Rajesh Chawan
-    - group: service assesories and Storyboard art
+    - group: Service accessories and storyboard art
       people:
         - Janina Christopher
-    - group: Persona Card
+    - group: Persona design
       people:
         - Harshita Rajesh Chawan
         - Janina Christopher
