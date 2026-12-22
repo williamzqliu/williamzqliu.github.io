@@ -2,7 +2,7 @@
 title: "Games for Life Website"
 year: 2026
 dates: "Sep 2026 – Dec 2026"
-blurb: "A new website for Northeastern’s Games for Life lab, rebuilt around its games and made accessible for the older players it studies."
+blurb: "A new website for Northeastern’s Games for Life team, rebuilt around its games and made accessible for the older players it studies."
 tags: ["information-design"]
 tracks: ["design"]
 category: "interfaces-experiences"
@@ -17,13 +17,14 @@ links:
     href: "https://gamesforlife.sites.northeastern.edu/"
     label: "Live Site"
 cover:
-  # The live home page on launch day, 1440 wide with the scrollbar gutter cut,
-  # framed at 16:9 so the card and the head show the same picture. The hero is
-  # a video; this is the frame at 7.5 seconds, chosen for both faces.
+  # The live home page, 1440 wide with the scrollbar gutter cut and the
+  # Northeastern bar above the navigation cropped off, framed at 16:9 so the
+  # card and the head show the same picture. The hero is a video; this is the
+  # frame at 2.5 seconds, chosen by the user for the fuller view of both faces.
   wide: "/media/games-for-life/home-desktop.webp"
   heroWhole: true
   tone: "dark"
-  alt: "The Games for Life home page on a desktop screen: the lab’s logo and introduction over a video still of two smiling people playing a console game, with a red See our work button."
+  alt: "The Games for Life home page on a desktop screen: the team’s logo and introduction over a video still of two smiling people playing a console game, with a red See our work button."
   caption: "The new homepage, launched December 20, 2026."
 quickFacts:
   - label: "Role"
@@ -58,11 +59,11 @@ credits:
 
 ## Put games at the center
 
-Games for Life is a Northeastern lab that studies play across the lifespan and develops games and experiences for older adults, a group often overlooked by the game industry. The team wanted its games and research to reach a wider audience. From September to December 2026, I worked part-time with the lab to redesign its website around that goal. Alongside the website, I also designed the lab’s 2026 Industry Report, covered in [a separate case study](/work/games-for-life-report/).
+Games for Life at Northeastern University studies and crafts games and experiences for players across their entire lifespan. The team focuses on players the industry often overlooks. Through interdisciplinary research, the team advocates for inclusive game design and builds bridges between generations of players. The team wanted its games and research to reach a wider audience. From September to December 2026, I worked part-time with the team to redesign its website around that goal. Alongside the website, I also designed the team’s 2026 Industry Report, covered in [a separate case study](/work/games-for-life-report/).
 
 Before the redesign, the homepage opened with a mission statement and statistics. Four projects appeared farther down the page, and games had no dedicated place in the navigation.
 
-I reorganized the homepage around what the lab makes. A video of players now opens the page, followed by featured work that places games alongside research reports. I also added dedicated Games and News tabs, giving visitors more direct access to the lab’s games, research, and recent activities.
+I reorganized the homepage around what the team makes. A video of players now opens the page, followed by featured work that places games alongside research reports. I also added dedicated Games and News tabs, giving visitors more direct access to the team’s games, research, and recent activities.
 
 <figure>
   <div class="compare">
@@ -76,7 +77,7 @@ I reorganized the homepage around what the lab makes. A video of players now ope
     />
     <img
       src="/media/games-for-life/home-after.webp"
-      alt="After: the new home page, with the lab’s logo, a shorter introduction, a See our work button, and a seven-item navigation that includes Games and Research."
+      alt="After: the new home page, with the team’s logo, a shorter introduction, a See our work button, and a seven-item navigation that includes Games and Research."
       width="1425"
       height="900"
       loading="lazy"
@@ -99,7 +100,7 @@ I reorganized the homepage around what the lab makes. A video of players now ope
     />
     <img
       src="/media/games-for-life/home-phone.webp"
-      alt="The home page on a phone: the Games for Life logo, a Menu button, the lab’s introduction over a video still of a smiling older woman, and the See our work button."
+      alt="The home page on a phone: the Games for Life logo, a Menu button, the team’s introduction over a video still of a smiling older woman, and the See our work button."
       width="780"
       height="1688"
       loading="lazy"
@@ -110,20 +111,67 @@ I reorganized the homepage around what the lab makes. A video of players now ope
 </figure>
 
 <figure>
-  <img
-    src="/media/games-for-life/games.webp"
-    alt="The Games page: a side menu for Digital Games and Board Games, and entries for Restless, Brukel, and Embrace, each with a screenshot, a short description, genre and platform tags, and for Brukel a list of awards."
-    width="1425"
-    height="1240"
-    loading="lazy"
-    decoding="async"
-  />
-  <figcaption>The Games page gives each entry a consistent format, including its genre, platform, description, and awards.</figcaption>
+  <div class="media-pair" style="--pair-split: minmax(0, 1fr)">
+    <img
+      src="/media/games-for-life/old-home-projects.webp"
+      alt="Before: the Featured Projects section of the old home page, four cards for SAGE, Brukel, eBee, and Embrace, each with an image, an underlined title, and a long paragraph of description."
+      width="1425"
+      height="715"
+      loading="lazy"
+      decoding="async"
+    />
+    <img
+      src="/media/games-for-life/games.webp"
+      alt="After: the Games page, with a side menu for Digital Games and Board Games, and entries for Restless, Brukel, and Embrace, each with a screenshot, a short description, genre and platform tags, and for Brukel a list of awards."
+      width="1425"
+      height="1240"
+      loading="lazy"
+      decoding="async"
+    />
+  </div>
+  <figcaption>Before and after: games among the four featured projects on the old homepage, and the new Games page, which gives each entry a consistent format, including its genre, platform, description, and awards.</figcaption>
 </figure>
 
-## Make the lab’s work easier to find
 
-The old site showed only part of the team’s work. I gathered its public work related to the lab, going back to 2008, and brought together research papers, talks, press coverage, games, awards, and grants. I compiled 95 resources and selected 90 for the new site.
+I also separated the sign-up and contact routes by audience. The old site used a shared mailing-list form for the homepage and Get Connected! page, while its Contact Us page directed older players, researchers, developers, and students to a single message form.
+
+The new homepage has a short mailing-list sign-up, while Get involved gives players, families, students, and developers a dedicated way to sign up for studies and updates. Contact now offers three paths: players and families are directed to Get involved; researchers, developers, and partners can use a collaboration form; and journalists reach the same form with Media inquiry already selected.
+
+<figure>
+  <div class="compare">
+    <img
+      src="/media/games-for-life/contact-before.webp"
+      alt="Before: the old Contact Us page, headed Help Us Make Better Games for Everyone!, with one introduction addressed to older gamers, researchers, game developers, and students, above a single form for name, email, subject, and message."
+      width="1424"
+      height="960"
+      loading="lazy"
+      decoding="async"
+    />
+    <img
+      src="/media/games-for-life/contact-after.webp"
+      alt="After: the new Contact page, headed Get in touch, with three cards for players and families, for researchers, developers, and partners, and for journalists and media, above a form that asks what the message is about."
+      width="1424"
+      height="960"
+      loading="lazy"
+      decoding="async"
+    />
+    <input type="range" min="0" max="100" step="0.1" value="50" aria-label="Divider between the old Contact Us page, left, and the new Contact page, right" />
+  </div>
+  <figcaption>Before and after: the old Contact Us page used one message form for all visitors. The redesigned Contact page directs visitors to different routes based on their needs.</figcaption>
+</figure>
+
+<details>
+<summary>Form behavior and accessibility</summary>
+
+The redesign replaced two shared forms with three separate forms, each with its own entry point: the homepage, Get involved, and Contact. The Get involved form retains the seven self-description options from the previous site.
+
+Form labels are 18 px. Empty submissions trigger written error messages for individual fields rather than relying on color alone, and links have tap targets of at least 44 px. Unfinished form drafts remain in the current browser tab for 30 minutes before being cleared, so contact details are not left behind on shared computers.
+
+</details>
+
+## Make the team’s work easier to find
+
+The old site showed only part of the team’s work. I gathered its public work related to the initiative, going back to 2008, and brought together research papers, talks, press coverage, games, awards, and grants. I compiled 95 resources and selected 90 for the new site.
 
 <div class="stat-strip">
   <div class="stat-strip__cell">
@@ -170,7 +218,7 @@ Each research entry follows a consistent format: a title linked to its source or
     src="/media/games-for-life/ia-before-after.webp"
     alt="Two columns. Old site, five items: Home, Publications, Our Team, Get Connected!, and Contact Us, each with an arrow to its new tab. New site, seven tabs and 17 pages: Home; Games, new, one page for digital and board games; Research, with Projects, Papers, Reports, Articles, Guides, Related Papers, and the 2025 report; News, new, with Updates &amp; Events, In the Media, and Talks &amp; Videos; Team, with Team, Affiliates and Partners, and Our Imperative; Get involved; and Contact."
     width="1872"
-    height="860"
+    height="927"
     loading="lazy"
     decoding="async"
   />
@@ -188,7 +236,7 @@ Where the old site already provided descriptions of papers or articles, I preser
 
 ## Design for older players and readers
 
-Because the lab’s work centers on older players, I treated accessibility as a core design requirement rather than a final layer of polish. The site needed to be easy to read, navigate, and use across different devices and abilities.
+Because the team’s work centers on older players, I treated accessibility as a core design requirement rather than a final layer of polish. The site needed to be easy to read, navigate, and use across different devices and abilities.
 
 I set minimum text sizes of 18 px and aimed for WCAG AA color contrast. Navigation links and interactive controls are at least 44 px tall, with visible focus indicators for keyboard users. The homepage video includes a pause control and starts paused for visitors whose systems request reduced motion.
 
@@ -208,7 +256,7 @@ I checked 12 of the 17 pages against these requirements on desktop and mobile, t
 
 ## Bring the 2025 report to the web
 
-The lab’s 2025 industry report was available only as a downloadable PDF through Northeastern’s repository, limiting how easily people could reach its findings. The team wanted the research to reach a wider audience, so I brought the report directly to the lab’s website as a web publication. Visitors can now browse it online, including on phones, without downloading the full document.
+The team’s 2025 industry report was available only as a downloadable PDF through Northeastern’s repository, limiting how easily people could reach its findings. The team wanted the research to reach a wider audience, so I brought the report directly to the team’s website as a web publication. Visitors can now [browse it online](https://gamesforlife.sites.northeastern.edu/report-2025/), including on phones, without downloading the full document.
 
 I rebuilt the report as a web page, translating its layouts and charts for online reading. Three charts had no printed values, so I recreated their visual forms from the shapes in the PDF without inferring or adding numbers the report did not provide.
 
