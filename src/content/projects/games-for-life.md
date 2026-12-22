@@ -148,7 +148,7 @@ I reorganized the homepage around what the team makes. A video of players now op
     />
     <input type="range" min="0" max="100" step="0.1" value="50" aria-label="Divider between the old Featured Projects section, left, and the new Games page, right" />
   </div>
-  <figcaption>Before and after: games among the four featured projects on the old homepage, and the new Games page, which gives each entry a consistent format, including its genre, platform, description, and awards.</figcaption>
+  <figcaption>Before and after: on the old homepage, games were among four featured projects. The new Games page gives each entry the same format: genre, platform, description, and awards.</figcaption>
 </figure>
 
 
@@ -176,7 +176,7 @@ The new homepage has a short mailing-list sign-up, while Get involved gives play
     />
     <input type="range" min="0" max="100" step="0.1" value="50" aria-label="Divider between the old Contact Us page, left, and the new Contact page, right" />
   </div>
-  <figcaption>Before and after: the old Contact Us page used one message form for all visitors. The redesigned Contact page directs visitors to different routes based on their needs.</figcaption>
+  <figcaption>Before and after: the old Contact Us page used one message form for all visitors. The new page opens with three cards: one for players and families, one for researchers, developers, and partners, and one for journalists and media.</figcaption>
 </figure>
 
 <details>
@@ -328,7 +328,7 @@ Before launch, I tested the site across page widths and interaction states, iden
       loading="lazy"
       decoding="async"
     />
-    <figcaption>Styles and scripts moved from individual pages into two shared WordPress patterns.</figcaption>
+    <figcaption>Each page used to keep its own copy of the styles and scripts. Now all 17 pages share two patterns.</figcaption>
   </figure>
   <figure>
     <img
@@ -339,7 +339,7 @@ Before launch, I tested the site across page widths and interaction states, iden
       loading="lazy"
       decoding="async"
     />
-    <figcaption>The test covered 289 page-and-width combinations, each across five interaction states.</figcaption>
+    <figcaption>I checked all 17 pages at 17 screen widths and in five interaction states.</figcaption>
   </figure>
 </div>
 

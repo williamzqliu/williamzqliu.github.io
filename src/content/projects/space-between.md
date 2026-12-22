@@ -213,7 +213,7 @@ The bracket system carried across the exhibition space and its digital communica
     data-nozoom
     aria-label="The screen loop on a dark background: pairs of colored brackets open on Space Between and MFA Thesis Exhibition, then on the exhibition dates and hours, the Center for Design, and the opening reception, and close again to clear each one."
   ></video>
-  <figcaption>The screen loop, designed by Haolan Zhang, ran across two displays. Brackets frame the exhibition title and the key event details, including dates, venue, and opening reception.</figcaption>
+  <figcaption>The screen loop, designed by Haolan Zhang, ran across two displays. Brackets frame the exhibition title, dates, venue, and opening reception.</figcaption>
 </figure>
 
 <figure>

@@ -121,7 +121,7 @@ Each team member documented their own roommate experiences. We also reviewed pub
     loading="lazy"
     decoding="async"
   />
-  <figcaption>A territory map exploring who shares a home, how they use shared spaces, and why some housemates stop raising concerns. Created with Harshita.</figcaption>
+  <figcaption>The territory map Harshita and I made: who lives together, which spaces they share, and why some housemates stop raising problems.</figcaption>
 </figure>
 
 </details>
@@ -184,7 +184,7 @@ We also included Sam as a persona to ensure the design considered the perspectiv
     loading="lazy"
     decoding="async"
   />
-  <figcaption>Mei’s story in six frames, from the initial household conflict to its resolution. Storyboard illustrations by Jani.</figcaption>
+  <figcaption>Mei’s story in six storyboard frames, illustrated by Jani.</figcaption>
 </figure>
 
 </details>
@@ -277,7 +277,7 @@ I designed the cards to make raising a problem feel like taking a turn in a game
       loading="lazy"
       decoding="async"
     />
-    <figcaption><strong>House Call.</strong> The invite is printed “To: Everyone in the house,” so it can’t point at one person, and the sender signs it, so it never reads as an anonymous note.</figcaption>
+    <figcaption><strong>House Call.</strong> The invite is addressed “To: Everyone in the house,” so no one is singled out, and the sender signs it.</figcaption>
   </figure>
   <figure>
     <img
@@ -313,7 +313,7 @@ I designed the cards to make raising a problem feel like taking a turn in a game
       loading="lazy"
       decoding="async"
     />
-    <figcaption><strong>On Call.</strong> One housemate each month helps the house keep the rules it agreed on, so no one has to be the bad guy, and the role moves on.</figcaption>
+    <figcaption><strong>On Call.</strong> Each month a different housemate helps the house keep the rules it agreed on. Because the role rotates, nobody is stuck as the bad guy.</figcaption>
   </figure>
 </div>
 
@@ -409,7 +409,7 @@ A website with a shared library of house rules is proposed. The housing office a
     loading="lazy"
     decoding="async"
   />
-  <figcaption>The product-service system map: how a household finds the kit, uses it to manage shared living, and connects with the wider ecosystem.</figcaption>
+  <figcaption>The product-service system map: a household finds the kit through friends, Reddit, or a proposed website, writes its own rules with it, and passes them on to the next roommates.</figcaption>
 </figure>
 
 <details>

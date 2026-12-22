@@ -95,7 +95,7 @@ The analysis continued to evolve during layout, so I had to rebuild every chart 
     loading="lazy"
     decoding="async"
   />
-  <figcaption>The six review rounds, from the initial text draft on November 18 to the full 28-page layout on December 15.</figcaption>
+  <figcaption>Six review rounds between November 18 and December 15.</figcaption>
 </figure>
 
 ## Choosing a chart for each kind of question
@@ -125,7 +125,7 @@ For questions with one answer per person, I tested waffle charts and a treemap b
     loading="lazy"
     decoding="async"
   />
-  <figcaption>A one-answer question, redesigned from a treemap to 100% stacked bars. Two overlapping brackets on the full-sample bar show alternative groupings, each linked to a group summary or a follow-up question for the corresponding respondents.</figcaption>
+  <figcaption>A one-answer question, redesigned from a treemap to 100% stacked bars. Two overlapping brackets on the full-sample bar mark two groupings: one leads to a summary of that group, the other to a follow-up question asked only of those respondents.</figcaption>
 </figure>
 
 For frequency and impact scales, I initially used a pair of dots for each item, a format unlike the other charts in the report. At the December 10 review, faculty feedback was that the gap between the dots drew too much attention and made the values harder to interpret. Bob suggested full-range bars with a label in each level. I applied the same row structure and 0–100% scale to both frequency and impact pages, making them easier to compare across the spread.
@@ -158,7 +158,7 @@ Even small adjustments matter. Gaps between stacked-bar segments remain exactly 
     loading="lazy"
     decoding="async"
   />
-  <figcaption>A stacked bar with placeholder values, enlarged to show the 1 pt gaps between segments and the 1 pt rightward adjustment to percentage labels.</figcaption>
+  <figcaption>A stacked bar with placeholder values, enlarged to show the 1 pt gaps between segments and the percentage labels moved 1 pt right.</figcaption>
 </figure>
 
 </details>
@@ -233,7 +233,7 @@ Python scripts handled chart generation, value checks, coordinate rounding, colo
     loading="lazy"
     decoding="async"
   />
-  <figcaption>The six-step chart-checking process, from source data to exported PDF. Python handled every step except the layout and position checks in Figma.</figcaption>
+  <figcaption>Each chart went through six steps. Python ran all of them except the layout and position checks in Figma.</figcaption>
 </figure>
 
 <details>
