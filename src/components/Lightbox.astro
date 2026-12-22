@@ -456,7 +456,7 @@
   // double-tapping either one zooms, and everything outside them closes. A
   // clip is as worth enlarging as a screenshot when it is a twenty-six-row
   // scoreboard.
-  const MEDIA = '[data-lightbox-img], [data-lightbox-vid]';
+  const ON_SCREEN = '[data-lightbox-img], [data-lightbox-vid]';
 
   let listeners: AbortController | undefined;
 
@@ -757,7 +757,7 @@
         }
         // The picture itself is the zoom control on a mouse or trackpad; the
         // scrim around it still closes.
-        if (fine.matches && (event.target as HTMLElement | null)?.closest(MEDIA)) {
+        if (fine.matches && (event.target as HTMLElement | null)?.closest(ON_SCREEN)) {
           toggleDetail();
           return;
         }
@@ -766,7 +766,7 @@
         // what every other photo viewer on a phone zooms with. Only the
         // picture waits — the scrim around it closes on the first tap, so
         // leaving is never slower than it was.
-        if (!fine.matches && (event.target as HTMLElement | null)?.closest(MEDIA)) {
+        if (!fine.matches && (event.target as HTMLElement | null)?.closest(ON_SCREEN)) {
           if (tapTimer) {
             window.clearTimeout(tapTimer);
             tapTimer = undefined;
@@ -1048,7 +1048,7 @@
       'pointerdown',
       (event) => {
         if (event.pointerType !== 'mouse' || !dialog.dataset.zoomed) return;
-        if (!(event.target as HTMLElement | null)?.closest(MEDIA)) return;
+        if (!(event.target as HTMLElement | null)?.closest(ON_SCREEN)) return;
         hauling = true;
         haulX = event.clientX;
         haulY = event.clientY;
