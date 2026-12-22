@@ -15,12 +15,14 @@ stack:
 links: {}
 cover:
   # Photo from the class test on December 14, 2026, cropped to the densest
-  # corner of the cards; the card and the head use the same picture. The one
-  # photo that shows classmates' faces is not used.
+  # corner of the cards. The card carries the Common Ground logo; the head uses
+  # the same photo without it. The one photo that shows classmates' faces is
+  # not used.
   wide: "/media/common-ground/cover-card.webp"
+  heroWide: "/media/common-ground/cover-hero.webp"
   heroWhole: true
   tone: "light"
-  alt: "All Ears cards spread on a classroom table beside the corner of a blank Home Base: a stack of Reflect cards, an orange BTW card, a Topic card, red Practice cards, and the How to play card. The Common Ground logo in white sits in the lower left corner."
+  alt: "All Ears cards spread on a classroom table beside the corner of a blank Home Base: a stack of Reflect cards, an orange BTW card, a Topic card, red Practice cards, and the How to play card."
   caption: "The All Ears cards laid out beside a blank Home Base, ready for a house rules night."
 quickFacts:
   - label: "Role"
