@@ -43,6 +43,10 @@ interface Props {
   emphasiseStack?: boolean;
   /** Work under way with no case study yet: a quiet plate and a corner label. */
   comingSoon?: boolean;
+  /** The title's level in the page outline: one below the heading the list
+      sits under. 3 under the home page's Selected work; 2 on /work/, where
+      the rows sit straight under the page title. The look is the same. */
+  headingLevel?: 2 | 3;
 }
 
 const {
@@ -59,7 +63,9 @@ const {
   links,
   emphasiseStack,
   comingSoon = false,
+  headingLevel = 3,
 } = Astro.props;
+const Heading = `h${headingLevel}` as const;
 const figure = index === undefined ? undefined : String(index).padStart(2, '0');
 
 // `#` is a placeholder, not a destination — do not ship it as a link.
@@ -94,7 +100,7 @@ const liveLinks = links.filter((link) => link.href !== '#');
           )}
         </p>
 
-        <h3 class="prow__title">
+        <Heading class="prow__title">
           {
             href ? (
               <a class="prow__link" href={href}>
@@ -104,7 +110,7 @@ const liveLinks = links.filter((link) => link.href !== '#');
               <span class="prow__titletext">{title}</span>
             )
           }
-        </h3>
+        </Heading>
       </div>
 
       <p class="prow__blurb">{emphasisParts(blurb).map((part) => (part.em ? <em>{part.text}</em> : part.text))}</p>
