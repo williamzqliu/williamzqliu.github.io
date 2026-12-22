@@ -2,7 +2,7 @@
 title: "Common Ground"
 year: 2026
 dates: "Nov 2026 – Dec 2026"
-blurb: "A printable kit that helps housemates write their own house rules and raise small problems before they grow."
+blurb: "A printable kit that helps housemates write their own house rules and address small problems before they grow."
 tags: []
 tracks: ["design"]
 category: "interfaces-experiences"
@@ -19,13 +19,13 @@ cover:
   wide: "/media/common-ground/cover-card.webp"
   heroWhole: true
   tone: "light"
-  alt: "All Ears cards spread on a classroom table beside the corner of a blank Home Base: a stack of Reflect cards, an orange BTW card, a Topic card, red Practice cards, and the How to play card."
-  caption: "The All Ears cards on the table before House rules night, beside the corner of a blank Home Base."
+  alt: "All Ears cards spread on a classroom table beside the corner of a blank Home Base: a stack of Reflect cards, an orange BTW card, a Topic card, red Practice cards, and the How to play card. The Common Ground logo in white sits in the lower left corner."
+  caption: "The All Ears cards laid out beside a blank Home Base, ready for a house rules night."
 quickFacts:
   - label: "Role"
     value: "Market research, card system and logo design, service blueprint"
   - label: "Outcome"
-    value: "A printed kit of six items, tested in a 30-minute role-play with two groups of classmates"
+    value: "A printed kit of six items, tested in a 30-minute role-play with two groups of participants"
 credits:
   skills:
     - Service design
@@ -39,51 +39,48 @@ credits:
     - group: Market research, cards, logo, and service blueprint
       people:
         - Zhuoqi Liu
-    - group: Home Base, Ground Rules, and The Rotation
-      people:
-        - Janina Christopher
     - group: Territory map
       people:
         - Zhuoqi Liu
         - Harshita Rajesh Chawan
-    - group: Storyboard art
+    - group: service assesories and Storyboard art
       people:
         - Janina Christopher
-    - group: Persona card text
+    - group: Persona Card
       people:
         - Harshita Rajesh Chawan
-    - group: Persona card layout
-      people:
         - Janina Christopher
     - group: Faculty guidance
       people:
         - Miso Kim
     - group: Special thanks
       people:
-        - The classmates who played House rules night
-  note: "Icons from Lucide (ISC license). Practice card steps based on Nonviolent Communication (Marshall Rosenberg). Claude helped build the Figma layouts and print files to my specifications; the research, card content, and design decisions are the team’s and mine."
+        - Design for Dignity classmates
+  note: "Icons from Lucide (ISC license). Practice-card steps draw on Nonviolent Communication by Marshall Rosenberg. The research and card content were developed by the Games for Life team and me, and Jani and I made most of the design decisions together. Claude assisted with building the Figma layouts and preparing print files based on my specifications."
   collapse: false
 ---
 
-**Common Ground** is a printed kit that helps housemates in off-campus apartments write their own rules early and raise small problems before they grow. We made it for the Design for Dignity course at Northeastern University in a team of three. I did the market research, designed the card system and the Common Ground logo, and drafted the service blueprint.
+**Common Ground** is a printed kit designed to help housemates in off-campus apartments establish shared rules early and address small issues before they escalate. Developed by a three-person team for the Design for Dignity course at Northeastern University, the project explores how design can support more thoughtful communication in shared living spaces.
+
+My contributions included conducting market research, designing the card system and Common Ground logo, and developing the service blueprint.
 
 ## A kit for the talk no one wants to start
 
-The kit has six pieces: Home Base, a wall board; Ground Rules, a signed agreement; The Rotation, a chore chart; On Call, a monthly role; All Ears, a card deck; and House Call, an invite. Housemates print it and run it themselves, with no app and no staff in the home, and the rules on the board belong to the house.
+The kit consists of six pieces: Home Base, a wall board; Ground Rules, a signed agreement; The Rotation, a chore chart; On Call, a monthly role; All Ears, a card deck; and House Call, an invitation. Designed for housemates to print and use on their own, the kit requires no app or outside facilitator. The rules displayed on the board are set by the housemates themselves.
 
 <figure data-width="prose">
   <img
     src="/media/common-ground/kit-items.webp"
     alt="Six tiles, each with an icon and a short line: Home Base, the house board, on the fridge; Ground Rules, rules you write and sign; The Rotation, who does which chore; On Call, one housemate each month; All Ears, cards that help you talk; House Call, an invite to meet."
     width="1500"
-    height="892"
+    height="915"
     loading="lazy"
     decoding="async"
   />
-  <figcaption>The six items in the kit, from our final presentation.</figcaption>
+  <figcaption>The six components of the Common Ground kit.</figcaption>
 </figure>
 
-I also designed the Common Ground logo. Its wordmark is set in Manjari, sized so the letter strokes match the outline of the mark, and it appears in slate on light backgrounds and in off-white on slate.
+I also designed the Common Ground logo. The wordmark uses Manjari, with its type size calibrated to match the stroke weight of the mark’s outline. It appears in slate on light backgrounds and off-white on slate.
 
 <figure data-width="prose">
   <img
@@ -94,26 +91,26 @@ I also designed the Common Ground logo. Its wordmark is set in Manjari, sized so
     loading="lazy"
     decoding="async"
   />
-  <figcaption>The logo and the six brand colors, which also color the kit and its card sets.</figcaption>
+  <figcaption>The Common Ground logo and six brand colors, used across the kit and its card sets.</figcaption>
 </figure>
 
 <details>
 <summary>More on the kit</summary>
 
-- **Home Base:** the house board, hung where everyone passes. Designed by Jani.
-- **Ground Rules:** the rules the house writes and signs. Designed by Jani.
-- **The Rotation:** who does which chore, and when. Designed by Jani.
-- **On Call:** one housemate each month who helps the house keep its rules. The card hangs on Home Base, with the monthly check-in steps on the back.
-- **All Ears:** 28 cards that help housemates talk.
-- **House Call:** an invite anyone can send to bring the house together.
+- **Home Base:** A shared house board, hung where everyone passes. Designed by Jani.
+- **Ground Rules:** An agreement outlining the rules housemates create and sign. Designed by Jani.
+- **The Rotation:** A chore chart showing who does which chores and when. Designed by Jani.
+- **On Call:** A rotating monthly role in which one housemate helps the household stay on track with its shared rules. The card hangs on Home Base, with monthly check-in steps on the back.
+- **All Ears:** A deck of 28 cards designed to help housemates start conversations and work through issues.
+- **House Call:** An invitation any housemate can send to bring everyone together.
 
-I designed All Ears, On Call, and House Call.
+My design contributions included All Ears, On Call, and House Call.
 
 </details>
 
 ## Why small problems grow
 
-I looked at four tools students already use, and each covers one moment: finding a roommate, splitting money, or dealing with a fight. Nothing helps with the dishes, guests, and noise in between. Our own roommate stories showed why that gap matters: no one wants to be the one who brings a problem up. The kit had to make speaking up easy.
+I looked at four tools students already use to navigate shared living, each addressing a different moment: finding a roommate, splitting expenses, or resolving a conflict. None addressed the everyday issues in between, like dishes, guests, and noise. Our own roommate experiences helped us understand why this gap matters: bringing up a problem can feel uncomfortable, especially when no one wants to be the first to speak up. The kit needed to make those conversations easier to start.
 
 <figure>
   <img
@@ -124,22 +121,22 @@ I looked at four tools students already use, and each covers one moment: finding
     loading="lazy"
     decoding="async"
   />
-  <figcaption>Four tools and services by lease stage: Roomsurf before move-in, Splitwise for shared costs, Roompact and Northeastern’s mediation office for conflict.</figcaption>
+  <figcaption>Four existing tools and services mapped across the shared-living timeline, from finding a roommate to managing conflict.</figcaption>
 </figure>
 
 <details>
 <summary>More on the research</summary>
 
-Our research question was: How might we help every housemate stay included, heard and comfortable in their shared home? The course asked us to design for dignity, and we focused on four aspects of it: Autonomy, Interpersonal Care, Universal Right, and Merit.
+Our research question was: How might we help every housemate feel included, heard, and comfortable in their shared home? The course asked us to design for dignity, and we focused on four aspects: **Autonomy**, **Interpersonal Care**, **Universal Right**, and **Merit**.
 
-Each of us wrote down our own roommate stories, and we read published surveys and student news about roommate conflict. We did not run a survey of our own. Harshita and I drew a territory map of a shared apartment.
+Each team member documented their own roommate experiences. We also reviewed published surveys and student news coverage of roommate conflicts. Harshita and I mapped the different spaces and interactions within a shared apartment through a territory map.
 
-Where each tool falls short:
+**Where existing tools fall short:**
 
-- **Roomsurf** matches students by a lifestyle quiz, and stops once you find a roommate.
-- **Splitwise** tracks who owes whom. If someone does not pay, a housemate still has to bring it up.
-- **Roompact** sells roommate agreement software to schools. The agreement is an online form signed once, and students only get it through their dorm.
-- **Northeastern’s mediation office (OSCCR)** steps in after a conflict has grown, and one housemate has to take the problem to the school.
+- **Roomsurf:** Matches students through a lifestyle quiz, but its role ends once a roommate is found.
+- **Splitwise:** Tracks shared expenses and outstanding payments, but does not address the conversations needed when someone fails to pay.
+- **Roompact:** Provides roommate agreement software to schools. Students typically access the agreement through their institution and complete it as a one-time online form.
+- **Northeastern’s mediation office (OSCCR):** Offers support when roommate conflicts arise, but requires a housemate to bring the issue to the university for intervention.
 
 <figure>
   <img
@@ -150,14 +147,14 @@ Where each tool falls short:
     loading="lazy"
     decoding="async"
   />
-  <figcaption>The territory map Harshita and I drew, from who shares the home to why some students stop raising problems.</figcaption>
+  <figcaption>A territory map exploring who shares a home, how they use shared spaces, and why some housemates stop raising concerns. Created with Harshita.</figcaption>
 </figure>
 
 </details>
 
 ## Letting each house write its own rules
 
-After our November 30 presentation, Professor Kim’s feedback was that the service needed more meta-design. Our first concept, the House Board, still had us writing the rules for every house. But what counts as fair differs from house to house and changes over a lease, so we stopped writing the rules and designed the tools for each house to write and revise its own.
+After our November 30 presentation, Professor Kim suggested that the service needed a stronger meta-design approach. Our first concept, the House Board, still relied on us writing the rules for every household. But what feels fair varies from house to house and can change over the course of a lease. Instead of prescribing the rules, we shifted toward designing tools that let each household create, adapt, and revise its own.
 
 <figure>
   <div class="media-pair" data-stack style="--pair-split: 1.478fr 1.5fr">
@@ -178,15 +175,19 @@ After our November 30 presentation, Professor Kim’s feedback was that the serv
       decoding="async"
     />
   </div>
-  <figcaption>The House Board from November 30, filled with example rules we wrote, and Home Base, the final board, left blank for each house.</figcaption>
+  <figcaption>The earlier House Board concept, filled with example rules, and the final Home Base, left blank for each household to define its own.</figcaption>
 </figure>
 
 <details>
 <summary>More on this decision</summary>
 
-The course framed this project as meta-design: designing a workshop and toolkit through which a community can redesign a service for itself.
+The course framed the project around meta-design: creating a workshop and toolkit that enable a community to shape and redesign a service for itself.
 
-To test the idea, we followed Mei, a 24-year-old graduate student who moves into a three-person apartment. Her housemate Sam rarely cleans the kitchen. After a smoke alarm check, the property manager leaves a notice: the kitchen will be inspected again in a week, with a $500 fine if it is still dirty. A friend shares the kit, the house holds its first house rules night, and they update the rules when a new semester starts. By the end, Sam washes Mei’s dishes while she is in class. We included Sam as a persona too, so the design respects the messy housemate as well. We outlined the story together; I laid it out as a hero’s journey, and Jani drew the storyboard.
+To explore how this might work in practice, we developed a scenario around Mei, a 24-year-old graduate student moving into a three-person apartment. Her housemate Sam rarely cleans the kitchen. Following a smoke alarm inspection, the property manager leaves a notice stating that the kitchen will be inspected again in a week, with a $500 fine if it remains dirty.
+
+After a friend shares the kit, the housemates hold their first house rules night. They revisit and update their agreement when a new semester begins. By the end of the scenario, Sam is washing Mei’s dishes while she’s in class.
+
+We also included Sam as a persona to ensure the design considered the perspective of a less conscientious housemate, rather than focusing only on the person affected by the behavior. We developed the story as a team; I structured it around the hero’s journey, and Jani illustrated the storyboard.
 
 <figure>
   <img
@@ -197,7 +198,7 @@ To test the idea, we followed Mei, a 24-year-old graduate student who moves into
     loading="lazy"
     decoding="async"
   />
-  <figcaption>Mei’s story as a hero’s journey. At this stage the kit still had an earlier name, Housemade.</figcaption>
+  <figcaption>Mei’s story mapped onto the hero’s journey framework. The kit was still called Housemade at this stage.</figcaption>
 </figure>
 
 <figure>
@@ -209,14 +210,14 @@ To test the idea, we followed Mei, a 24-year-old graduate student who moves into
     loading="lazy"
     decoding="async"
   />
-  <figcaption>Mei’s story in six frames, from the messy kitchen to Sam washing her dishes. Storyboard art by Jani.</figcaption>
+  <figcaption>Mei’s story in six frames, from the initial household conflict to its resolution. Storyboard illustrations by Jani.</figcaption>
 </figure>
 
 </details>
 
 ## Cards that make speaking up ordinary
 
-I designed the cards so that raising a problem feels like taking your turn in a game. Each set of All Ears cards has its own color from the team palette: sage for Ask, terracotta for the Practice talk cards, mustard for the monthly topic and BTW cards, and forest green for Reflect. A house can tell at a glance which cards belong to which moment.
+I designed the cards to make raising a problem feel like taking a turn in a game. Each type of All Ears card has its own color from the team palette: sage for Ask, terracotta for the Practice talk cards, mustard for the monthly topic and BTW cards, and forest green for Reflect. This color system helps housemates identify each card’s purpose at a glance.
 
 <figure>
   <img
@@ -283,22 +284,20 @@ I designed the cards so that raising a problem feels like taking your turn in a 
 <details>
 <summary>More on the cards</summary>
 
-All Ears has 28 cards in three levels, plus a How to play card and a BTW card.
+The All Ears set includes 28 cards: 26 across three levels, plus a How to Play card and a BTW card.
 
-- **Ask** (level 1, 6 cards): open questions about home, for the night the house sets its rules or when someone new moves in.
-- **Practice** (level 2): 6 talk cards for setting the rules, and 8 topic cards for monthly check-ins, from dishes and noise to bills and trash. Each topic card asks one question: “How is this going for everyone?”
-- **BTW:** always the last card of a check-in: “Something small bugging you? Say it out loud.” It comes up every time, so no one has to be the person who adds it.
-- **Reflect** (level 3, 6 cards): for a new semester, before renewing, or after a big change, such as “Is there a rule that only works for some of us?”
+- **Ask** (level 1, 6 cards): Open-ended questions about home, used when the house first sets its rules or when someone new moves in.
+- **Practice** (level 2): Six talk cards for establishing house rules and eight topic cards for monthly check-ins, covering everything from dishes and noise to bills and trash. Each topic card asks one question: “How is this going for everyone?”
+- **BTW:** Always the last card in a check-in: “Something small bugging you? Say it out loud.” Because it comes up every time, no one has to be the one to bring it up.
+- **Reflect** (level 3, 6 cards): Questions for a new semester, before renewing a lease, or after a major change, such as “Is there a rule that only works for some of us?”
 
-Every Practice talk card carries the same guide: say what happened, say how it affects you, and ask for one small change. It is a simple version of Nonviolent Communication (Marshall Rosenberg). On the Dishes card, the blunt line “Your pans have been sitting in the sink for days.” becomes “The pans have been in the sink since Monday. I can’t cook when it’s full. Could you wash them tonight?”
-
-The small cards are 2.5 by 3.5 inches, and How to play, On Call, and House Call are 5 by 3.5. For the class test, I laid them out at 125% on tabloid sheets, with gaps between cards and color bleed past each edge, so they were easy to cut straight.
+Every Practice talk card follows the same three-step guide: say what happened, explain how it affects you, and ask for one small change. The steps are adapted from Nonviolent Communication by Marshall Rosenberg. On the Dishes card, the blunt statement “Your pans have been sitting in the sink for days” becomes: “The pans have been in the sink since Monday. I can’t cook when it’s full. Could you wash them tonight?”
 
 </details>
 
 ## One service across a lease
 
-House rules go stale when someone moves in or a new semester starts. The kit comes back for a monthly check-in, an extra check-in after a big change, and a review before renewing. Between check-ins, the person On Call keeps the house to its rules. The backstage lane of the blueprint is almost empty on purpose: no staff ever come into the home.
+House rules can become outdated when someone moves in or a new semester begins. The kit brings housemates together for monthly check-ins, additional meetings after major changes, and a review before lease renewal. Between meetings, the person On Call helps the household stay on track with its shared rules. The backstage lane of the blueprint is intentionally minimal: the service is designed to run without staff entering the home.
 
 <figure>
   <img
@@ -309,7 +308,7 @@ House rules go stale when someone moves in or a new semester starts. The kit com
     loading="lazy"
     decoding="async"
   />
-  <figcaption>The service blueprint across five moments, from the first House Call to renewal.</figcaption>
+  <figcaption>The service blueprint across five moments, from finding the kit to lease renewal.</figcaption>
 </figure>
 
 <figure>
@@ -321,19 +320,21 @@ House rules go stale when someone moves in or a new semester starts. The kit com
     loading="lazy"
     decoding="async"
   />
-  <figcaption>The onstage and backstage lanes, redrawn larger from the blueprint: On Call steps in at three moments, and the team behind the kit only keeps it up to date.</figcaption>
+  <figcaption>The onstage and backstage lanes, enlarged from the blueprint. The On Call role appears at three points, while the Common Ground team is responsible for keeping the kit up to date.</figcaption>
 </figure>
 
 <details>
 <summary>More on the service</summary>
 
-1. **House Call.** Anyone fills in an invite and pins it on the fridge.
-2. **House rules night,** 15 to 20 minutes. Play Ask and Practice, split the chores, pick the first person On Call, and sign Ground Rules.
-3. **Monthly check-in,** about 15 minutes. The person On Call runs it with the topic cards and the BTW card, then passes the role on.
-4. **Big change,** about 15 minutes, within a week of someone moving in or out, a partner staying over, or a rule that keeps getting broken. Play Reflect cards and update the rules.
-5. **New semester or renewal,** 15 to 20 minutes. Keep, change, or drop each rule, and sign the new version.
+1. **House Call.** Anyone can fill out an invitation and pin it up to bring the housemates together.
+2. **House rules night,** 15–20 minutes. Play Ask and Practice, divide the chores, choose the first person On Call, and sign Ground Rules.
+3. **Monthly check-in,** about 15 minutes. The person On Call leads the meeting using the topic cards and BTW card, then passes the role to the next housemate.
+4. **Big change,** about 15 minutes, within a week of someone moving in or out, a partner beginning to stay over, or a recurring rule being broken. Play the Reflect cards and update the agreement.
+5. **New semester or renewal,** 15–20 minutes. Review each rule, decide whether to keep, change, or drop it, and sign the updated agreement.
 
-Every meeting stays under 20 minutes, the length that worked in the class test. Around the house, the system map adds word of mouth, the group chat, property management, and the next roommates, who start from the rules on Home Base. A website with a shared library of rules is proposed; the housing office and OSCCR are possible partners we have not contacted. I drafted the blueprint.
+Each meeting takes no more than 20 minutes, based on what worked in our class test. The product-service system map also shows how the kit connects to the wider household ecosystem: word of mouth, group chats, property management, and incoming roommates, who can start with the rules recorded on Home Base.
+
+A website with a shared library of house rules is proposed. The housing office and OSCCR are potential partners, though we have not contacted them. I drafted the service blueprint.
 
 <figure>
   <img
@@ -344,14 +345,14 @@ Every meeting stays under 20 minutes, the length that worked in the class test. 
     loading="lazy"
     decoding="async"
   />
-  <figcaption>The product-service system map: how a house finds the kit, what it changes, and who is around it.</figcaption>
+  <figcaption>The product-service system map: how a household finds the kit, uses it to manage shared living, and connects with the wider ecosystem.</figcaption>
 </figure>
 
 </details>
 
-## House rules night with the class
+## Testing the kit through a house rules workshop
 
-Two houses of three classmates, each playing a persona, had 15 minutes to play the cards and fill a blank board. Both houses wrote their own rules, from quiet hours and a bill schedule to a weekly dinner with a cooking rotation. One classmate said it “felt, like, non-confrontational.” This was a single 30-minute role-play in a classroom, so it shows the cards can carry a first conversation about rules. We have not tested whether the kit keeps working over a lease.
+Two groups of three participants, each taking on a persona, had 15 minutes to use the cards and fill in a blank Home Base board. Both groups came up with their own house rules, covering everything from quiet hours and bill schedules to shared dinners and chore rotations. One participant described the experience as “non-confrontational.” This was a single 30-minute role-play session, so it showed that the cards could help initiate a conversation about shared rules. Whether the kit could sustain those conversations over an entire lease remains untested.
 
 <div class="media-pair" data-stack style="--pair-split: 1.333fr 0.905fr">
   <figure>
@@ -363,7 +364,7 @@ Two houses of three classmates, each playing a persona, had 15 minutes to play t
       loading="lazy"
       decoding="async"
     />
-    <figcaption>House A’s board after 15 minutes, with eight rules.</figcaption>
+    <figcaption>House A’s board after 15 minutes, with eight agreed rules.</figcaption>
   </figure>
   <figure>
     <img
@@ -374,20 +375,20 @@ Two houses of three classmates, each playing a persona, had 15 minutes to play t
       loading="lazy"
       decoding="async"
     />
-    <figcaption>A player reads a Practice card about groceries.</figcaption>
+    <figcaption>A participant reads a Practice card about groceries.</figcaption>
   </figure>
 </div>
 
 <details>
-<summary>More on the test</summary>
+<summary>More on the workshop</summary>
 
-Each classmate first spent 5 minutes with a persona card and stayed in role. Mei’s House Call was already on the table. Then came 15 minutes of play, with time called for each round: Ask 3 minutes, Practice 4, the board 7, and a 1-minute preview of the cards for later. Each house then shared its board.
+Each participant first spent five minutes reviewing a persona card and getting into character. Mei’s House Call was already on the table. The groups then had 15 minutes to work through the kit, with a time limit for each round: Ask (3 minutes), Practice (4 minutes), writing rules on the board (7 minutes), and a one-minute preview of the cards for later use. Each group then shared its completed board.
 
-House A wrote quiet hours; partners allowed with advance notice; a weekly cleaning schedule; monthly roommate time; certain groceries to share; a bill schedule; common area tidying; and a schedule for partner visits.
+House A wrote eight rules: quiet hours; advance notice for partners; a weekly cleaning schedule; monthly roommate time; designated groceries to share; a bill schedule; common-area tidying; and a schedule for partner visits.
 
-House B wrote four rules. Everyone is told when four or more people are coming over, and the house is clean by noon the day after a party. The house eats dinner together every Wednesday, or at least once a week, with a cooking rotation, and pets are allowed.
+House B wrote four rules: giving everyone notice when four or more guests are coming over; cleaning the house by noon the day after a party; sharing dinner at least once a week, with a cooking rotation; and allowing pets.
 
-One classmate said that even friends who live together rely on unspoken rules, and those get muddy. Rules agreed in advance would replace the texts asking someone to wash a pot left out for a week. Another said the cards made bringing up topics casual and less tense. Professor Kim said the project connects clearly to Interpersonal Care. A classmate said she would play it with her son.
+Participants also reflected on the experience. One noted that even friends who live together rely on unspoken expectations, which can easily become unclear. Agreeing on rules in advance could replace reminders about a pot left unwashed for a week. Another found that the cards made difficult topics feel more casual and less tense. Feedback also highlighted the project’s connection to Interpersonal Care, and one participant said they would try the kit with their son.
 
 <figure>
   <img
@@ -398,13 +399,13 @@ One classmate said that even friends who live together rely on unspoken rules, a
     loading="lazy"
     decoding="async"
   />
-  <figcaption>The four persona cards classmates played in the test. Text by Harshita, layout by Jani.</figcaption>
+  <figcaption>The four persona cards used in the workshop. Text by Harshita, layout by Jani.</figcaption>
 </figure>
 
 </details>
 
 ## What I would change next
 
-- Add a clear cue for when to write a rule down. In the test, rules went on the board whenever someone felt it was time.
-- Add card topics and personas for the situations the test surfaced.
-- Try the kit with other people who share a space: a parent and child, coworkers, a newly married couple.
+- Add a clearer cue for when to turn a discussion into a written rule. During the session, participants added rules to the board whenever they felt it was appropriate.
+- Expand the card topics and personas to cover situations that came up during the workshop.
+- Test the kit with other types of shared households, such as parents and children, coworkers, and newly married couples.
