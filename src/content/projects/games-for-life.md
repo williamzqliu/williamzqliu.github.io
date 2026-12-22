@@ -72,14 +72,19 @@ I reorganized the homepage around what the team makes. A video of players now op
 
 <figure>
   <div class="media-pair" data-stack style="--pair-split: 1.459fr 0.462fr">
-    <img
-      src="/media/games-for-life/home-featured.webp"
-      alt="The Featured work row on the home page: cards for the game Restless, the 2025 industry report, and the game Brukel, with See all games and See all research buttons below."
-      width="1425"
-      height="977"
-      loading="lazy"
-      decoding="async"
-    />
+    <video
+      src="/media/games-for-life/home-featured-carousel.mp4"
+      poster="/media/games-for-life/home-featured-carousel-poster.webp"
+      width="1424"
+      height="976"
+      muted
+      loop
+      playsinline
+      controls
+      preload="none"
+      data-controls
+      aria-label="The Featured work row on the home page on a desktop screen: the pointer presses the next arrow three times, and the cards move along one at a time from Restless, the 2025 industry report, and Brukel to SAGE, Embrace, and eBee, with See all games and See all research buttons below."
+    ></video>
     <video
       src="/media/games-for-life/home-phone-scroll.mp4"
       poster="/media/games-for-life/home-phone-scroll-poster.webp"
@@ -91,7 +96,7 @@ I reorganized the homepage around what the team makes. A video of players now op
       controls
       preload="none"
       data-controls
-      aria-label="The home page on a phone: a swipe up from the opening video to Featured work, three swipes across the cards from Restless to the 2025 industry report, Brukel, and SAGE, then a short swipe up to the See all games and See all research buttons."
+      aria-label="The home page on a phone, scrolling down: a swipe up from the opening video to Featured work, then a second one on to Latest news."
     ></video>
   </div>
   <figcaption>Featured work below the opening video, alongside the homepage on a phone.</figcaption>
