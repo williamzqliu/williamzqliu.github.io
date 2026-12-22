@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import Base from '../layouts/Base.astro';
 import { SITE, pageTitle } from '../lib/site';
+import { describe } from '../lib/responsive-images.mjs';
 import ExtArrow from '../components/ExtArrow.astro';
 
 // One resume, shown page by page. The PDF and the rendered pages are files in
@@ -29,6 +30,8 @@ const pages: string[] = [];
 for (let n = 1; fs.existsSync(publicFile(RESUME.pagePreview(n))); n++) {
   pages.push(RESUME.pagePreview(n));
 }
+// Smaller copies of each page for smaller screens (lib/responsive-images.mjs).
+const copies = await Promise.all(pages.map((src) => describe(src)));
 ---
 
 <Base
@@ -92,6 +95,8 @@ for (let n = 1; fs.existsSync(publicFile(RESUME.pagePreview(n))); n++) {
                     >
                       <img
                         src={src}
+                        srcset={copies[i]?.srcset}
+                        sizes={copies[i]?.sizes}
                         alt={`Resume, page ${i + 1} of ${pages.length}`}
                         width="1520"
                         height="2151"

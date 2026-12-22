@@ -29,6 +29,17 @@ jobs:
           cache: npm
 
       - run: npm ci
+
+      # The smaller copies of pictures the build makes
+      # (src/integrations/image-variants.mjs). Restored after `npm ci`, which
+      # empties node_modules, so a deploy only makes copies of new or changed
+      # pictures; a new cache is saved after every run.
+      - uses: actions/cache@v6
+        with:
+          path: node_modules/.cache/image-variants
+          key: image-variants-${{ github.sha }}
+          restore-keys: image-variants-
+
       - run: npm run build
 
       - uses: actions/upload-pages-artifact@v5

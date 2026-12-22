@@ -12,6 +12,7 @@
 
 import { COVERS_ENABLED } from '../lib/media';
 import { MEDIA } from '../lib/media-queries.mjs';
+import { describe } from '../lib/responsive-images.mjs';
 
 interface Props {
   tone: 'dark' | 'light' | 'neutral';
@@ -50,6 +51,15 @@ const STILL = `not all and ${MEDIA.hover}, ${MEDIA.reducedMotion}`;
    never starts, restarts or swaps it. A GIF needs no branch — that is an
    <img> either way. */
 const loop = /\.(mp4|webm)$/i.test(src ?? '');
+
+/* Size and smaller copies for each picture the <picture> can show, so each
+   source offers its own copies and carries its own proportions while it
+   loads (lib/responsive-images.mjs). */
+const [still, mobile, main] = await Promise.all([
+  describe(stillSrc),
+  describe(mobileSrc),
+  loop ? undefined : describe(src),
+]);
 ---
 
 {
@@ -65,9 +75,34 @@ const loop = /\.(mp4|webm)$/i.test(src ?? '');
         <video src={src} autoplay muted loop playsinline preload="metadata" aria-label={alt || undefined} />
       ) : src ? (
         <picture>
-          {stillSrc && <source media={STILL} srcset={stillSrc} />}
-          {mobileSrc && <source media="(max-width: 639px)" srcset={mobileSrc} />}
-          <img src={src} alt={alt} loading="lazy" decoding="async" />
+          {stillSrc && (
+            <source
+              media={STILL}
+              srcset={still?.srcset ?? stillSrc}
+              sizes={still?.sizes}
+              width={still?.width}
+              height={still?.height}
+            />
+          )}
+          {mobileSrc && (
+            <source
+              media={MEDIA.phone}
+              srcset={mobile?.srcset ?? mobileSrc}
+              sizes={mobile?.sizes}
+              width={mobile?.width}
+              height={mobile?.height}
+            />
+          )}
+          <img
+            src={src}
+            srcset={main?.srcset}
+            sizes={main?.sizes}
+            width={main?.width}
+            height={main?.height}
+            alt={alt}
+            loading="lazy"
+            decoding="async"
+          />
         </picture>
       ) : quiet ? (
         <div class="cover__placeholder" />

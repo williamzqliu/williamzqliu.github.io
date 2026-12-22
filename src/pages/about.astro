@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import Base from '../layouts/Base.astro';
 import { pageTitle } from '../lib/site';
+import { describe } from '../lib/responsive-images.mjs';
 import IdentityLine from '../components/IdentityLine.astro';
 import ExploreAllWork from '../components/ExploreAllWork.astro';
 
@@ -13,6 +14,8 @@ const PORTRAIT_CANDIDATES = ['/media/about/portrait.webp', '/media/about/portrai
 const portrait = PORTRAIT_CANDIDATES.find((file) =>
   fs.existsSync(path.join(process.cwd(), 'public', file.replace(/^\//, '')))
 );
+// Smaller copies of it for smaller screens (lib/responsive-images.mjs).
+const portraitCopies = await describe(portrait);
 
 // Contact lives in the footer now — one contact point per site, not one per
 // page.
@@ -82,6 +85,8 @@ const portrait = PORTRAIT_CANDIDATES.find((file) =>
                 <div class="about__photo-frame">
                 <img
                   src={portrait}
+                  srcset={portraitCopies?.srcset}
+                  sizes={portraitCopies?.sizes}
                   alt="Zhuoqi Liu on the opening day of the MFA thesis exhibition, standing beside the project panels"
                   width="640"
                   height="800"

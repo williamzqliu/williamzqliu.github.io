@@ -442,6 +442,7 @@
 
 <script>
   import { MEDIA } from '../lib/media-queries.mjs';
+  import { originalUrl } from '../lib/image-variants.mjs';
   // Opening is delegated from the document, so images that arrive with a new
   // page (ClientRouter swaps the body) need no re-binding of their own.
   // Kept in step with the cursor rule above, which is what promises a reader
@@ -613,8 +614,9 @@
         // tall to place inline, the viewer is where the whole artifact belongs.
         // Otherwise `currentSrc`, which is what the browser actually chose, so
         // a <picture> with an art-directed phone crop opens the crop the reader
-        // is looking at.
-        frame.src = source.dataset.full || source.currentSrc || source.src;
+        // is looking at; and since the page may be showing a smaller copy of
+        // it, the viewer opens that picture's original.
+        frame.src = source.dataset.full || originalUrl(source.currentSrc || source.src);
         frame.alt = source.alt;
 
         // A plate that needs paper under it on the page needs it here too, and
