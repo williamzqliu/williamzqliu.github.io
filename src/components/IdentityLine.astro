@@ -150,6 +150,12 @@ const { greeting, name, respelling, respellingLabel, alias, aliasLabel, as: Tag 
     color: color-mix(in srgb, currentColor 80%, var(--bg));
   }
 
+  /* `or call me Will` is one phrase, not a label and a value, so a plain word
+     space and nothing on top of it. */
+  .idl__alias .idl__saylabel {
+    margin-right: 0;
+  }
+
   @media (max-width: 639px) {
     /* One size for the whole line: the greeting comes up to meet the name
        instead of sitting a tier below it, and both drop 2px from the 46px
