@@ -1,8 +1,9 @@
 ---
-// A zoomable map for a case study that names specific places. Included on
-// every case study page the way Lightbox is, but it loads nothing until it
-// finds a `[data-sitemap]` container: Leaflet and its stylesheet are a dynamic
-// import, so Vite splits them into a chunk no other page ever fetches.
+// A zoomable map for a case study that names specific places. The case study
+// template renders it only where the project's prose has a `[data-sitemap]`
+// container, and even there it loads nothing until the map scrolls near:
+// Leaflet is a dynamic import and its stylesheet is linked by the script when
+// the map is built, so neither sits in front of the page's first paint.
 //
 // The markup lives in the project's own markdown, because the map belongs at
 // one point in the argument and only the prose knows where that is. This file
@@ -10,6 +11,32 @@
 ---
 
 <script>
+  // `?url` hands back the stylesheet's built address without making it a
+  // stylesheet of the page; `loadStyles` links it when a map is built. A
+  // static or dynamic CSS import here would be lifted into the page head by
+  // the build and block the first paint of every page that renders this.
+  import leafletCss from 'leaflet/dist/leaflet.css?url';
+
+  let styles: { link: HTMLLinkElement; ready: Promise<void> } | undefined;
+  function loadStyles() {
+    // Client-side navigation drops head elements the next page did not render,
+    // so a link from an earlier visit may be gone: check, not just remember.
+    if (styles?.link.isConnected) return styles.ready;
+    const link = document.createElement('link');
+    link.rel = 'stylesheet';
+    link.href = leafletCss;
+    const ready = new Promise<void>((resolve, reject) => {
+      link.onload = () => resolve();
+      link.onerror = () => reject(new Error(`Could not load ${leafletCss}`));
+    });
+    // Ahead of the page's own stylesheets, where a linked stylesheet would
+    // sit, so the overrides below still come after Leaflet's rules and win
+    // the ties of equal specificity.
+    document.head.insertBefore(link, document.head.querySelector('link[rel="stylesheet"], style'));
+    styles = { link, ready };
+    return ready;
+  }
+
   // One compared site. `oid` is MAPC's stable site_oid and `id` the display
   // name; `rank` is the equal-weight rank of the main comparison, with `tied`
   // set where another site holds the same rank. `km` is a straight-line
@@ -126,8 +153,8 @@
     const [{ default: L }, res] = await Promise.all([
       import('leaflet'),
       fetch(src),
+      loadStyles(),
     ]);
-    await import('leaflet/dist/leaflet.css');
     const data: MapData = await res.json();
 
     // The map pane and the detail panel are built here rather than written

@@ -52,6 +52,10 @@ const sections = headings.filter((heading) => heading.depth === 2);
    cannot carry. */
 const showToc = sections.length > 0 && !project.data.compact;
 
+// The map's script goes only where the prose places a map, read from the
+// prose itself rather than from a flag that could fall out of step with it.
+const hasSiteMap = /\bdata-sitemap\b/.test(project.body ?? '');
+
 // Three fields, the same three on every project: when, what I did, and what
 // came of it. Read by name rather than by position, so a project missing one
 // simply shows two — and the timeline comes from `dates`, which is already the
@@ -200,10 +204,10 @@ const facts = [
   </article>
 
   <Lightbox />
-  {/* Behaviour only. It looks for a `[data-sitemap]` container in the prose and
-      loads Leaflet as a split chunk when one scrolls near, so a case study
-      without a map pays nothing for this. */}
-  <SiteMap />
+  {/* Behaviour only, and only where the prose has a `[data-sitemap]`
+      container: a case study without a map does not even fetch the script.
+      Where there is one, Leaflet loads as a split chunk when it scrolls near. */}
+  {hasSiteMap && <SiteMap />}
 </Base>
 
 <style>
