@@ -84,15 +84,29 @@ I looked at four tools students already use to navigate shared living, each addr
 
 **Where existing tools fall short:**
 
-- **Roomsurf:** Matches students through a lifestyle quiz, but its role ends once a roommate is found.
-- **Splitwise:** Tracks shared expenses and outstanding payments, but does not address the conversations needed when someone fails to pay.
-- **Roompact:** Provides roommate agreement software to schools. Students typically access the agreement through their institution and complete it as a one-time online form.
-- **Northeastern’s mediation office (OSCCR):** Offers support when roommate conflicts arise, but requires a housemate to bring the issue to the university for intervention.
+<dl class="issue-response issue-response--terms">
+  <div>
+    <dt>Roomsurf</dt>
+    <dd>Matches students through a lifestyle quiz, but its role ends once a roommate is found.</dd>
+  </div>
+  <div>
+    <dt>Splitwise</dt>
+    <dd>Tracks shared expenses and outstanding payments, but does not address the conversations needed when someone fails to pay.</dd>
+  </div>
+  <div>
+    <dt>Roompact</dt>
+    <dd>Provides roommate agreement software to schools. Students typically access the agreement through their institution and complete it as a one-time online form.</dd>
+  </div>
+  <div>
+    <dt>Northeastern’s mediation office (OSCCR)</dt>
+    <dd>Offers support when roommate conflicts arise, but requires a housemate to bring the issue to the university for intervention.</dd>
+  </div>
+</dl>
 
 <details>
 <summary>Understanding shared living</summary>
 
-Our research question was: How might we help every housemate feel included, heard, and comfortable in their shared home? The course asked us to design for dignity, and we focused on four aspects: **Autonomy**, **Interpersonal Care**, **Universal Right**, and **Merit**.
+Our research question was: **How might we help every housemate feel included, heard, and comfortable in their shared home?** The course asked us to design for dignity, and we focused on four aspects: **Autonomy**, **Interpersonal Care**, **Universal Right**, and **Merit**.
 
 Each team member documented their own roommate experiences. We also reviewed published surveys and student news coverage of roommate conflicts. Harshita and I mapped the different spaces and interactions within a shared apartment through a territory map.
 
@@ -173,7 +187,7 @@ We also included Sam as a persona to ensure the design considered the perspectiv
 
 </details>
 
-## A kit for the talk no one wants to start
+## The Common Ground kit
 
 The kit consists of six pieces: Home Base, a wall board; Ground Rules, a signed agreement; The Rotation, a chore chart; On Call, a monthly role; All Ears, a card deck; and House Call, an invitation. Designed for housemates to print and use on their own, the kit requires no app or outside facilitator. The rules displayed on the board are set by the housemates themselves. My design contributions included All Ears, On Call, and House Call.
 
@@ -189,7 +203,7 @@ The kit consists of six pieces: Home Base, a wall board; Ground Rules, a signed 
   <figcaption>The six components of the Common Ground kit.</figcaption>
 </figure>
 
-I also designed the Common Ground logo. The wordmark uses Manjari, with its type size calibrated to match the stroke weight of the mark’s outline. It appears in slate on light backgrounds and off-white on slate.
+I also designed the Common Ground logo. The logo is built around three overlapping circles, each representing a housemate. Their shared center represents common ground: a point where everyone can meet and find agreement. It can also be read as a table, bringing the housemates together to sit down and talk.
 
 <figure data-width="prose">
   <img
@@ -204,14 +218,34 @@ I also designed the Common Ground logo. The wordmark uses Manjari, with its type
 </figure>
 
 <details>
-<summary>What’s in the kit?</summary>
+<summary>Kit details</summary>
 
-- **Home Base:** A shared house board, hung where everyone passes. Designed by Jani.
-- **Ground Rules:** An agreement outlining the rules housemates create and sign. Designed by Jani.
-- **The Rotation:** A chore chart showing who does which chores and when. Designed by Jani.
-- **On Call:** A rotating monthly role in which one housemate helps the household stay on track with its shared rules. The card hangs on Home Base, with monthly check-in steps on the back.
-- **All Ears:** A deck of 28 cards designed to help housemates start conversations and work through issues.
-- **House Call:** An invitation any housemate can send to bring everyone together.
+<dl class="issue-response issue-response--terms">
+  <div>
+    <dt>Home Base</dt>
+    <dd>A shared house board, hung where everyone passes. Designed by Jani.</dd>
+  </div>
+  <div>
+    <dt>Ground Rules</dt>
+    <dd>An agreement outlining the rules housemates create and sign. Designed by Jani.</dd>
+  </div>
+  <div>
+    <dt>The Rotation</dt>
+    <dd>A chore chart showing who does which chores and when. Designed by Jani.</dd>
+  </div>
+  <div>
+    <dt>On Call</dt>
+    <dd>A rotating monthly role in which one housemate helps the household stay on track with its shared rules. The card hangs on Home Base, with monthly check-in steps on the back.</dd>
+  </div>
+  <div>
+    <dt>All Ears</dt>
+    <dd>A deck of cards designed to help housemates start conversations and work through issues.</dd>
+  </div>
+  <div>
+    <dt>House Call</dt>
+    <dd>An invitation any housemate can send to bring everyone together.</dd>
+  </div>
+</dl>
 
 </details>
 
@@ -281,12 +315,26 @@ I designed the cards to make raising a problem feel like taking a turn in a game
   </figure>
 </div>
 
-The All Ears set includes 28 cards: 26 across three levels, plus a How to Play card and a BTW card.
+The All Ears set includes cards across three levels, plus a How to Play card and a BTW card.
 
-- **Ask** (level 1, 6 cards): Open-ended questions about home, used when the house first sets its rules or when someone new moves in.
-- **Practice** (level 2): Six talk cards for establishing house rules and eight topic cards for monthly check-ins, covering everything from dishes and noise to bills and trash. Each topic card asks one question: “How is this going for everyone?”
-- **BTW:** Always the last card in a check-in: “Something small bugging you? Say it out loud.” Because it comes up every time, no one has to be the one to bring it up.
-- **Reflect** (level 3, 6 cards): Questions for a new semester, before renewing a lease, or after a major change, such as “Is there a rule that only works for some of us?”
+<dl class="issue-response issue-response--terms">
+  <div>
+    <dt>Ask (level 1)</dt>
+    <dd>Open-ended questions about home, used when the house first sets its rules or when someone new moves in.</dd>
+  </div>
+  <div>
+    <dt>Practice (level 2)</dt>
+    <dd>Talk cards for establishing house rules and topic cards for monthly check-ins, covering everything from dishes and noise to bills and trash. Each topic card asks one question: “How is this going for everyone?”</dd>
+  </div>
+  <div>
+    <dt>BTW</dt>
+    <dd>Always the last card in a check-in: “Something small bugging you? Say it out loud.” Because it comes up every time, no one has to be the one to bring it up.</dd>
+  </div>
+  <div>
+    <dt>Reflect (level 3)</dt>
+    <dd>Questions for a new semester, before renewing a lease, or after a major change, such as “Is there a rule that only works for some of us?”</dd>
+  </div>
+</dl>
 
 Every Practice talk card follows the same three-step guide: say what happened, explain how it affects you, and ask for one small change. The steps are adapted from Nonviolent Communication by Marshall Rosenberg. On the Dishes card, the blunt statement “Your pans have been sitting in the sink for days” becomes: “The pans have been in the sink since Monday. I can’t cook when it’s full. Could you wash them tonight?”
 
@@ -318,11 +366,33 @@ House rules can become outdated when someone moves in or a new semester begins. 
   <figcaption>The onstage and backstage lanes, enlarged from the blueprint. The On Call role appears at three points, while the Common Ground team is responsible for keeping the kit up to date.</figcaption>
 </figure>
 
-1. **House Call.** Anyone can fill out an invitation and pin it up to bring the housemates together.
-2. **House rules night,** 15–20 minutes. Play Ask and Practice, divide the chores, choose the first person On Call, and sign Ground Rules.
-3. **Monthly check-in,** about 15 minutes. The person On Call leads the meeting using the topic cards and BTW card, then passes the role to the next housemate.
-4. **Big change,** about 15 minutes, within a week of someone moving in or out, a partner beginning to stay over, or a recurring rule being broken. Play the Reflect cards and update the agreement.
-5. **New semester or renewal,** 15–20 minutes. Review each rule, decide whether to keep, change, or drop it, and sign the updated agreement.
+<ol class="process-steps" data-stack>
+  <li>
+    <p class="process-steps__num">01</p>
+    <p class="process-steps__name">House Call</p>
+    <p class="process-steps__note">Anyone can fill out an invitation and pin it up to bring the housemates together.</p>
+  </li>
+  <li>
+    <p class="process-steps__num">02</p>
+    <p class="process-steps__name">House rules night</p>
+    <p class="process-steps__note">15–20 minutes. Play Ask and Practice, divide the chores, choose the first person On Call, and sign Ground Rules.</p>
+  </li>
+  <li>
+    <p class="process-steps__num">03</p>
+    <p class="process-steps__name">Monthly check-in</p>
+    <p class="process-steps__note">About 15 minutes. The person On Call leads the meeting using the topic cards and BTW card, then passes the role to the next housemate.</p>
+  </li>
+  <li>
+    <p class="process-steps__num">04</p>
+    <p class="process-steps__name">Big change</p>
+    <p class="process-steps__note">About 15 minutes, within a week of someone moving in or out, a partner beginning to stay over, or a recurring rule being broken. Play the Reflect cards and update the agreement.</p>
+  </li>
+  <li>
+    <p class="process-steps__num">05</p>
+    <p class="process-steps__name">New semester or renewal</p>
+    <p class="process-steps__note">15–20 minutes. Review each rule, decide whether to keep, change, or drop it, and sign the updated agreement.</p>
+  </li>
+</ol>
 
 Each meeting takes no more than 20 minutes, based on what worked in our class test. The product-service system map also shows how the kit connects to the wider household ecosystem: word of mouth, group chats, property management, and incoming roommates, who can start with the rules recorded on Home Base.
 
@@ -384,9 +454,18 @@ Participants also reflected on the experience. One noted that even friends who l
 
 ### What I would change next
 
-- Add a clearer cue for when to turn a discussion into a written rule. During the session, participants added rules to the board whenever they felt it was appropriate.
-- Expand the card topics and personas to cover situations that came up during the workshop.
-- Test the kit with other types of shared households, such as parents and children, coworkers, and newly married couples.
+<ul class="process-steps" data-stack>
+  <li>
+    <p class="process-steps__name">Add a clearer cue for when to turn a discussion into a written rule.</p>
+    <p class="process-steps__note">During the session, participants added rules to the board whenever they felt it was appropriate.</p>
+  </li>
+  <li>
+    <p class="process-steps__name">Expand the card topics and personas to cover situations that came up during the workshop.</p>
+  </li>
+  <li>
+    <p class="process-steps__name">Test the kit with other types of shared households, such as parents and children, coworkers, and newly married couples.</p>
+  </li>
+</ul>
 
 <details>
 <summary>Workshop setup</summary>
