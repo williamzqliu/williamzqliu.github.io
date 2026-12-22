@@ -11,7 +11,7 @@ import KeywordTags from '../../components/KeywordTags.astro';
 import Lightbox from '../../components/Lightbox.astro';
 import SiteMap from '../../components/SiteMap.astro';
 import { projectLinks, hasCaseStudy, nextStep, homeLoop, isSelected, isPublic } from '../../lib/projects';
-import { COVERS_ENABLED, shippedMedia } from '../../lib/media';
+import { COVERS_ENABLED, shareImage, shippedMedia } from '../../lib/media';
 import { emphasisParts, plainText } from '../../lib/emphasis';
 import { pageTitle } from '../../lib/site';
 
@@ -74,6 +74,7 @@ const facts = [
   title={pageTitle(project.data.title)}
   description={plainText(project.data.blurb)}
   current="/work"
+  image={shareImage(project.data.cover)}
 >
   <article class="cs">
     <div class="container">

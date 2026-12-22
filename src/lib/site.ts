@@ -25,6 +25,14 @@ export const SITE = {
   profiles: [{ label: 'LinkedIn', href: 'https://www.linkedin.com/in/william-zqliu' }],
 } as const;
 
+/**
+ * The picture a link preview shows for pages without one of their own: the
+ * home page, Work, About, Resume, and a case study whose covers are all loops.
+ * A still in public/, with its alt text; the build makes the preview copy.
+ * Unset, those pages share without a picture.
+ */
+export const SHARE_IMAGE: { src: string; alt: string } | undefined = undefined;
+
 /** Between a page's own title and the site name, in the browser tab. */
 export const TITLE_SEPARATOR = ' | ';
 

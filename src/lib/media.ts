@@ -28,6 +28,25 @@ export const COVERS_ENABLED = true;
  */
 const published = new Map<string, boolean>();
 
+/**
+ * The picture a link preview shows for a project: the plain card picture
+ * where there is one (`wideStill`, the card without its hover plate), else the
+ * card, else the head's own picture, whichever is first a still that has
+ * shipped. A project whose covers are all loops has none, and its page falls
+ * back to the site's share picture (lib/site.ts).
+ */
+export function shareImage(cover: {
+  wide: string;
+  wideStill?: string;
+  heroWide?: string;
+  alt: string;
+}): { src: string; alt: string } | undefined {
+  const src = [cover.wideStill, cover.wide, cover.heroWide]
+    .map((candidate) => shippedMedia(candidate))
+    .find((candidate) => candidate && /\.(webp|jpe?g|png)$/i.test(candidate));
+  return src ? { src, alt: cover.alt } : undefined;
+}
+
 export function shippedMedia(src?: string): string | undefined {
   if (!src) return undefined;
   let exists = published.get(src);
