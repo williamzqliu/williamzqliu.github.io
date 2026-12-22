@@ -253,24 +253,37 @@ const options = [
     padding-top: var(--sp-48);
   }
 
+  /* The 7.5px under the heading plus the bar's 8.5px top padding keep the
+     16px that sat between heading and filters before the bar existed, so the
+     page at rest is unchanged. */
   .work__head {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+    padding-bottom: 7.5px;
   }
 
   /* The filters stay in reach: sticky under the header, as the case study's
      section bar is, and on the same layer (header 50, this bar 30, the list
      under both). The list's start line lives here, not on the list itself:
      the list fades when a filter changes and the line must not fade with it.
-     The top padding is the gap that used to sit between heading and filters,
-     so the page at rest is unchanged. */
+
+     Parked, it starts 2px inside the header, as the case study's bar does on
+     phones: a fractional header height (96.84px against a 97px offset on a
+     phone) otherwise leaves a hairline of the list showing above it. The
+     header paints over the overlap and both are --bg.
+
+     The top padding is set so the parked bar is even: from the header's edge
+     to the top of the letters equals from the underline to the bottom rule,
+     24px. Inside the chip the letters start 17.5px down (12px of tap-target
+     padding and the line's leading) and the underline ends 8px from the
+     bottom, so 24 - 17.5 + 2 (the overlap) = 8.5 on top, 24 - 8 = 16 below. */
   .work__bar {
     position: sticky;
-    top: var(--header-h);
+    top: calc(var(--header-h) - 2px);
     z-index: 30;
     background: var(--bg);
-    padding-top: var(--sp-16);
+    padding-top: 8.5px;
     padding-bottom: var(--sp-16);
     border-bottom: var(--rule-hair) solid color-mix(in srgb, var(--rule) 50%, transparent);
   }
