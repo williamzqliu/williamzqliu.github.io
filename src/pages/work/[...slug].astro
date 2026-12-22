@@ -2865,6 +2865,20 @@ const facts = [
     color: color-mix(in srgb, var(--text) 55%, var(--text-2));
   }
 
+  /* A table with more columns than a phone has room for. Wrapped in this, it
+     scrolls inside its own box, the same bargain a code block makes, so the
+     page never moves sideways and no column is cut off. On a wider screen the
+     table fits and nothing scrolls. */
+  .prose .table-scroll {
+    margin-top: var(--sp-24);
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+  }
+
+  .prose .table-scroll > table {
+    margin-top: 0;
+  }
+
   /* A ranked shortlist, on the table. Six rows that each carry a name and one
      figure are a table by the rule this system already follows, so this is a
      modifier rather than a pattern: what it adds is the reading order.
