@@ -22,9 +22,9 @@ cover:
   # Northeastern bar above the navigation cropped off. The hero is a video;
   # this is the frame at 2.5 seconds, chosen by the user for the fuller view of
   # both faces. The head shows it as it is. The card floats it, with a soft
-  # shadow, on the report card's pale blue-grey (237, 240, 246) at 1/1.1 of the
-  # frame, centred, so the row's 1.1 hover zoom brings the screenshot to
-  # exactly the full frame.
+  # shadow, on a dark charcoal plate (44, 46, 52) at 1/1.1 of the frame,
+  # centred, so the row's 1.1 hover zoom brings the screenshot to exactly the
+  # full frame.
   wide: "/media/games-for-life/cover-card.webp"
   heroWide: "/media/games-for-life/home-desktop.webp"
   heroWhole: true
@@ -232,7 +232,7 @@ Each research entry follows a consistent format: a title linked to its source or
 <figure>
   <img
     src="/media/games-for-life/ia-before-after.webp"
-    alt="Two columns. Old site, five items: Home, Publications, Our Team, Get Connected!, and Contact Us, each with an arrow to its new tab. New site, seven tabs and 17 pages: Home; Games, new, one page for digital and board games; Research, with Projects, Papers, Reports, Articles, Guides, Related Papers, and the 2025 report; News, new, with Updates &amp; Events, In the Media, and Talks &amp; Videos; Team, with Team, Affiliates and Partners, and Our Imperative; Get involved; and Contact."
+    alt="Two columns. Old site, five items: Home, Publications, Our Team, Get Connected!, and Contact Us, each with an arrow to its new tab. New site, seven tabs and 17 pages: Home; Games, new, one page with Digital Games and Board Games; Research, with Projects, Papers, Reports, Articles, Guides, Related Papers, and the 2025 report; News, new, with Updates &amp; Events, In the Media, and Talks &amp; Videos; Team, with Team, Affiliates and Partners, and Our Imperative; Get involved; and Contact."
     width="1872"
     height="916"
     loading="lazy"
@@ -345,9 +345,7 @@ I launched the new site on December 20, 2026. Because the two WordPress sites ha
 <details>
 <summary>Testing and launch</summary>
 
-The regression test covered all 17 pages at 17 screen widths, or 289 page-width combinations. Each was checked in five interaction states: default, hover, keyboard focus, press, and open menu. The tests covered desktop and touch screens, with six widths checked again under reduced-motion settings.
-
-The test identified seven regressions, all fixed before launch.
+The regression test covered all 17 pages at 17 screen widths, or 289 page-width combinations. Each was checked in five interaction states: default, hover, keyboard focus, press, and open menu. The tests covered desktop and touch screens, with six widths checked again under reduced-motion settings. The test identified seven regressions, all fixed before launch.
 
 The staging and live WordPress sites had no direct page-transfer tool. I therefore rebuilt each page and both shared patterns on the live site individually. Afterward, I compared the two versions while logged out, checking the pages element by element. The handover guide documents the shared patterns, page IDs, and elements that should not be deleted.
 
