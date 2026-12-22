@@ -230,6 +230,8 @@ const facts = [
     font-weight: var(--fw-display);
     letter-spacing: -0.015em;
     color: var(--text);
+    /* Two lines break near the middle, so the last word never stands alone. */
+    text-wrap: balance;
   }
 
   /* The card's blurb treatment, on a line length that suits a page rather than
@@ -240,6 +242,7 @@ const facts = [
     font-size: var(--fs-copy);
     line-height: var(--lh-body-lg);
     color: var(--text-2);
+    text-wrap: pretty;
   }
 
   /* One row on a phone, and whatever does not fit is simply not shown. The
@@ -363,6 +366,7 @@ const facts = [
     font-size: var(--fs-small);
     line-height: var(--lh-small);
     color: var(--text-3);
+    text-wrap: pretty;
   }
 
   .cs__facts {
@@ -2831,6 +2835,24 @@ const facts = [
       grid-template-columns: minmax(0, 1fr);
       row-gap: var(--sp-8);
     }
+  }
+
+  /* No word left alone on the last line. `pretty` lets the browser rebalance
+     the last few lines of a block, the setting the hero, the quick facts and
+     the lightbox already use; headings, fold-out titles and the short terms of a
+     definition list are balanced so a two-line one breaks near the middle. A browser without support keeps its usual wrap. */
+  .prose p,
+  .prose li,
+  .prose figcaption,
+  .prose dd {
+    text-wrap: pretty;
+  }
+
+  .prose h2,
+  .prose h3,
+  .prose summary,
+  .prose dt {
+    text-wrap: balance;
   }
 
   /* Data keeps the metadata treatment: mono heads, hairline rows, no fills. */
