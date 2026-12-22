@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { HOME_SHARE_TITLE } from '../lib/site';
 import Hero from '../components/Hero.astro';
 import HomeIntro from '../components/HomeIntro.astro';
 import ProjectRow from '../components/ProjectRow.astro';
@@ -13,7 +14,7 @@ const projects = await selectedProjects();
 ---
 
 <Base
-  title="Zhuoqi Liu | Designer and developer"
+  title={HOME_SHARE_TITLE}
   description="Designer and developer building interactive tools for network and relational data."
   current="/"
 >

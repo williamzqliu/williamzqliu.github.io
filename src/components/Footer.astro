@@ -4,16 +4,14 @@
 // between them: with the address written out, one would only repeat it.
 // Resume is in the nav, so it is deliberately absent here.
 import ExtArrow from './ExtArrow.astro';
+import { SITE } from '../lib/site';
 
 // The address is written out rather than hidden behind a word: someone may be
 // writing from a mail client the mailto link does not open, and the address is
 // what they need to copy.
-const EMAIL = 'zhuoqi@williamzqliu.com';
-
-// GitHub parked for now. Restore by adding it here — the case studies still
-// link to their own repositories, so the profile is not the only way in.
-// { label: 'GitHub', href: 'https://github.com/williamzqliu' },
-const links = [{ label: 'LinkedIn', href: 'https://www.linkedin.com/in/william-zqliu' }];
+// Both live in `lib/site.ts`, with the other things that name the site.
+const EMAIL = SITE.email;
+const links = SITE.profiles;
 
 const year = new Date().getFullYear();
 ---
@@ -108,7 +106,7 @@ const year = new Date().getFullYear();
         }
       </ul>
 
-      <p class="footer__colophon">&#169; {year} Zhuoqi Liu</p>
+      <p class="footer__colophon">&#169; {year} {SITE.name}</p>
     </div>
   </div>
 </footer>

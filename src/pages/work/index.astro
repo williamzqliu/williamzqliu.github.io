@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { pageTitle } from '../../lib/site';
 import FilterRow from '../../components/FilterRow.astro';
 import ProjectRow from '../../components/ProjectRow.astro';
 import ArchiveList from '../../components/ArchiveList.astro';
@@ -31,7 +32,7 @@ const options = [
 ---
 
 <Base
-  title="Work | Zhuoqi Liu"
+  title={pageTitle('Work')}
   description="Every published project: the main work by category, and the archive."
   current="/work"
 >

@@ -5,6 +5,7 @@ import { ClientRouter } from 'astro:transitions';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
 import BackToTop from '../components/BackToTop.astro';
+import { HOME_TITLE } from '../lib/site';
 
 interface Props {
   title: string;
@@ -17,7 +18,7 @@ const { title, description, current = '/' } = Astro.props;
 // Each page's tab shows its own title, so several open tabs, bookmarks and
 // search results can tell the pages apart. The home page keeps the site's
 // name; its `title` prop stays the longer string used for og:title.
-const documentTitle = current === '/' ? "Zhuoqi Liu’s Portfolio" : title;
+const documentTitle = current === '/' ? HOME_TITLE : title;
 
 // Three registers, one job each.
 // Display  — Bricolage Grotesque: the character. Three axes (opsz 12-96,

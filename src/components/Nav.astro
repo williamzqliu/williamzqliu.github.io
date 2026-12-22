@@ -1,4 +1,5 @@
 ---
+import { SITE } from '../lib/site';
 import ThemeToggle from './ThemeToggle.astro';
 
 interface Props {
@@ -24,7 +25,7 @@ const showNav = navLinks.length > 1;
 
 <header class="nav" transition:name="site-nav" transition:animate="none">
   <div class:list={['container', 'nav__inner', !showNav && 'nav__inner--bare']}>
-    <a class="nav__name" href="/">Zhuoqi (William) Liu</a>
+    <a class="nav__name" href="/">{SITE.displayName}</a>
 
     {showNav && (
     <nav class="nav__links" aria-label="Primary">

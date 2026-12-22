@@ -1,9 +1,10 @@
 ---
+import { pageTitle } from '../lib/site';
 import Base from '../layouts/Base.astro';
 ---
 
 <Base
-  title="Page not found | Zhuoqi Liu"
+  title={pageTitle('Page not found')}
   description="That page is not here."
   current="/404"
 >

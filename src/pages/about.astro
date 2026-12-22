@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import Base from '../layouts/Base.astro';
+import { pageTitle } from '../lib/site';
 import IdentityLine from '../components/IdentityLine.astro';
 import ExploreAllWork from '../components/ExploreAllWork.astro';
 
@@ -18,7 +19,7 @@ const portrait = PORTRAIT_CANDIDATES.find((file) =>
 ---
 
 <Base
-  title="About | Zhuoqi Liu"
+  title={pageTitle('About')}
   description="Product and information designer based in Boston, designing interfaces and visual explanations for complex information."
   current="/about"
 >

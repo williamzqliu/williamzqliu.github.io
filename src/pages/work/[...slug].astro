@@ -13,6 +13,7 @@ import SiteMap from '../../components/SiteMap.astro';
 import { projectLinks, hasCaseStudy, nextStep, homeLoop, isSelected, isPublic } from '../../lib/projects';
 import { COVERS_ENABLED, shippedMedia } from '../../lib/media';
 import { emphasisParts, plainText } from '../../lib/emphasis';
+import { pageTitle } from '../../lib/site';
 
 // Only projects with body content get a case study page.
 export async function getStaticPaths() {
@@ -66,7 +67,7 @@ const facts = [
 ---
 
 <Base
-  title={`${project.data.title} | Zhuoqi Liu`}
+  title={pageTitle(project.data.title)}
   description={plainText(project.data.blurb)}
   current="/work"
 >
@@ -3755,7 +3756,10 @@ const facts = [
      than at build time because links written as HTML inside the Markdown
      reach the page as raw strings no Markdown plugin can see. Without the
      script every link still works, in this tab. */
-  const SITE_HOSTS = new Set(['williamzqliu.com', 'www.williamzqliu.com', location.hostname]);
+  // The site's own host comes from `site` in astro.config.mjs, so a move to
+  // another domain needs no edit here.
+  const SITE_HOST = new URL(import.meta.env.SITE).hostname;
+  const SITE_HOSTS = new Set([SITE_HOST, `www.${SITE_HOST}`, location.hostname]);
   const SEPARATE_APPS = ['/neu-network-viz/', '/ripples-into-silence/'];
 
   function leavesPortfolio(link: HTMLAnchorElement) {
