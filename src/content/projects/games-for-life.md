@@ -24,8 +24,10 @@ cover:
   # both faces. The head shows it as it is. The card floats it, with a soft
   # shadow, on a dark charcoal plate (64, 66, 72) at 1/1.1 of the frame,
   # centred, so the row's 1.1 hover zoom brings the screenshot to exactly the
-  # full frame.
+  # full frame. Where the row does not zoom (touch screens, reduced motion) the
+  # card shows the plain screenshot instead.
   wide: "/media/games-for-life/cover-card.webp"
+  wideStill: "/media/games-for-life/home-desktop.webp"
   heroWide: "/media/games-for-life/home-desktop.webp"
   heroWhole: true
   tone: "dark"
@@ -96,6 +98,7 @@ I reorganized the homepage around what the team makes. A video of players now op
       controls
       preload="none"
       data-controls
+      data-phone-hidden
       aria-label="The home page on a phone, scrolling down: a swipe up from the opening video to Featured work, then a second one on to Latest news."
     ></video>
   </div>
@@ -340,7 +343,7 @@ Before launch, I tested the site across page widths and interaction states, iden
   </figure>
 </div>
 
-I launched the new site on December 20, 2026. Because the two WordPress sites had no tool for copying pages between them, I archived the old site and rebuilt the 17 pages and two shared patterns on the live site. I compared the logged-out live pages with staging element by element and prepared a handover guide explaining how the pages and patterns fit together, which IDs belong to each page, and what not to delete.
+I launched [the new site](https://gamesforlife.sites.northeastern.edu/) on December 20, 2026. Because the two WordPress sites had no tool for copying pages between them, I archived the old site and rebuilt the 17 pages and two shared patterns on the live site. I compared the logged-out live pages with staging element by element and prepared a handover guide explaining how the pages and patterns fit together, which IDs belong to each page, and what not to delete.
 
 <details>
 <summary>Testing and launch</summary>

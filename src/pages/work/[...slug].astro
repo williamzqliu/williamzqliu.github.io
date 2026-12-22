@@ -1026,6 +1026,18 @@ const facts = [
     position: relative;
   }
 
+  /* Opt-in: a frame that only earns its place where it sits beside another,
+     such as a phone recording next to the desktop view, which on a phone is
+     the screen the reader is already holding. Below 640px pairs stack, so the
+     frame goes. A demonstration clip is wrapped in `.clip` by the page script,
+     and the wrapper goes with it so no lone pause button is left behind. */
+  @media (max-width: 639px) {
+    .prose [data-phone-hidden],
+    .prose .clip:has(> [data-phone-hidden]) {
+      display: none;
+    }
+  }
+
   .clip__toggle[hidden] {
     display: none;
   }
