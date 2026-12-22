@@ -2,7 +2,7 @@
 title: "Games for Life 2026 Industry Report"
 year: 2026
 dates: "Oct 2026 – Dec 2026"
-blurb: "Design of a 28-page industry report on how older adults play, from a reusable Figma template to a chart color system checked for color blindness."
+blurb: "Design of a 28-page industry report on how older adults play, including a reusable Figma template, charts, and a color system tested for color accessibility."
 tags: ["information-design"]
 tracks: ["design"]
 category: "data-research"
@@ -21,12 +21,12 @@ cover:
   heroWhole: true
   tone: "light"
   alt: "The 28 pages of the report as wireframes, arranged as facing pages in four rows: navy, white, light blue, yellow, and red backgrounds, with text drawn as gray bars and photos and charts as gray blocks."
-  caption: "The 28 pages as wireframes, since the report itself is under embargo until its release."
+  caption: "The 28-page report shown as wireframes while the finished report remains under embargo."
 quickFacts:
   - label: "Role"
     value: "Report design and data visualization"
   - label: "Outcome"
-    value: "28-page report and a reusable Figma template; release planned for GDC 2027"
+    value: "28-page report and reusable Figma template; release expected at GDC 2027"
 credits:
   skills:
     - Editorial design
@@ -55,11 +55,9 @@ credits:
 
 ## A template for the second edition
 
-Games for Life published its first industry report in 2025: the SAGE 2025 Industry Report, written for game developers on how adults aged 50 and older play. From October to December 2026 I designed the second edition, alongside the lab's new website, which has [its own case study](/work/games-for-life/). The 2026 report is under embargo until its release, expected at GDC 2027 in March, so the figures on this page are illustrations with placeholder content. The finished pages will be added after the release.
+Games for Life’s 2026 Industry Report examines how adults aged 50 and older play, with game developers as its primary audience. I designed the 28-page report and built a reusable Figma template for future editions, establishing a consistent visual system for layouts, typography, and charts to support clear reading and data comparison. I also worked on the lab’s new website, documented in [a separate case study](/work/games-for-life/).
 
-The 2025 edition left no design source file that could be reused. I designed the new template in Figma: 28 US Letter pages on a 12-column grid, a page count that is a multiple of four for printing as a stapled booklet. Every page draws on shared text styles and color variables, and the next edition can start from the same file. The research and data are the team's, and Bob De Schutter, who supervised my work, had the final say on the text.
-
-The report is written for game developers. Type follows a fixed scale, with 12 pt body text and 10 pt chart labels, and page titles, sections, and charts sit at set distances. After the December 10 review, where Bob asked for more white space, I spread the first chapter over more pages, so each page carries less content. The colors were tested for color blindness, as described further down, and I chose photos that match what each page says.
+The research and data came from the Games for Life team. Bob De Schutter supervised the project and had final editorial approval. **The report remains under embargo until its release; the pages shown here use placeholder text and figures.**
 
 <figure>
   <img
@@ -70,12 +68,23 @@ The report is written for game developers. Type follows a fixed scale, with 12 p
     loading="lazy"
     decoding="async"
   />
-  <figcaption>Pages 10 and 11 as wireframes, with the grid shown in pink: 12 columns of 32 pt, 12 pt apart, inside 48 pt margins.</figcaption>
+  <figcaption>Pages 10 and 11 as wireframes, showing the 12-column grid: 32 pt columns, 12 pt gutters, and 48 pt margins.</figcaption>
 </figure>
+
+<details>
+<summary>Template specifications</summary>
+
+The 2025 edition had no reusable design source file, so I built a new template in Figma. It covers 28 US Letter pages on a 12-column grid, with a page count divisible by four for saddle-stitch booklet printing. Shared text styles and color variables keep the layouts consistent and make the file reusable for future editions.
+
+The type scale uses 12 pt body text and 10 pt chart labels, with standardized spacing for page titles, section headings, and charts.
+
+</details>
 
 ## Six rounds of review
 
-Bob and I worked in short loops. He reviewed the report six times between mid-November and mid-December, first as a text draft and then as laid-out pages. For each round I mapped every comment to the page it affected, changed the pages, and sent back one merged PDF so the next review started from the whole book. The analysis itself was updated while the pages were being laid out, so every chart had to be rebuilt from newer data at least once.
+Bob and I worked through six review rounds between November 18 and December 15. The first focused on the text draft; the following rounds covered progressively more of the report, from sample pages to the full 28-page layout. After each round, I tracked comments against the affected pages, made the revisions, and returned a single merged PDF for the next review.
+
+The analysis continued to evolve during layout, so I had to rebuild every chart at least once using updated data.
 
 <figure>
   <img
@@ -86,12 +95,12 @@ Bob and I worked in short loops. He reviewed the report six times between mid-No
     loading="lazy"
     decoding="async"
   />
-  <figcaption>The six review rounds, from the text draft in November to all 28 pages in December, without the comments themselves.</figcaption>
+  <figcaption>The six review rounds, from the initial text draft on November 18 to the full 28-page layout on December 15.</figcaption>
 </figure>
 
 ## Choosing a chart for each kind of question
 
-The survey produced four kinds of data, and I matched each kind to one chart form.
+I grouped the survey data into four types and chose a chart form for each.
 
 <figure>
   <img
@@ -102,10 +111,10 @@ The survey produced four kinds of data, and I matched each kind to one chart for
     loading="lazy"
     decoding="async"
   />
-  <figcaption>Each kind of survey data has one chart form, shown here with placeholder data.</figcaption>
+  <figcaption>Four survey data types, each matched to a chart form. All examples use placeholder data.</figcaption>
 </figure>
 
-For one-answer questions I first tried a waffle chart and then a treemap, because the chapter already had many bar charts. The waffle looked cluttered, and the treemap took up a lot of room yet read as empty, with numbers that were harder to compare. So I went back to bars. Under the whole-sample bar, two overlapping brackets group the answers two ways, sharing the middle answer. Each leads to its own panel, one holding a follow-up asked only of that group.
+For questions with one answer per person, I tested waffle charts and a treemap before returning to bars. The waffle chart felt cluttered, while the treemap used space inefficiently and made values harder to compare. The final design uses 100% stacked bars for each respondent group, followed by the full sample. Two overlapping brackets beneath the full-sample bar show two ways of grouping the answers, with the middle option shared. Each bracket leads to a separate panel: one summarizes the corresponding group, while the other presents a follow-up question asked only of those respondents.
 
 <figure>
   <img
@@ -116,10 +125,10 @@ For one-answer questions I first tried a waffle chart and then a treemap, becaus
     loading="lazy"
     decoding="async"
   />
-  <figcaption>A one-answer question with placeholder data, first as a treemap and then as bars whose whole-sample bar carries two overlapping brackets, each leading to a panel about its own group of respondents.</figcaption>
+  <figcaption>A one-answer question, redesigned from a treemap to 100% stacked bars. Two overlapping brackets on the full-sample bar show alternative groupings, each linked to a group summary or a follow-up question for the corresponding respondents.</figcaption>
 </figure>
 
-I drew the scales at first as a pair of dots per item, a form nothing else in the report used. At the December 10 review meeting, faculty found the dots ambiguous because they drew the eye to the gap between them, and Bob asked for full-range bars with a label in each level. I built the frequency and impact pages on the same rows and scale so they can be compared across the spread.
+For frequency and impact scales, I initially used a pair of dots for each item, a format unlike the other charts in the report. At the December 10 review, faculty feedback was that the gap between the dots drew too much attention and made the values harder to interpret. Bob suggested full-range bars with a label in each level. I applied the same row structure and 0–100% scale to both frequency and impact pages, making them easier to compare across the spread.
 
 <figure>
   <img
@@ -130,14 +139,15 @@ I drew the scales at first as a pair of dots per item, a form nothing else in th
     loading="lazy"
     decoding="async"
   />
-  <figcaption>A frequency scale with placeholder values, first as a pair of dots per item and then as ranked bars that run the full 0–100% range with a label in each level.</figcaption>
+  <figcaption>A frequency-scale question, redesigned from paired dots to full-range 100% stacked bars with labels in each level.</figcaption>
 </figure>
 
-## Labels, order, and 1 pt details
+<details>
+<summary>Chart construction details</summary>
 
-Where a legend alone did not say what a chart counted, I added a title above it. Segment values are rounded so the labels and their totals match the figures quoted in the text, and the smallest segments keep a minimum width so their labels fit inside. Bob set the order: items are ranked by their strongest answer, and on the impact page by severity.
+Where a chart’s meaning was not clear from the legend alone, I added a title above it. Segment values are rounded to keep labels and totals consistent with the figures cited in the text. For very small segments, I set a minimum display width so their labels would fit. Bob set the ranking: items are ordered by their strongest answer, and by severity on the impact page.
 
-Some of the decisions are only a point wide. Segments in a stacked bar are separated by exactly 1 pt, even when the segment widths fall on fractions. Percentage labels inside bars are centered and then moved 1 pt to the right, because the % sign pulls the visual center left. Every size and position in the file is a whole number or a half, aligned to the page guides.
+Even small adjustments matter. Gaps between stacked-bar segments remain exactly 1 pt, even when segment widths fall on fractional values. Percentage labels are centered and then shifted 1 pt to the right to compensate for the visual weight of the % sign. All dimensions and positions use whole- or half-point increments and align with the page guides.
 
 <figure>
   <img
@@ -148,12 +158,14 @@ Some of the decisions are only a point wide. Segments in a stacked bar are separ
     loading="lazy"
     decoding="async"
   />
-  <figcaption>A stacked bar with placeholder values, enlarged to show the 1 pt gap between segments and the 1 pt shift of a percentage label.</figcaption>
+  <figcaption>A stacked bar with placeholder values, enlarged to show the 1 pt gaps between segments and the 1 pt rightward adjustment to percentage labels.</figcaption>
 </figure>
+
+</details>
 
 ## One color system for every chart
 
-I set up the report's colors as Figma variables: 43 swatches in ramps, plus 26 named roles such as body text, surfaces, and each chart series, and every page draws from them. Charts that compare two groups use purple and teal. The first purple ramp looked heavier than the teal at the same step, so I recalculated it in OKLCH, a color space built around how light a color looks, until each pair of steps matched in lightness and chroma, OKLCH’s measure of how colorful a color looks.
+I organized the report’s colors as Figma variables: 43 swatches arranged in color ramps, plus 26 named roles for elements such as body text, surfaces, and chart series. Every page uses this shared system. Charts comparing two groups use purple and teal. The initial purple ramp appeared visually heavier than the teal at equivalent steps, so I adjusted it in OKLCH, matching each step for lightness and chroma.
 
 <figure>
   <img
@@ -164,10 +176,10 @@ I set up the report's colors as Figma variables: 43 swatches in ramps, plus 26 n
     loading="lazy"
     decoding="async"
   />
-  <figcaption>The purple ramp before and after it was matched to the teal ramp in OKLCH lightness and chroma.</figcaption>
+  <figcaption>The purple ramp before and after adjustment to match the teal ramp in OKLCH lightness and chroma.</figcaption>
 </figure>
 
-I then ran the whole book through a color-blindness simulation (the Brettel 1997 model used by common simulators). It showed that two dark reds and one gold were the weak points. I compared fix options side by side and adjusted those three values, so key text stays at a 4.5:1 contrast ratio or better under each of the three types of color blindness simulated.
+I then ran the entire report through a color-vision deficiency simulation using the Brettel (1997) model. The checks identified two dark reds and one gold as weak points. I compared alternatives side by side and adjusted those three colors, keeping key text at a contrast ratio of at least 4.5:1 under all three simulated conditions.
 
 <figure>
   <img
@@ -178,12 +190,39 @@ I then ran the whole book through a color-blindness simulation (the Brettel 1997
     loading="lazy"
     decoding="async"
   />
-  <figcaption>A placeholder chart under normal vision and three simulated types of color blindness. The markers show the two reds and the gold that were adjusted, with their contrast ratios in each panel.</figcaption>
+  <figcaption>A placeholder chart shown under normal vision and three simulated forms of color-vision deficiency. Markers identify the two reds and the gold that were adjusted, with contrast ratios shown for each view.</figcaption>
 </figure>
 
-## Checking every chart against the data
+<details>
+<summary>Color values and contrast checks</summary>
 
-I checked every chart against the team's analysis file. Wherever a draft and a newer file disagreed, I followed the newer file and noted what it replaced. When Bob's feedback changed wording or numbers, I applied his latest text exactly and did not rewrite the findings. Every step of the check except the layout itself ran as a Python script.
+Three colors were adjusted after the color-vision checks:
+
+- Red/5: #CA4E38 → #C04632
+- Red/6: #A02624 → #962220
+- Yellow/6: #996600 → #946200
+
+The following table shows the contrast ratios for the three affected text and background combinations under normal vision and the three simulated types of color-vision deficiency.
+
+<div class="table-scroll">
+
+| Text and background | Normal vision | Protanopia | Deuteranopia | Tritanopia |
+|---|---:|---:|---:|---:|
+| White on red/5 | 5.04:1 | 6.53:1 | 4.56:1 | 5.05:1 |
+| White on red/6 | 8.25:1 | 10.81:1 | 7.39:1 | 8.25:1 |
+| Gold on light yellow | 4.83:1 | 5.16:1 | 4.62:1 | 4.79:1 |
+
+</div>
+
+All three combinations remained above the 4.5:1 contrast target in every tested condition. Contrast ratios were calculated using the Brettel (1997) simulation.
+
+</details>
+
+## Checking each chart from data to PDF
+
+I checked every chart against the team’s analysis file. When a draft differed from a newer data file, I used the latest values and documented what had changed. When Bob’s feedback updated wording or figures, I applied his latest revisions without altering the underlying findings.
+
+Python scripts handled chart generation, value checks, coordinate rounding, color-vision simulations, and PDF comparisons. Layout and position checks were carried out in Figma using the plugin API and visual inspection.
 
 <figure>
   <img
@@ -194,12 +233,30 @@ I checked every chart against the team's analysis file. Wherever a draft and a n
     loading="lazy"
     decoding="async"
   />
-  <figcaption>How each chart was checked, from the data to the exported PDF; every step except the layout in Figma ran as a Python script.</figcaption>
+  <figcaption>The six-step chart-checking process, from source data to exported PDF. Python handled every step except the layout and position checks in Figma.</figcaption>
 </figure>
+
+<details>
+<summary>The six-step checking process</summary>
+
+The checking process followed six steps:
+
+1. **Generate chart files.** Python scripts drew the charts from the team’s data.
+2. **Verify values.** Each chart’s values were checked against the analysis file to catch discrepancies between drafts and updated data.
+3. **Prepare positions for import.** Python rounded chart coordinates to whole-point values before importing them into Figma.
+4. **Check the page layout.** In Figma, I checked page positions at whole- and half-point increments using the plugin API and visual inspection.
+5. **Run color-vision checks.** The full report was tested under three simulated types of color-vision deficiency, with contrast ratios checked against the 4.5:1 target.
+6. **Compare exported pages.** Python scripts compared the PDF pages with the Figma exports.
+
+Steps 4 and 6 were repeated after each review round with Bob. Step 5 was run on the complete report.
+
+</details>
 
 ## Handing over the file
 
-Before my role ended in December, I reorganized the Figma file so the team could edit it without me. Each of the 28 pages is now a component in page order, and a separate page holds instances that export single pages, reader spreads, and a booklet imposition for printing. The style guide page, the color variables, and the text styles are documented in English. I also wrote a Figma manual for the team, a folder guide, a photo list with the Adobe Stock IDs, and a reference list.
+Before my role ended in December, I reorganized the Figma file so the team could continue updating the report independently. Each of the 28 pages is a component, arranged in page order. A separate page contains instances for three output formats: single pages, reader spreads, and a booklet layout for print.
+
+A dedicated style guide documents the color variables and text styles, with labels and documentation in English. I also prepared a Figma manual, a folder guide, a photo list with Adobe Stock IDs, and a reference list to support the handover.
 
 <figure>
   <img
@@ -210,5 +267,5 @@ Before my role ended in December, I reorganized the Figma file so the team could
     loading="lazy"
     decoding="async"
   />
-  <figcaption>How the Figma file is organized: one component per page, instances that export the report three ways, and the style guide, with the pages shown as wireframes.</figcaption>
+  <figcaption>The Figma file structure: 28 page components, 84 instances across three output formats, and a style guide for color variables and text styles. Page previews are shown as wireframes.</figcaption>
 </figure>
