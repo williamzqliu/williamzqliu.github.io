@@ -454,18 +454,20 @@ Participants also reflected on the experience. One noted that even friends who l
 
 ### What I would change next
 
-<ul class="process-steps" data-stack>
-  <li>
-    <p class="process-steps__name">Add a clearer cue for when to turn a discussion into a written rule.</p>
-    <p class="process-steps__note">During the session, participants added rules to the board whenever they felt it was appropriate.</p>
-  </li>
-  <li>
-    <p class="process-steps__name">Expand the card topics and personas to cover situations that came up during the workshop.</p>
-  </li>
-  <li>
-    <p class="process-steps__name">Test the kit with other types of shared households, such as parents and children, coworkers, and newly married couples.</p>
-  </li>
-</ul>
+<dl class="issue-response issue-response--terms">
+  <div>
+    <dt>Rule cue</dt>
+    <dd>Add a clearer cue for when to turn a discussion into a written rule. During the session, participants added rules to the board whenever they felt it was appropriate.</dd>
+  </div>
+  <div>
+    <dt>Topics and personas</dt>
+    <dd>Expand the card topics and personas to cover situations that came up during the workshop.</dd>
+  </div>
+  <div>
+    <dt>Other households</dt>
+    <dd>Test the kit with other types of shared households, such as parents and children, coworkers, and newly married couples.</dd>
+  </div>
+</dl>
 
 <details>
 <summary>Workshop setup</summary>
@@ -481,7 +483,7 @@ Each participant first spent five minutes reviewing a persona card and getting i
     loading="lazy"
     decoding="async"
   />
-  <figcaption>The four persona cards used in the workshop. Text by Harshita, layout by Jani.</figcaption>
+  <figcaption>The four persona cards used in the workshop.</figcaption>
 </figure>
 
 </details>
