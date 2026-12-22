@@ -71,7 +71,7 @@ credits:
     - Todd Linkner
     - Kristine Lu
     - Isabel Dmitruk
-  note: Claude Code assisted with code implementation and optimization for selected features.
+  note: Claude Code assisted with the implementation and optimization of selected features.
 ---
 
 ## Exploring collaboration

@@ -49,7 +49,7 @@ credits:
         - Celia Pearce
         - Casper Harteveld
         - Miso Kim
-  note: "The research, data, findings, photos, and final text belong to the Games for Life team. I designed the report and its charts and checked every chart against the team’s data. AI tools, including Claude Code, supported parts of the design and production process."
+  note: "The research, data, findings, photos, and final text belong to the Games for Life team. I designed the report and its charts and checked every chart against the team’s data. AI tools, including Claude Code, assisted with parts of the design and production process."
   collapse: false
 ---
 

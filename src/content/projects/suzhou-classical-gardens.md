@@ -51,7 +51,7 @@ credits:
     - group: Faculty guidance
       people:
         - Douglass Scott
-  note: "This is a student concept project for Graphic Design Synthesis at Northeastern University, not affiliated with or endorsed by the Suzhou Museum, UNESCO, or the Museum of Fine Arts, Boston. Photographs are licensed from Adobe Stock, and map data is © OpenStreetMap contributors and DataV GeoAtlas. The China Post stamp on the envelope only shows where a stamp would sit."
+  note: "This is a student concept project developed for Graphic Design Synthesis at Northeastern University. It is not affiliated with or endorsed by the Suzhou Museum, UNESCO, or the Museum of Fine Arts, Boston. Photographs are licensed from Adobe Stock. Map data © OpenStreetMap contributors and DataV GeoAtlas. The China Post stamp on the envelope is a placeholder indicating stamp placement only."
   collapse: false
 ---
 

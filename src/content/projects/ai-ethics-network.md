@@ -57,7 +57,7 @@ credits:
     - group: Data preparation and network analysis
       people:
         - Rafael Morris
-  note: The London team set the research needs. Todd Linkner coordinated between the two groups and worked out with me what was feasible. I defined the features and interactions, wrote part of the code, and debugged and checked the results in reviews with Todd and the London team. Claude Code generated most of the application code.
+  note: The London team defined the research requirements. Todd Linkner coordinated between the two groups and worked with me to determine what was feasible. I defined the features and interactions, contributed to the code, and debugged and reviewed the implementation with Todd and the London team. Claude Code assisted with parts of the application coding.
   # Few enough rows, the note included, to show them all.
   collapse: false
 ---

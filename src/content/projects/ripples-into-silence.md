@@ -63,7 +63,7 @@ credits:
     - group: Faculty guidance
       people:
         - Todd Linkner
-  note: Claude Code assisted with parts of the implementation and with optimizing the code.
+  note: Claude Code assisted with parts of the implementation and code optimization.
   # Three rows and a note, which is not enough to be worth closing.
   collapse: false
 ---

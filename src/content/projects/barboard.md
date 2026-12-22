@@ -57,7 +57,7 @@ credits:
     - group: Visual identity, website design, and development
       people:
         - Zhuoqi Liu
-  note: Selected coding tasks were supported by Claude Code.
+  note: Claude Code assisted with selected coding tasks.
   # One line behind the disclosure is not worth closing, so the note sits in
   # the open credits as the last row.
   collapse: false

@@ -65,7 +65,7 @@ credits:
     - group: Faculty guidance, 2024 coursework
       people:
         - Nabeel Gillani
-  note: "Built on MAPC’s Rethinking the Retail Strip Sites inventory (January 2022), MBTA rail ridership for Fall 2025 by hour and Fall 2024 by period, and route geometry from the MBTA GTFS feed; every input is in the linked repository. Claude Code assisted with analysis implementation and reproducibility checks."
+  note: "Built on MAPC’s Rethinking the Retail Strip Sites inventory (January 2022), MBTA rail ridership data for Fall 2025 by hour and Fall 2024 by period, and route geometry from the MBTA GTFS feed. All source data and inputs are available in the linked repository. Claude Code assisted with implementing the analysis and checking its reproducibility."
   collapse: false
 ---
 

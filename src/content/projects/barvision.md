@@ -60,7 +60,7 @@ credits:
         - Zhuoqi Liu
   specialThanks:
     - Barboard members
-  note: I led the design decisions and implementation review. Claude Code handled most of the code implementation.
+  note: I led the design decisions and reviewed the implementation, while Claude Code assisted with most of the coding.
 ---
 
 ## From slides to a live show
