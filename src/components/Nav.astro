@@ -126,7 +126,7 @@ const showNav = navLinks.length > 1;
     transition: color var(--dur-hover-out) var(--ease-out);
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .nav__name:hover {
       color: var(--accent);
       transition-duration: var(--dur-hover-in);
@@ -167,7 +167,7 @@ const showNav = navLinks.length > 1;
     white-space: nowrap;
   }
 
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     .nav__list {
       gap: var(--sp-32);
     }
@@ -220,13 +220,13 @@ const showNav = navLinks.length > 1;
      its bottom edge, so the two rules end up almost touching and read as one
      thick indicator. The black one moves up rather than the orange one down:
      the progress line belongs to the header's edge. */
-  @media (max-width: 639px) {
+  @media (--phone) {
     .nav__label::after {
       top: calc(100% + 1px);
     }
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     /* Hover is colour only. The rule belongs to the current page. */
     .nav__link:hover {
       color: var(--text);
@@ -234,7 +234,7 @@ const showNav = navLinks.length > 1;
     }
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .nav__link:active {
       transition-duration: var(--dur-press);
       color: var(--text);
@@ -262,7 +262,7 @@ const showNav = navLinks.length > 1;
     justify-self: end;
   }
 
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     .nav__inner--bare {
       padding-block: var(--sp-16);
     }

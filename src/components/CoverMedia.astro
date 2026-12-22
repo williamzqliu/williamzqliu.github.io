@@ -11,6 +11,7 @@
 // files behind one <picture> rather than one file squeezed into two ratios.
 
 import { COVERS_ENABLED } from '../lib/media';
+import { MEDIA } from '../lib/media-queries.mjs';
 
 interface Props {
   tone: 'dark' | 'light' | 'neutral';
@@ -41,7 +42,7 @@ const { tone, ratio = 'responsive', label = 'cover loop', src, mobileSrc, stillS
 /* The exact opposite of the condition under which ProjectRow zooms a cover
    on hover: no fine pointer that hovers, or reduced motion. Keep the two in
    step; a card built for the zoom only makes sense where the zoom happens. */
-const STILL = 'not all and (hover: hover) and (pointer: fine), (prefers-reduced-motion: reduce)';
+const STILL = `not all and ${MEDIA.hover}, ${MEDIA.reducedMotion}`;
 
 /* A loop is a cover that happens to move, not a different kind of thing, so
    it is the same `src` field and the extension decides the element. It plays
@@ -173,7 +174,7 @@ const loop = /\.(mp4|webm)$/i.test(src ?? '');
 
   /* Desktop: a wide editorial banner, capped so it cannot take most of the
      viewport — past that the cap wins and the box simply stops getting taller. */
-  @media (min-width: 1024px) {
+  @media (--desktop-up) {
     .cover[data-ratio='hero'] {
       /* The width has to be stated, not left to fill. With `width: auto` the
          cap on the height feeds back through the ratio and takes the width

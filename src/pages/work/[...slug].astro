@@ -214,7 +214,7 @@ const facts = [
     padding-block: var(--sp-40);
   }
 
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     .cs__head {
       padding-block: var(--sp-56) var(--sp-40);
     }
@@ -261,7 +261,7 @@ const facts = [
     max-height: calc(var(--fs-micro) * var(--lh-micro) + 10px);
   }
 
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     .cs__stack {
       overflow: visible;
       max-height: none;
@@ -293,7 +293,7 @@ const facts = [
      Six or more falls through to the flex row above — no project has that
      many, and inventing a column count for a case that does not exist would
      be guessing. */
-  @media (max-width: 639px) {
+  @media (--phone) {
     .cs__links[data-count='1'],
     .cs__links[data-count='2'],
     .cs__links[data-count='3'],
@@ -374,7 +374,7 @@ const facts = [
     margin-bottom: var(--sp-56);
   }
 
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     .cs__facts {
       margin-bottom: var(--sp-64);
     }
@@ -455,7 +455,7 @@ const facts = [
      were masking a seam there, but nothing scrolls between the border and the
      box — the mask only put a 2px band of page colour between the rule and the
      first line of text, which reads as a light edge hanging off the bar. */
-  @media (max-width: 639px) {
+  @media (--phone) {
     .cs__toc {
       top: calc(var(--header-h) - 2px);
       margin-inline: calc(var(--pad) * -1);
@@ -569,7 +569,7 @@ const facts = [
     margin-top: -3px;
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .cs__toclink:hover {
       color: var(--text);
       transition-duration: var(--dur-hover-in);
@@ -586,7 +586,7 @@ const facts = [
     }
   }
 
-  @media (min-width: 1024px) {
+  @media (--desktop-up) {
     .cs__body {
       grid-template-columns: 200px minmax(0, 1fr);
       gap: var(--sp-64);
@@ -741,7 +741,7 @@ const facts = [
 
   /* No parked section bar in the desktop column: the heading only has to clear
      the header. */
-  @media (min-width: 1024px) {
+  @media (--desktop-up) {
     .prose h2 {
       scroll-margin-top: calc(var(--header-h) + var(--sp-32));
     }
@@ -756,7 +756,7 @@ const facts = [
      closing with a rule of its own, so this one only drew a second line 20px
      under the first. The desktop column keeps it: there the bar is off to the
      side and this rule starts the article. */
-  @media (max-width: 639px) {
+  @media (--phone) {
     .prose h2:first-child {
       border-top: 0;
       padding-top: 0;
@@ -811,7 +811,7 @@ const facts = [
   /* Paragraph and list sizes come from --fs-copy, which steps down on a
      phone on its own. The headings still need the size back here to stay
      ahead of the copy. */
-  @media (max-width: 639px) {
+  @media (--phone) {
     .prose h2 {
       font-size: 1.75rem;
     }
@@ -1031,7 +1031,7 @@ const facts = [
      the screen the reader is already holding. Below 640px pairs stack, so the
      frame goes. A demonstration clip is wrapped in `.clip` by the page script,
      and the wrapper goes with it so no lone pause button is left behind. */
-  @media (max-width: 639px) {
+  @media (--phone) {
     .prose [data-phone-hidden],
     .prose .clip:has(> [data-phone-hidden]) {
       display: none;
@@ -1071,7 +1071,7 @@ const facts = [
     clip-path: polygon(8% 0, 100% 50%, 8% 100%);
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .clip__toggle:hover {
       background: rgb(8 8 18 / 0.9);
       transition-duration: var(--dur-hover-in);
@@ -1081,7 +1081,7 @@ const facts = [
   /* On a phone the clip is about 340px wide and a 44px plate covered part of
      the table it is showing, so the plate shrinks and the tap area does not:
      the invisible band around it keeps the full target. */
-  @media (max-width: 639px) {
+  @media (--phone) {
     .clip__toggle {
       right: var(--sp-8);
       bottom: var(--sp-8);
@@ -1176,7 +1176,7 @@ const facts = [
      seventy-odd pixels, which is not a picture of anything. The outer pair
      stacks and the inner one stays a row, which is the arrangement that fits.
      Opt-in, so a plain pair never loses its row. */
-  @media (max-width: 639px) {
+  @media (--phone) {
     .media-pair[data-stack] {
       grid-template-columns: minmax(0, 1fr);
       gap: var(--sp-24);
@@ -1189,7 +1189,7 @@ const facts = [
      row under it. One value cannot be both, so the phone case is an attribute.
      `grid-auto-flow` rather than a column count, so it does not care how many
      frames are in the nest. */
-  @media (max-width: 639px) {
+  @media (--phone) {
     .media-pair[data-phone-row] {
       grid-auto-flow: column;
       grid-auto-columns: minmax(0, 1fr);
@@ -1197,7 +1197,7 @@ const facts = [
     }
   }
 
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     .media-pair {
       gap: var(--sp-24);
     }
@@ -1345,7 +1345,7 @@ const facts = [
     grid-row: 2;
   }
 
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     .media-mosaic {
       grid-template-columns: var(--mosaic-split, 1fr 1fr);
       gap: var(--sp-24);
@@ -1444,7 +1444,7 @@ const facts = [
     scrollbar-width: none;
   }
 
-  @media (prefers-reduced-motion: reduce) {
+  @media (--reduced-motion) {
     .card-rail {
       scroll-behavior: auto;
     }
@@ -1508,13 +1508,13 @@ const facts = [
     mask-image: none;
   }
 
-  @media (min-width: 1024px) {
+  @media (--desktop-up) {
     .card-rail {
       --rail-fade: var(--sp-96);
     }
   }
 
-  @media (prefers-reduced-motion: reduce) {
+  @media (--reduced-motion) {
     .card-rail {
       transition: none;
     }
@@ -1571,7 +1571,7 @@ const facts = [
     transition: height var(--dur-hover-out) var(--ease-out);
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .card-rail__bar:hover::before,
     .card-rail__bar:hover .card-rail__thumb {
       height: 4px;
@@ -1622,7 +1622,7 @@ const facts = [
      visible at a glance rather than on inspection. It leans over its
      neighbours by a few pixels while it is up, so it takes a layer with it.
      Desktop only, like every other hover on the site. */
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .prose .card-rail img:hover {
       transform: translateY(-8px) scale(1.02);
       /* Under the class menu's panel, which is 2. */
@@ -1641,13 +1641,13 @@ const facts = [
     margin-left: calc(var(--sp-12) * -0.5);
   }
 
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     .card-rail {
       --card-h: 380px;
     }
   }
 
-  @media (min-width: 1024px) {
+  @media (--desktop-up) {
     .card-rail {
       --card-h: 440px;
     }
@@ -1725,7 +1725,7 @@ const facts = [
     color: var(--text-2);
   }
 
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     .card-picker__label {
       font-size: 0.75rem;
     }
@@ -1778,7 +1778,7 @@ const facts = [
     border-bottom-color: currentColor;
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .card-picker__trigger:hover {
       color: var(--text);
       transition-duration: var(--dur-hover-in);
@@ -1880,7 +1880,7 @@ const facts = [
   /* Desktop only. A row that lights up under the pointer is how a menu says
      which row the click will land on, and a touch screen has no pointer to
      light it for — the site gives touch no hover state anywhere. */
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .card-picker__option:hover {
       color: var(--text);
       /* Ink at low strength rather than a named fill: it lands the same step
@@ -1941,7 +1941,7 @@ const facts = [
     transform: scaleX(1);
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .card-picker__chip:hover {
       color: var(--text);
       transition-duration: var(--dur-hover-in);
@@ -2001,7 +2001,7 @@ const facts = [
     display: none;
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .card-picker__reset:hover {
       color: var(--text);
       border-bottom-color: var(--rule-strong);
@@ -2011,13 +2011,13 @@ const facts = [
 
   /* One cost control per width. The chips are a scale and want a wide screen;
      the menu is one line and wants a phone. */
-  @media (max-width: 639px) {
+  @media (--phone) {
     .card-picker__group--cost {
       display: none;
     }
   }
 
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     .card-picker__group--costmenu,
     /* A wide screen has both ways out on screen already: press the lit chip
        again, or pick `All classes`. A third control for what two already do
@@ -2027,7 +2027,7 @@ const facts = [
     }
   }
 
-  @media (min-width: 1024px) {
+  @media (--desktop-up) {
     .card-picker {
       gap: var(--sp-32);
     }
@@ -2124,7 +2124,7 @@ const facts = [
     color: var(--text);
   }
 
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     .formula__parts {
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: var(--sp-24);
@@ -2281,7 +2281,7 @@ const facts = [
   /* Three across only where the cells can hold a 28px figure: below 640 the
      phone rule takes over and wraps them instead. Outside the query this
      would outrank that rule and leave three numbers touching. */
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     .stat-strip[data-cols='3'] {
       grid-template-columns: repeat(3, minmax(0, 1fr));
     }
@@ -2294,7 +2294,7 @@ const facts = [
      columns, at 320 it is one. The divider goes either way; between two
      narrow cells the line crowds them, and stacked there is nothing for it to
      divide. */
-  @media (max-width: 639px) {
+  @media (--phone) {
     .stat-strip {
       grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
     }
@@ -2439,7 +2439,7 @@ const facts = [
      between its cells: lighter than the rule that opens the block and held
      clear of it, so the row reads as one thing divided rather than as three
      boxes. */
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     /* `.prose` on this too: the base rule above needs it to outrank
        `.prose ul, .prose ol`, and without it here the single column wins on
        specificity and the row never forms. */
@@ -2487,7 +2487,7 @@ const facts = [
   /* Stacked on a phone, the pair's own gap already separates the quotes; their
      block margins on top of it left 88px between one attribution and the next
      sentence, which read as three unrelated blocks rather than one set. */
-  @media (max-width: 639px) {
+  @media (--phone) {
     .prose .media-pair[data-stack] > .participant-quote {
       margin-block: 0;
     }
@@ -2597,7 +2597,7 @@ const facts = [
 
   /* Phone: the response under its issue, close enough that the two still read
      as one row rather than as six lines. */
-  @media (max-width: 639px) {
+  @media (--phone) {
     .issue-response > div {
       grid-template-columns: minmax(0, 1fr);
       row-gap: var(--sp-4);
@@ -2667,7 +2667,7 @@ const facts = [
   /* Phone: three columns left two or three words a line, so each row stacks,
      the name, then the decision, then the reason, at the same size as on the
      desktop. The heads stay for screen readers. */
-  @media (max-width: 639px) {
+  @media (--phone) {
     .prose table.measure-decisions thead {
       position: absolute;
       width: 1px;
@@ -2710,7 +2710,7 @@ const facts = [
     color: var(--text);
   }
 
-  @media (max-width: 639px) {
+  @media (--phone) {
     .issue-response--terms > div {
       grid-template-columns: minmax(0, 1fr);
       row-gap: var(--sp-8);
@@ -2954,7 +2954,7 @@ const facts = [
   }
 
   /* The title and its cue light together. */
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .prose summary:hover,
     .prose summary:hover::before,
     .prose summary:hover::after {
@@ -2963,7 +2963,7 @@ const facts = [
     }
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .prose summary:active,
     .prose summary:active::before,
     .prose summary:active::after {
@@ -2988,7 +2988,7 @@ const facts = [
     border-bottom: 1.5px solid transparent;
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .prose a {
       transition:
         color var(--dur-hover-out) var(--ease-out),
@@ -3004,6 +3004,7 @@ const facts = [
 </style>
 
 <script>
+  import { MEDIA } from '../../lib/media-queries.mjs';
   import { storedLoop } from '../../lib/loop';
 
   /* A Selected Work project carries two hand-offs: its own list's, which the
@@ -3041,8 +3042,8 @@ const facts = [
 
     listeners = new AbortController();
     const { signal } = listeners;
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-    const desktop = window.matchMedia('(min-width: 1024px)');
+    const reduced = window.matchMedia(MEDIA.reducedMotion);
+    const desktop = window.matchMedia(MEDIA.desktopUp);
 
     // Collapsed on phones and tablets, open in the desktop column. The markup
     // ships open, so the list survives with no JavaScript.
@@ -3200,7 +3201,7 @@ const facts = [
   }
 
   function smoothDisclosures() {
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const reduced = window.matchMedia(MEDIA.reducedMotion);
     const blocks = document.querySelectorAll<HTMLDetailsElement>(
       '.prose details, details.cs__toc, details.credits__more'
     );
@@ -3305,12 +3306,12 @@ const facts = [
     // `data-player="autoplay"` is a player that also starts itself, muted, the
     // first time and every time it comes into view, until the reader pauses it
     // or it reaches the end; under reduced motion it waits like any player.
-    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const still = window.matchMedia(MEDIA.reducedMotion).matches;
     // On a phone the browser lays its control bar over the picture for a few
     // seconds whenever playback starts, so every time a self-starting player
     // came into view its first seconds were hidden. There the page starts it
     // with the controls off, and a tap on the clip brings them back.
-    const touch = window.matchMedia('(hover: none)').matches;
+    const touch = window.matchMedia(MEDIA.noHover).matches;
     watching = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
@@ -3368,7 +3369,7 @@ const facts = [
     if (clip.dataset.toggle) return;
     clip.dataset.toggle = 'true';
     clip.controls = false;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) clip.dataset.held = 'true';
+    if (window.matchMedia(MEDIA.reducedMotion).matches) clip.dataset.held = 'true';
 
     const frame = document.createElement('div');
     frame.className = 'clip';
@@ -3440,7 +3441,7 @@ const facts = [
     cardListeners = new AbortController();
     const { signal } = cardListeners;
 
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const reduced = window.matchMedia(MEDIA.reducedMotion);
     const chips = Array.from(
       picker.querySelectorAll<HTMLButtonElement>('.card-picker__chip[data-cards-cost]')
     );

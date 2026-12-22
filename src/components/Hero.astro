@@ -133,14 +133,14 @@ const { greeting, name, respelling, respellingLabel, alias, aliasLabel, statemen
 
   /* 22px is the clamp floor, and on a 375px screen two sentences at that size
      fill the opening. 20px keeps them as the second tier they are. */
-  @media (max-width: 639px) {
+  @media (--phone) {
     .hero__statements h1,
     .hero__statements p {
       font-size: 1.25rem;
     }
   }
 
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     .hero {
       padding-block: var(--sp-64) var(--sp-80);
     }
@@ -154,7 +154,7 @@ const { greeting, name, respelling, respellingLabel, alias, aliasLabel, statemen
     }
   }
 
-  @media (min-width: 1024px) {
+  @media (--desktop-up) {
     /* Roughly 520-620px of section below the nav, following viewport height
        rather than filling it: a 100vh hero would push the work off screen,
        which is the opposite of the point. Slack lands at the bottom because

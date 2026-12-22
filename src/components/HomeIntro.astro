@@ -1,12 +1,18 @@
+---
+import { MEDIA } from '../lib/media-queries.mjs';
+---
+
 {/* Establish the hidden state before the hero is parsed. Replay only on a
     fresh document, so returning Home through the router stays immediate. */}
-<script is:inline>
+{/* The conditions come from lib/media-queries.mjs, passed in because an
+    inline script cannot import. */}
+<script is:inline define:vars={{ tabletUp: MEDIA.tabletUp, reducedMotion: MEDIA.reducedMotion }}>
   if (!window.__homeIntroSeen) {
     window.__homeIntroSeen = true;
     if (
       !location.hash &&
-      !matchMedia('(prefers-reduced-motion: reduce)').matches &&
-      matchMedia('(min-width: 640px)').matches &&
+      !matchMedia(reducedMotion).matches &&
+      matchMedia(tabletUp).matches &&
       scrollY < 8
     ) {
       document.documentElement.dataset.homeIntro = 'pending';
@@ -41,7 +47,7 @@
     animation: none;
   }
 
-  @media (prefers-reduced-motion: reduce) {
+  @media (--reduced-motion) {
     html[data-home-intro] .opening *,
     html[data-home-intro] .opening + .work {
       opacity: 1 !important;
@@ -51,6 +57,7 @@
 </style>
 
 <script>
+  import { MEDIA } from '../lib/media-queries.mjs';
   let cleanup: (() => void) | undefined;
 
   /* `main-in` (base.css) is switched off by the CSS above only while the
@@ -97,7 +104,7 @@
     window.addEventListener('scroll', () => {
       if (scrollY > 8) finish();
     }, { passive: true, signal: listeners.signal });
-    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    const reduced = matchMedia(MEDIA.reducedMotion);
     reduced.addEventListener('change', finish, { signal: listeners.signal });
 
     // Only the two faces the first screen renders in, not every font the

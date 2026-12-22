@@ -92,6 +92,7 @@ const options = [
 </Base>
 
 <script>
+  import { MEDIA } from '../../lib/media-queries.mjs';
   import { rememberLoop } from '../../lib/loop';
   rememberLoop();
 
@@ -208,7 +209,7 @@ const options = [
         remember(filter);
         const primaryList = document.querySelector<HTMLElement>('[data-filter-list]');
         const fade = [primaryList, archiveSection].filter(Boolean) as HTMLElement[];
-        const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const reduced = window.matchMedia(MEDIA.reducedMotion).matches;
 
         // With the bar stuck, the reader is somewhere down the list; a new
         // filter starts them at its top, just under the bar, instead of

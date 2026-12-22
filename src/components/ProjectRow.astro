@@ -202,7 +202,7 @@ const liveLinks = links.filter((link) => link.href !== '#');
      its *first* line's baseline, so the year lands level with the lower edge
      of the title's first line and stays there when the title wraps to two.
      No per-card offsets, and nothing to keep in sync with the title's size. */
-  @media (max-width: 639px) {
+  @media (--phone) {
     .prow__head {
       display: flex;
       align-items: baseline;
@@ -396,7 +396,7 @@ const liveLinks = links.filter((link) => link.href !== '#');
   }
 
   /* Touch has no hover to restore the colour, so there is nothing to mute. */
-  @media (hover: none) {
+  @media (--no-hover) {
     .prow__card[data-hoverable] .prow__mediacol :global(.cover) {
       filter: none;
     }
@@ -424,7 +424,7 @@ const liveLinks = links.filter((link) => link.href !== '#');
      mean something more; it was a second layer on a row that only ever led to
      one place. Only colour, filter and transform move — nothing is added,
      resized or re-weighted. */
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .prow__card[data-hoverable][data-hovered] .prow__titletext,
     :root:not([data-rowhover]) .prow__card[data-hoverable]:hover .prow__titletext {
       color: var(--accent);
@@ -457,7 +457,7 @@ const liveLinks = links.filter((link) => link.href !== '#');
 
   /* The colour change is the point and it stays; the 1.5% of movement does
      not. */
-  @media (prefers-reduced-motion: reduce) {
+  @media (--reduced-motion) {
     .prow__card[data-hoverable][data-hovered] .prow__mediacol :global(.cover),
     :root:not([data-rowhover]) .prow__card[data-hoverable]:hover .prow__mediacol :global(.cover) {
       transform: none;
@@ -478,7 +478,7 @@ const liveLinks = links.filter((link) => link.href !== '#');
     -webkit-tap-highlight-color: var(--tap-press);
   }
 
-  @media (hover: none) {
+  @media (--no-hover) {
     .prow__linkout:active {
       color: var(--accent);
       transition-duration: var(--dur-press);
@@ -487,21 +487,21 @@ const liveLinks = links.filter((link) => link.href !== '#');
 
   /* ---- layout tiers ---- */
 
-  @media (max-width: 1023px) {
+  @media (--below-desktop) {
     /* Cover leads on narrow screens: it is the fastest read. */
     .prow__mediacol {
       order: -1;
     }
   }
 
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     .prow {
       padding-block: var(--sp-48);
       gap: var(--sp-32);
     }
   }
 
-  @media (min-width: 1024px) {
+  @media (--desktop-up) {
     /* Fixed text column, so every row wraps at the same width and the cover
        takes whatever is left. */
     .prow__card:not([data-nomedia]) {
@@ -523,6 +523,7 @@ const liveLinks = links.filter((link) => link.href !== '#');
 </style>
 
 <script>
+  import { MEDIA } from '../lib/media-queries.mjs';
   // Touch only: a press that becomes a vertical scroll must not read as a tap.
   //
   // The visual side belongs to the platform (see --tap-press above). What is
@@ -541,7 +542,7 @@ const liveLinks = links.filter((link) => link.href !== '#');
   // One `elementFromPoint` per frame, and only while something is actually
   // moving. Nothing here runs on touch, where there is no cursor to track.
   function trackHoverThroughScroll() {
-    const fine = window.matchMedia('(hover: hover) and (pointer: fine)');
+    const fine = window.matchMedia(MEDIA.hover);
     if (!fine.matches) return;
 
     let x = -1;
@@ -610,7 +611,7 @@ const liveLinks = links.filter((link) => link.href !== '#');
     'pointerdown',
     (event) => {
       // Mouse and pen keep their hover behaviour untouched.
-      if (event.pointerType === 'mouse' || !window.matchMedia('(hover: none)').matches) return;
+      if (event.pointerType === 'mouse' || !window.matchMedia(MEDIA.noHover).matches) return;
       if (!rowFrom(event.target)) return;
       gesture = { id: event.pointerId, x: event.clientX, y: event.clientY };
       cancelled = false;

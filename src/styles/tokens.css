@@ -214,13 +214,13 @@
   --tap: 44px;
 }
 
-@media (min-width: 640px) {
+@media (--tablet-up) {
   :root {
     --pad: 32px;            /* tablet */
   }
 }
 
-@media (min-width: 1024px) {
+@media (--desktop-up) {
   :root {
     --pad: 48px;            /* desktop */
   }
@@ -248,14 +248,14 @@
   --dur-theme:     150ms;
 }
 
-@media (min-width: 640px) {
+@media (--tablet-up) {
   :root {
     --header-h: 63px;
     --fs-copy: 1.125rem; /* 18px */
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media (--reduced-motion) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;

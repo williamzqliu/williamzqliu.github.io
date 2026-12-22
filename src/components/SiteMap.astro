@@ -532,7 +532,7 @@
     border: 1px solid var(--rule);
   }
 
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     .smap {
       grid-template-rows: none;
       grid-template-columns: 1fr 17rem;
@@ -544,7 +544,7 @@
     }
   }
 
-  @media (min-width: 1024px) {
+  @media (--desktop-up) {
     .smap {
       /* Wide enough that `Riders at the station` and `7,065` each hold one
          line with the figures on a single left edge. Narrower and the labels
@@ -573,7 +573,7 @@
     line-height: 1.5;
   }
 
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     .smap__side {
       /* Beside the map it is a fixed column again, so here the scrollbar is
          the right answer: the page cannot grow sideways. */
@@ -585,7 +585,7 @@
 
   /* A 30 by 18 pixel marker is a hard target for a thumb. Bigger on a phone,
      where there is also less need to fit two dozen of them across the width. */
-  @media (max-width: 639px) {
+  @media (--phone) {
     .smap .smap__pin > span {
       padding: 0.3125rem 0.5rem;
       font-size: 0.75rem;
@@ -709,14 +709,14 @@
     background: var(--bg);
   }
 
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     .smap:fullscreen {
       grid-template-rows: none;
       grid-template-columns: 1fr 20rem;
     }
   }
 
-  @media (max-width: 639px) {
+  @media (--phone) {
     .smap:fullscreen {
       grid-template-rows: minmax(0, 3fr) minmax(0, 2fr);
     }

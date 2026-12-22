@@ -132,7 +132,7 @@ const year = new Date().getFullYear();
     padding-block: var(--sp-48) var(--sp-40);
   }
 
-  @media (min-width: 1024px) {
+  @media (--desktop-up) {
     .footer__row {
       padding-block: var(--sp-48);
     }
@@ -184,14 +184,14 @@ const year = new Date().getFullYear();
     transition: color var(--dur-hover-out) var(--ease-out);
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .footer__link:hover {
       color: var(--accent);
       transition-duration: var(--dur-hover-in);
     }
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .footer__link:active {
       color: var(--accent);
       transition-duration: var(--dur-press);
@@ -255,7 +255,7 @@ const year = new Date().getFullYear();
     opacity: 1;
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .footer__copy:hover {
       color: var(--accent);
       transition-duration: var(--dur-hover-in);

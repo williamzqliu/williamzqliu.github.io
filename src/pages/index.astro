@@ -208,7 +208,7 @@ const projects = await selectedProjects();
   /* Phones do not get the arrow: the page scrolls under a thumb without being
      invited to, and a 12px breathing glyph is the least useful thing on a
      small screen. */
-  @media (max-width: 639px) {
+  @media (--phone) {
     .work__arrow-reveal {
       display: none;
     }
@@ -226,14 +226,14 @@ const projects = await selectedProjects();
     }
   }
 
-  @media (prefers-reduced-motion: reduce) {
+  @media (--reduced-motion) {
     .work__arrow-reveal,
     .work__arrow {
       animation: none;
     }
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .work__jump:hover {
       color: var(--accent);
       transition-duration: var(--dur-hover-in);
@@ -241,7 +241,7 @@ const projects = await selectedProjects();
 
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .work__jump:active {
       color: var(--accent);
       transition-duration: var(--dur-press);
@@ -266,7 +266,7 @@ const projects = await selectedProjects();
   }
 
 
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     .work {
       padding-top: 0;
     }
@@ -275,7 +275,7 @@ const projects = await selectedProjects();
   /* Desktop only: hero plus teaser make one viewport. Below this the content
      decides the height — forcing a full screen on a phone would only add empty
      space. `svh` rather than `vh` so mobile browser chrome cannot cut it. */
-  @media (min-width: 1024px) {
+  @media (--desktop-up) {
     .opening {
       min-height: calc(100svh - var(--header-h));
     }
@@ -293,6 +293,7 @@ const projects = await selectedProjects();
 </style>
 
 <script>
+  import { MEDIA } from '../lib/media-queries.mjs';
   // Native anchor jumping already works; this only adds smoothing, and only
   // when the visitor has not asked for less motion.
   function bind() {
@@ -303,7 +304,7 @@ const projects = await selectedProjects();
       if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       const target = document.querySelector('#selected-work');
       if (!target) return;
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      if (window.matchMedia(MEDIA.reducedMotion).matches) return;
       event.preventDefault();
       target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       // Keep the URL honest without a second jump.

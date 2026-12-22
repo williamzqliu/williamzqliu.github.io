@@ -102,13 +102,13 @@ const { bare = false, href = '/work', label = 'Explore all work' } = Astro.props
     animation: more-breathe 1600ms cubic-bezier(0.37, 0, 0.63, 1) infinite both;
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .more__link:hover .more__arrow {
       animation: more-breathe 1600ms cubic-bezier(0.37, 0, 0.63, 1) infinite both;
     }
   }
 
-  @media (prefers-reduced-motion: reduce) {
+  @media (--reduced-motion) {
     .more__arrow {
       animation: none !important;
     }
@@ -125,7 +125,7 @@ const { bare = false, href = '/work', label = 'Explore all work' } = Astro.props
     transform: translateY(-50%);
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .more__link:hover,
     .more__link:active {
       color: var(--accent);

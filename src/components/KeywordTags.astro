@@ -57,7 +57,7 @@ const shown = limit === undefined ? items : items.slice(0, limit);
     color: var(--text);
   }
 
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     .kw {
       font-size: 0.75rem;
     }

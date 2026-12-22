@@ -116,14 +116,14 @@ const { projects } = Astro.props;
     font-variant-numeric: tabular-nums;
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .arch__row[data-linked]:hover .arch__title {
       color: var(--accent);
       transition-duration: var(--dur-hover-in);
     }
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .arch__row[data-linked]:active .arch__title {
       color: var(--accent);
       transition-duration: var(--dur-press);
@@ -132,7 +132,7 @@ const { projects } = Astro.props;
 
   /* One step up on small screens: 11px caps with letter-spacing is the first
      thing that becomes unreadable on a phone. */
-  @media (max-width: 639px) {
+  @media (--phone) {
     .arch__cat,
     .arch__year {
       font-size: 0.75rem;
@@ -140,7 +140,7 @@ const { projects } = Astro.props;
   }
 
   /* One line each once there is room for three columns. */
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     .arch__row {
       grid-template-columns: minmax(0, 1fr) minmax(0, 22ch) auto;
       grid-template-areas: 'title cat year';

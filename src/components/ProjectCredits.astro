@@ -198,7 +198,7 @@ const hidden = collapse ? attribution : [];
   }
 
   /* The same step the article's headings take on a phone. */
-  @media (max-width: 639px) {
+  @media (--phone) {
     .credits__title {
       font-size: 1.75rem;
     }
@@ -337,7 +337,7 @@ const hidden = collapse ? attribution : [];
     display: none;
   }
 
-  @media (max-width: 639px) {
+  @media (--phone) {
     .credits__more-sum {
       font-size: 0.75rem;
     }
@@ -380,7 +380,7 @@ const hidden = collapse ? attribution : [];
     opacity: 0;
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .credits__more-sum:hover {
       color: var(--accent);
       transition-duration: var(--dur-hover-in);
@@ -394,7 +394,7 @@ const hidden = collapse ? attribution : [];
 
   /* From 640 the label steps beside its content, and the rows start reading
      across rather than down. */
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     .credits__row {
       display: grid;
       grid-template-columns: 160px minmax(0, 1fr);
@@ -414,7 +414,7 @@ const hidden = collapse ? attribution : [];
   /* Desktop: the title holds the left column the table of contents holds
      above it, so the two align down the page and the rows sit in one block to
      the right of both. */
-  @media (min-width: 1024px) {
+  @media (--desktop-up) {
     .credits {
       display: grid;
       grid-template-columns: 200px minmax(0, 1fr);

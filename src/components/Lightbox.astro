@@ -136,7 +136,7 @@
     position: fixed;
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     /* Two states, and the cursor is the whole affordance — no toolbar, no
        percentage. */
     .lb__img,
@@ -320,7 +320,7 @@
     clip-path: polygon(8% 0, 100% 50%, 8% 100%);
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .lb__play:hover {
       background: rgb(8 8 18 / 0.9);
       transition-duration: var(--dur-hover-in);
@@ -329,7 +329,7 @@
 
   /* As on the page: a smaller plate on a phone, the full target kept by an
      invisible band around it. */
-  @media (max-width: 639px) {
+  @media (--phone) {
     .lb__play {
       width: 32px;
       height: 32px;
@@ -363,7 +363,7 @@
      picture you can throw sideways does not need a button to say so. The
      gesture is in the script; the arrows come back at 640px, where there is
      margin for them to stand in. */
-  @media (max-width: 639px) {
+  @media (--phone) {
     .lb__step {
       display: none;
     }
@@ -388,14 +388,14 @@
     display: none;
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .lb__btn:hover {
       color: var(--accent);
       transition-duration: var(--dur-hover-in);
     }
   }
 
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     .lb {
       padding: var(--sp-48) var(--sp-80);
     }
@@ -441,6 +441,7 @@
 </style>
 
 <script>
+  import { MEDIA } from '../lib/media-queries.mjs';
   // Opening is delegated from the document, so images that arrive with a new
   // page (ClientRouter swaps the body) need no re-binding of their own.
   // Kept in step with the cursor rule above, which is what promises a reader
@@ -474,7 +475,7 @@
 
     // The gallery is every openable image on the page, in reading order, so
     // the arrows walk the article rather than one figure's siblings.
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const reduced = window.matchMedia(MEDIA.reducedMotion);
     const figure = dialog.querySelector<HTMLElement>('.lb__figure');
 
     type Source = HTMLImageElement | HTMLVideoElement;
@@ -490,7 +491,7 @@
 
     // Fine pointers get a second click: fitted, then the picture's own size.
     // Touch keeps pinch and pan, which is a different model on purpose.
-    const fine = window.matchMedia('(hover: hover) and (pointer: fine)');
+    const fine = window.matchMedia(MEDIA.hover);
 
     const unzoomDetail = () => {
       delete dialog.dataset.zoomed;
@@ -528,7 +529,7 @@
     // throw it off; re-run whenever the clip changes size.
     const placePlay = () => {
       if (play.hidden || clip.hidden) return;
-      const inset = window.matchMedia('(max-width: 639px)').matches ? 8 : 12;
+      const inset = window.matchMedia(MEDIA.phone).matches ? 8 : 12;
       play.style.left = `${clip.offsetLeft + clip.offsetWidth - play.offsetWidth - inset}px`;
       play.style.top = `${clip.offsetTop + clip.offsetHeight - play.offsetHeight - inset}px`;
     };

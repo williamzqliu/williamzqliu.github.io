@@ -202,7 +202,7 @@ em {
   border-bottom: var(--rule-hair) solid transparent;
 }
 
-@media (hover: hover) and (pointer: fine) {
+@media (--hover) {
   .link {
     transition: border-color var(--dur-hover-out) var(--ease-out);
   }
@@ -261,7 +261,7 @@ em {
 
 /* The reduced-motion reset lives in tokens.css, which is imported first, so it
    loses to the !important above on specificity ties. Restate it here. */
-@media (prefers-reduced-motion: reduce) {
+@media (--reduced-motion) {
   :root.is-theme-switching,
   :root.is-theme-switching *,
   :root.is-theme-switching *::before,
@@ -300,7 +300,7 @@ main {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
+@media (--reduced-motion) {
   ::view-transition-group(*),
   ::view-transition-old(*),
   ::view-transition-new(*) {

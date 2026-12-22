@@ -155,13 +155,13 @@ const { label, title, href, year } = Astro.props;
     animation: next-breathe 1600ms cubic-bezier(0.37, 0, 0.63, 1) infinite both;
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .next__link:has(.next__label:hover, .next__row:hover) .next__arrow {
       animation: next-breathe 1600ms cubic-bezier(0.37, 0, 0.63, 1) infinite both;
     }
   }
 
-  @media (prefers-reduced-motion: reduce) {
+  @media (--reduced-motion) {
     .next__arrow {
       animation: none !important;
     }
@@ -177,14 +177,14 @@ const { label, title, href, year } = Astro.props;
 
   /* The label lights with the title: pointing at either lights both, and
      the year with them. */
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .next__link:has(.next__label:hover, .next__row:hover) :is(.next__label, .next__title, .next__year) {
       color: var(--accent);
       transition-duration: var(--dur-hover-in);
     }
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .next__link:has(.next__label:active, .next__row:active) :is(.next__label, .next__title, .next__year) {
       color: var(--accent);
       transition-duration: var(--dur-press);

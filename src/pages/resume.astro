@@ -178,7 +178,7 @@ for (let n = 1; fs.existsSync(publicFile(RESUME.pagePreview(n))); n++) {
     color: var(--text-2);
   }
 
-  @media (min-width: 640px) {
+  @media (--tablet-up) {
     .resume__updated {
       font-size: 0.75rem;
     }
@@ -188,7 +188,7 @@ for (let n = 1; fs.existsSync(publicFile(RESUME.pagePreview(n))); n++) {
      on their left edge: it no longer fits beside them, and wrapped to the far
      right it read as a stray tag. The zero-height item ahead of it is the
      line break. */
-  @media (max-width: 639px) {
+  @media (--phone) {
     .resume__actions::after {
       content: '';
       order: 1;
@@ -222,14 +222,14 @@ for (let n = 1; fs.existsSync(publicFile(RESUME.pagePreview(n))); n++) {
     flex: none;
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .resume__action:hover {
       color: var(--accent);
       transition-duration: var(--dur-hover-in);
     }
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .resume__action:active {
       color: var(--accent);
       transition-duration: var(--dur-press);
@@ -276,7 +276,7 @@ for (let n = 1; fs.existsSync(publicFile(RESUME.pagePreview(n))); n++) {
     font-size: 0.9em;
   }
 
-  @media (min-width: 1024px) {
+  @media (--desktop-up) {
     /* One page under the other, each wide enough to read, rather than side
        by side: two pages across the content width set the type too small to
        read without opening the PDF. The row above is capped to the same

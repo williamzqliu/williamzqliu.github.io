@@ -62,7 +62,7 @@
 
   /* Same hover language as the project titles: the accent fills the shape and
      the mark goes light. No movement, no size change. */
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .totop:hover {
       background: var(--accent);
       border-color: var(--accent);
@@ -71,7 +71,7 @@
     }
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .totop:active {
       background: var(--accent);
       border-color: var(--accent);
@@ -87,7 +87,7 @@
      On wide screens it stops at the original 48px from the edge.
      Phones and tablets have 18px and 32px gutters, narrower than the 36px
      control, so there it keeps its corner over the page. */
-  @media (min-width: 1024px) {
+  @media (--desktop-up) {
     .totop {
       right: min(var(--sp-48), calc((max(var(--pad), (100% - var(--container)) / 2) - 36px) / 2));
       bottom: var(--sp-32);
@@ -96,6 +96,7 @@
 </style>
 
 <script>
+  import { MEDIA } from '../lib/media-queries.mjs';
   const REVEAL_AT = 1.05; // viewports of scrolling, where a page names nothing
 
   let queued = false;
@@ -151,7 +152,7 @@
     if (link.dataset.bound) return;
     link.dataset.bound = 'true';
     link.addEventListener('click', (event) => {
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      if (window.matchMedia(MEDIA.reducedMotion).matches) return;
       event.preventDefault();
       window.scrollTo({ top: 0, behavior: 'smooth' });
       // Move focus somewhere sensible for keyboard users, without a second jump.

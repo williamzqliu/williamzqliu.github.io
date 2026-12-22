@@ -64,7 +64,7 @@ import Base from '../layouts/Base.astro';
       border-color var(--dur-hover-out) var(--ease-out);
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .nf__home:hover {
       color: var(--text);
       border-bottom-color: currentColor;
@@ -72,14 +72,14 @@ import Base from '../layouts/Base.astro';
     }
   }
 
-  @media (hover: hover) and (pointer: fine) {
+  @media (--hover) {
     .nf__home:active {
       transition: none;
       color: var(--text);
     }
   }
 
-  @media (min-width: 1024px) {
+  @media (--desktop-up) {
     .nf {
       padding-block: var(--sp-96) var(--sp-96);
     }
