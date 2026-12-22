@@ -150,10 +150,10 @@ const { greeting, name, respelling, respellingLabel, alias, aliasLabel, as: Tag 
     color: color-mix(in srgb, currentColor 80%, var(--bg));
   }
 
-  /* `or call me Will` is one phrase, not a label and a value, so a plain word
-     space and nothing on top of it. */
+  /* `or call me Will` reads as one phrase, so less air than the respelling's
+     label takes: 2px on top of the word space rather than 4px. */
   .idl__alias .idl__saylabel {
-    margin-right: 0;
+    margin-right: 2px;
   }
 
   @media (max-width: 639px) {
