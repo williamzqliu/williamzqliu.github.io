@@ -22,7 +22,7 @@ cover:
   # Northeastern bar above the navigation cropped off. The hero is a video;
   # this is the frame at 2.5 seconds, chosen by the user for the fuller view of
   # both faces. The head shows it as it is. The card floats it, with a soft
-  # shadow, on a dark charcoal plate (44, 46, 52) at 1/1.1 of the frame,
+  # shadow, on a dark charcoal plate (54, 56, 62) at 1/1.1 of the frame,
   # centred, so the row's 1.1 hover zoom brings the screenshot to exactly the
   # full frame.
   wide: "/media/games-for-life/cover-card.webp"
