@@ -253,13 +253,13 @@ const options = [
     padding-top: var(--sp-48);
   }
 
-  /* The 6px under the heading plus the bar's 10px top padding keep the 16px
+  /* The 8px under the heading plus the bar's 8px top padding keep the 16px
      that sat between heading and filters before the bar existed. */
   .work__head {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    padding-bottom: 6px;
+    padding-bottom: 8px;
   }
 
   /* The filters stay in reach: sticky under the header, as the case study's
@@ -272,19 +272,20 @@ const options = [
      phone) otherwise leaves a hairline of the list showing above it. The
      header paints over the overlap and both are --bg.
 
-     The paddings make the parked bar even around the words: from the
-     header's edge to the top of the tallest letters, and from the baseline
-     to the bottom rule, 24px each. Inside the chip the tallest letters start
-     16px down (12px of tap-target padding, then the line's leading and the
-     font's ascent above them) and the baseline sits 18px above the chip's
-     bottom, so 24 - 16 + 2 (the overlap) = 10 on top and 24 - 18 = 6 below.
-     The underline hangs 8 to 10px under the baseline, inside that 24. */
+     Spacing around the words, parked: inside the chip the tallest letters
+     start 16px down (12px of tap-target padding, then the line's leading and
+     the font's ascent above them) and the baseline sits 18px above the
+     chip's bottom. With 8px on top, less the 2px overlap, the letters sit
+     22px under the header's edge; with 6px below, the baseline sits 24px
+     over the bottom rule, and the underline hangs 8 to 10px under the
+     baseline inside that. The top was set to 8 by eye (2026-12-22), a touch
+     tighter than the 24 that would mirror the bottom. */
   .work__bar {
     position: sticky;
     top: calc(var(--header-h) - 2px);
     z-index: 30;
     background: var(--bg);
-    padding-top: 10px;
+    padding-top: 8px;
     padding-bottom: 6px;
     border-bottom: var(--rule-hair) solid color-mix(in srgb, var(--rule) 50%, transparent);
   }
