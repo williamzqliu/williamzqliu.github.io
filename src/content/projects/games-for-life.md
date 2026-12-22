@@ -24,10 +24,10 @@ cover:
   heroWhole: true
   tone: "dark"
   alt: "The Games for Life home page on a desktop screen: the lab’s logo and introduction over a video still of two smiling people playing a console game, with a red See our work button."
-  caption: "The new home page, live since December 20, 2026."
+  caption: "The new homepage, launched December 20, 2026."
 quickFacts:
   - label: "Role"
-    value: "Information architecture and web design"
+    value: "Information architecture, web design, and front-end implementation"
   - label: "Outcome"
     value: "17-page website, launched December 20, 2026"
 credits:
@@ -56,13 +56,13 @@ credits:
   collapse: false
 ---
 
-## A lab that makes games, presented as a list of papers
+## Put games at the center
 
-Games for Life is a Northeastern lab that studies play across the life span and makes games for older players. From September to December 2026 I worked there part-time on the lab's website, which launched in December, and on the design of its 2026 industry report, which has [its own case study](/work/games-for-life-report/).
+Games for Life is a Northeastern lab that studies play across the lifespan and develops games and experiences for older adults, a group often overlooked by the game industry. The team wanted its games and research to reach a wider audience. From September to December 2026, I worked part-time with the lab to redesign its website around that goal. Alongside the website, I also designed the lab’s 2026 Industry Report, covered in [a separate case study](/work/games-for-life-report/).
 
-When I joined, the site's navigation had five items: Home, Get Connected!, Publications, Our Team, and Contact Us. No page was given to the games. Four projects appeared partway down the home page, after a set of statistics and a mission statement.
+Before the redesign, the homepage opened with a mission statement and statistics. Four projects appeared farther down the page, and games had no dedicated place in the navigation.
 
-I rebuilt the home page around what the lab makes. Video of players opens the page, and a row of featured work, with the games beside the reports, sits right below it. The games also got their own page in the navigation, and news now comes before the team.
+I reorganized the homepage around what the lab makes. A video of players now opens the page, followed by featured work that places games alongside research reports. I also added dedicated Games and News tabs, giving visitors more direct access to the lab’s games, research, and recent activities.
 
 <figure>
   <div class="compare">
@@ -84,7 +84,7 @@ I rebuilt the home page around what the lab makes. Video of players opens the pa
     />
     <input type="range" min="0" max="100" step="0.1" value="50" aria-label="Divider between the old home page, left, and the new one, right" />
   </div>
-  <figcaption>Before and after: drag the handle to move between the old home page, on the left, and the new one, on the right.</figcaption>
+  <figcaption>Before and after: the old homepage on the left and the redesigned homepage on the right.</figcaption>
 </figure>
 
 <figure>
@@ -106,7 +106,7 @@ I rebuilt the home page around what the lab makes. Video of players opens the pa
       decoding="async"
     />
   </div>
-  <figcaption>Featured work, just below the opening video, and the opening on a phone.</figcaption>
+  <figcaption>Featured work below the opening video, alongside the homepage on a phone.</figcaption>
 </figure>
 
 <figure>
@@ -118,28 +118,29 @@ I rebuilt the home page around what the lab makes. Video of players opens the pa
     loading="lazy"
     decoding="async"
   />
-  <figcaption>The Games page gives each game an entry with its genre, platform, and awards.</figcaption>
+  <figcaption>The Games page gives each entry a consistent format, including its genre, platform, description, and awards.</figcaption>
 </figure>
 
-## Collecting the team's past work
+## Make the lab’s work easier to find
 
-The old site showed only part of the team's work. I gathered every team member's public work related to the lab, going back to 2008, from papers, talks, and press coverage to games, awards, and grants, into one list of 95 resources that the team can maintain. I chose the 90 that went on the site and added them in batches, checking each batch on the page before the next. Where the old site already described a paper or article, I kept its text word for word, so the team's own descriptions stayed with each entry.
+The old site showed only part of the team’s work. I gathered its public work related to the lab, going back to 2008, and brought together research papers, talks, press coverage, games, awards, and grants. I compiled 95 resources and selected 90 for the new site.
 
-I checked links, dates, and author lists against Crossref, OpenAlex, and arXiv with scripts, and looked up by hand the dates those sources could not give. The old site had copied three news stories in full. In the Media now links to the originals.
+<div class="stat-strip">
+  <div class="stat-strip__cell">
+    <p class="stat-strip__value">95</p>
+    <p class="stat-strip__label">Resources collected</p>
+    <p class="stat-strip__note">Public work gathered from 2008 onward.</p>
+  </div>
+  <div class="stat-strip__cell">
+    <p class="stat-strip__value">90</p>
+    <p class="stat-strip__label">Selected for the site</p>
+    <p class="stat-strip__note">Resources prepared for publication.</p>
+  </div>
+</div>
 
-I rebuilt the navigation around that list, from five items to seven tabs and 17 pages, and gave every research entry one format: a title linked to its source or DOI and matching the DOI record, the venue, the type, and the authors, with team members in bold.
+I expanded the navigation from five items to seven tabs and 17 pages. Games and News became separate destinations, while the Research section grouped materials into projects, reports, guides, papers, articles, and related publications. Research pages are organized by year, with recent key papers marked as Featured.
 
-<figure>
-  <img
-    src="/media/games-for-life/ia-before-after.webp"
-    alt="Two columns. Old site, five items: Home, Publications, Our Team, Get Connected!, and Contact Us, each with an arrow to its new tab. New site, seven tabs and 17 pages: Home; Games, new, one page for digital and board games; Research, with Projects, Papers, Reports, Articles, Guides, Related Papers, and the 2025 report; News, new, with Updates &amp; Events, In the Media, and Talks &amp; Videos; Team, with Team, Affiliates and Partners, and Our Imperative; Get involved; and Contact."
-    width="1872"
-    height="860"
-    loading="lazy"
-    decoding="async"
-  />
-  <figcaption>Each old item became one of the seven new tabs, and Games and News are new. Research pages are grouped by year, with recent key papers marked Featured.</figcaption>
-</figure>
+Each research entry follows a consistent format: a title linked to its source or DOI, the publication venue, resource type, and authors, with Games for Life team members highlighted in bold.
 
 <figure>
   <div class="compare">
@@ -161,19 +162,37 @@ I rebuilt the navigation around that list, from five items to seven tabs and 17 
     />
     <input type="range" min="0" max="100" step="0.1" value="50" aria-label="Divider between the old Publications page, left, and the new Papers page, right" />
   </div>
-  <figcaption>Before and after: drag the handle to move between the old Publications page, on the left, and the new Papers page, on the right.</figcaption>
+  <figcaption>Before and after: the old Publications page on the left and the new Research section on the right.</figcaption>
 </figure>
 
-## Designing for the people the lab studies
+<figure>
+  <img
+    src="/media/games-for-life/ia-before-after.webp"
+    alt="Two columns. Old site, five items: Home, Publications, Our Team, Get Connected!, and Contact Us, each with an arrow to its new tab. New site, seven tabs and 17 pages: Home; Games, new, one page for digital and board games; Research, with Projects, Papers, Reports, Articles, Guides, Related Papers, and the 2025 report; News, new, with Updates &amp; Events, In the Media, and Talks &amp; Videos; Team, with Team, Affiliates and Partners, and Our Imperative; Get involved; and Contact."
+    width="1872"
+    height="860"
+    loading="lazy"
+    decoding="async"
+  />
+  <figcaption>The site grew from five navigation items to seven tabs and 17 pages. Games and News became new sections.</figcaption>
+</figure>
 
-I assumed many of the site's readers are older adults, like the players the lab works with, and set rules for every page before polishing any one of them:
+<details>
+<summary>How the resource list was built</summary>
 
-- Text at 18 px or larger, aiming for WCAG AA contrast
-- Links and controls at least 44 px tall
-- Focus rings for keyboard users only
-- A pause button on the hero video, which starts paused when a visitor's system asks for reduced motion
+I collected the team’s publicly available work in batches, checking each batch on the website before adding the next. I used scripts to check links, publication dates, and author lists against Crossref, OpenAlex, and arXiv, then verified dates manually where those sources had no record.
 
-I then checked 12 of the 17 pages against these rules on desktop and phone and fixed every miss.
+Where the old site already provided descriptions of papers or articles, I preserved the team’s wording. The old site had reproduced three news stories in full; the new In the Media section links directly to the original publications instead.
+
+</details>
+
+## Design for older players and readers
+
+Because the lab’s work centers on older players, I treated accessibility as a core design requirement rather than a final layer of polish. The site needed to be easy to read, navigate, and use across different devices and abilities.
+
+I set minimum text sizes of 18 px and aimed for WCAG AA color contrast. Navigation links and interactive controls are at least 44 px tall, with visible focus indicators for keyboard users. The homepage video includes a pause control and starts paused for visitors whose systems request reduced motion.
+
+I checked 12 of the 17 pages against these requirements on desktop and mobile, then fixed every issue found.
 
 <figure>
   <img
@@ -184,14 +203,16 @@ I then checked 12 of the 17 pages against these rules on desktop and phone and f
     loading="lazy"
     decoding="async"
   />
-  <figcaption>Close-ups from the live home page: a 44 px tab with its keyboard focus ring, 24 px introduction text, a 51 px button, and the 48 px pause button.</figcaption>
+  <figcaption>Close-ups from the live homepage showing navigation, text, button, and video controls.</figcaption>
 </figure>
 
-## The 2025 report, rebuilt for phones
+## Bring the 2025 report to the web
 
-The lab's 2025 industry report existed as a two-page-spread PDF, which is hard to read on a phone. I rebuilt it as a web page. The bar charts are now real tables that a script draws as bars, so screen readers and search engines get the numbers as text. Three charts had no printed values. I redrew them from the shapes in the PDF, so they look the same without adding numbers the report never gave.
+The lab’s 2025 industry report was available only as a downloadable PDF through Northeastern’s repository, limiting how easily people could reach its findings. The team wanted the research to reach a wider audience, so I brought the report directly to the lab’s website as a web publication. Visitors can now browse it online, including on phones, without downloading the full document.
 
-Before the rebuild, I ran an AI design-review tool over the earlier web version. It suggested several changes, and I kept three: key findings at the top in the report's own wording, a contents bar that marks the current section, and no table repeating a chart.
+I rebuilt the report as a web page, translating its layouts and charts for online reading. Three charts had no printed values, so I recreated their visual forms from the shapes in the PDF without inferring or adding numbers the report did not provide.
+
+I also used an AI design-review tool to critique an earlier web version. After evaluating its suggestions, I adopted three changes: placing key findings at the top in the report’s original wording, adding a contents bar that marks the current section, and removing tables that repeated information already shown in charts.
 
 <figure data-width="prose">
   <div class="media-pair" style="--pair-split: 1fr 1fr">
@@ -212,14 +233,23 @@ Before the rebuild, I ran an AI design-review tool over the earlier web version.
       decoding="async"
     />
   </div>
-  <figcaption>The report on a phone: its opening, left, and a bar chart drawn from a table, right. The data and wording are the team’s.</figcaption>
+  <figcaption>The report on a phone: its opening page on the left and a bar chart on the right.</figcaption>
 </figure>
 
-## Making the site easy to hand over
+<details>
+<summary>Making the charts work on the web</summary>
 
-The site had to outlast my contract. Early pages each carried their own copy of the styles and scripts, and one change had to be made 17 times. I moved all of it into two shared WordPress patterns: teammates now edit ordinary blocks, and one change to the style pattern reaches every page. Stored page content fell from 1,977 KB to 295 KB.
+The bar charts are built from HTML tables, with a script styling the table cells as bars. This keeps the underlying values available as text rather than turning the charts into images, making the data accessible to screen readers and available to search engines.
 
-I tested the merged version on all 17 pages at 17 screen widths, in every interaction state, on desktop and touch screens, and repeated six of the widths with reduced motion. The test found seven regressions, and I fixed all of them before launch.
+For three charts without printed numerical labels, I recreated the bars from their proportions in the original PDF. I preserved their visual appearance without estimating missing values or presenting inferred numbers as reported findings.
+
+</details>
+
+## Make the site easy to maintain
+
+The site needed to remain manageable after my role ended. Early in the build, each page carried its own copies of the styles and scripts, so a shared change had to be repeated across 17 pages. I consolidated them into two shared WordPress patterns: one for styles and one for scripts. Each page uses both, while teammates can continue editing ordinary content blocks. Stored page content fell from 1,977 KB to 295 KB.
+
+Before launch, I tested the site across page widths and interaction states, identifying seven regressions and fixing all of them. I also checked the live site against the staging version before switching over.
 
 <div class="media-pair" data-stack style="--pair-split: 1fr 0.896fr">
   <figure>
@@ -231,7 +261,7 @@ I tested the merged version on all 17 pages at 17 screen widths, in every intera
       loading="lazy"
       decoding="async"
     />
-    <figcaption>The styles and scripts moved out of every page into two shared patterns.</figcaption>
+    <figcaption>Styles and scripts moved from individual pages into two shared WordPress patterns.</figcaption>
   </figure>
   <figure>
     <img
@@ -242,8 +272,19 @@ I tested the merged version on all 17 pages at 17 screen widths, in every intera
       loading="lazy"
       decoding="async"
     />
-    <figcaption>The test covered 289 page and width pairs, each in five interaction states.</figcaption>
+    <figcaption>The test covered 289 page-and-width combinations, each across five interaction states.</figcaption>
   </figure>
 </div>
 
-I launched the new site on December 20, 2026. Before switching, I archived the old site. The two WordPress sites have no tool to copy pages between them, so I rebuilt the 17 pages and the two shared patterns on the live site one at a time. A logged-out comparison with the staging copy then matched element by element. I also wrote a handoff guide covering how the pages and patterns fit together, which IDs belong to which page, and what not to delete.
+I launched the new site on December 20, 2026. Because the two WordPress sites had no tool for copying pages between them, I archived the old site and rebuilt the 17 pages and two shared patterns on the live site. I compared the logged-out live pages with staging element by element and prepared a handover guide explaining how the pages and patterns fit together, which IDs belong to each page, and what not to delete.
+
+<details>
+<summary>Testing and launch</summary>
+
+The regression test covered all 17 pages at 17 screen widths, or 289 page-width combinations. Each was checked in five interaction states: default, hover, keyboard focus, press, and open menu. The tests covered desktop and touch screens, with six widths checked again under reduced-motion settings.
+
+The test identified seven regressions, all fixed before launch.
+
+The staging and live WordPress sites had no direct page-transfer tool. I therefore rebuilt each page and both shared patterns on the live site individually. Afterward, I compared the two versions while logged out, checking the pages element by element. The handover guide documents the shared patterns, page IDs, and elements that should not be deleted.
+
+</details>
