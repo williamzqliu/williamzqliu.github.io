@@ -224,12 +224,11 @@ const ARCHIVE_ORDER = [
   'dont-skip-this-major',
   'dui-invisible-bill',
   'witness',
+  // Moved from the main list in December 2026, when Common Ground took its
+  // place; placed after Witness by hand.
+  'comgrand',
   'emoease',
   'lumitex',
-  // Moved from the main list in December 2026, when Common Ground took its
-  // place. Placed by date: it ended in November 2023 and started earliest of
-  // the three that did.
-  'comgrand',
   'nightmare-of-moonglade',
 ];
 
