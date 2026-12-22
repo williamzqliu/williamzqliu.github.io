@@ -5,8 +5,9 @@ dates: Mar 2023 – Nov 2023
 blurb: A service design concept linking community activities, a mobile app, and a wearable ring for older adults.
 tags: [narrative]
 tracks: [design]
-category: interfaces-experiences
 published: true
+archive: true
+archiveLabel: "Service design"
 stack:
   - Figma
   - Balsamiq

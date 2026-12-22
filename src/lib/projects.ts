@@ -199,17 +199,22 @@ const MAIN_ORDER = [
   // The report half of the Games for Life work, split from the website case
   // study in December 2026; last of the selected projects, as on the home page.
   'games-for-life-report',
-  // First after the selected projects since it left the home page.
-  'barvision',
+  // First after the selected projects: closest of the rest to the product and
+  // data visualization roles the portfolio targets.
   'ai-ethics-network',
+  // Left the home page in December 2026; stays in the main list.
+  'barvision',
   'ripples-into-silence',
   'tod-boston',
+  // Added in December 2026: a tested service design kit, ahead of Suzhou. It
+  // takes the place of Comgrand, the other service design project, which
+  // moved to the archive at the same time.
+  'common-ground',
   // Moved up from the archive with its visual storytelling rewrite.
   'suzhou-classical-gardens',
   // Moved up from the archive to follow Suzhou in visual storytelling.
   'space-between',
   'whats-going-on-in-there',
-  'comgrand',
   'melovision',
 ];
 
@@ -221,6 +226,10 @@ const ARCHIVE_ORDER = [
   'witness',
   'emoease',
   'lumitex',
+  // Moved from the main list in December 2026, when Common Ground took its
+  // place. Placed by date: it ended in November 2023 and started earliest of
+  // the three that did.
+  'comgrand',
   'nightmare-of-moonglade',
 ];
 
