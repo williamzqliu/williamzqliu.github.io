@@ -110,8 +110,13 @@ import { MEDIA } from '../lib/media-queries.mjs';
     // Only the two faces the first screen renders in, not every font the
     // document will eventually ask for — and 600ms at the outside, because a
     // slow font request must not leave the homepage blank for most of a second
-    // before anything moves.
-    const heroFaces = ['500 1rem "Bricolage Grotesque"', '400 1rem "Instrument Sans"'];
+    // before anything moves. The families are read from the tokens, so the
+    // wait follows the fonts if tokens.css ever names different ones.
+    const tokens = getComputedStyle(document.documentElement);
+    const heroFaces = [
+      `500 1rem ${tokens.getPropertyValue('--font-display')}`,
+      `400 1rem ${tokens.getPropertyValue('--font-body')}`,
+    ];
     await Promise.race([
       Promise.all(heroFaces.map(face => document.fonts.load(face))).catch(() => {}),
       new Promise(resolve => setTimeout(resolve, 600)),

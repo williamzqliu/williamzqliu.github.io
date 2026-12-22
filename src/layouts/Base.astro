@@ -1,4 +1,24 @@
 ---
+// Three registers, one job each, served from this site rather than from
+// Google: no second origin to connect to before the first paint, and the files
+// are pinned in package-lock.json, so a face cannot change under the site.
+// Display  — Bricolage Grotesque: the character. Optical size and weight
+//            axes, so it is tuned per size rather than scaled. Wordmark, page
+//            titles, section headings. The width axis is not loaded; nothing
+//            sets font-stretch.
+// Body     — Instrument Sans: deliberately quiet. All reading, including
+//            project titles and the hero. Upright only: emphasis is the
+//            browser's oblique, as it was when Google served the same faces.
+// Mono     — IBM Plex Mono, 400 and 500: keywords, numbers, notation.
+// The family names these files declare are in tokens.css.
+import '@fontsource-variable/bricolage-grotesque/opsz.css';
+import '@fontsource-variable/instrument-sans/wght.css';
+import '@fontsource/ibm-plex-mono/400.css';
+import '@fontsource/ibm-plex-mono/500.css';
+// Every page sets its headings and its text in these two, so their Latin files
+// are fetched with the HTML instead of after the stylesheet has been read.
+import displayLatin from '@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-opsz-normal.woff2?url';
+import bodyLatin from '@fontsource-variable/instrument-sans/files/instrument-sans-latin-wght-normal.woff2?url';
 import '../styles/tokens.css';
 import '../styles/base.css';
 import { ClientRouter } from 'astro:transitions';
@@ -19,23 +39,6 @@ const { title, description, current = '/' } = Astro.props;
 // search results can tell the pages apart. The home page keeps the site's
 // name; its `title` prop stays the longer string used for og:title.
 const documentTitle = current === '/' ? HOME_TITLE : title;
-
-// Three registers, one job each.
-// Display  — Bricolage Grotesque: the character. Three axes (opsz 12-96,
-//            wdth 75-100, wght 200-800), so it can be tuned per size rather
-//            than scaled. Wordmark, page titles, section headings.
-//            The opsz range has to be exact: Google's css2 endpoint silently
-//            drops a family whose axis range does not match, and the page then
-//            falls back to system-ui with no error anywhere.
-// Body     — Instrument Sans: deliberately quiet. All reading, including
-//            project titles and the hero.
-// Mono     — IBM Plex Mono: keywords, numbers, notation. Nothing else.
-const fontsHref =
-  'https://fonts.googleapis.com/css2' +
-  '?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800' +
-  '&family=Instrument+Sans:wght@400..700' +
-  '&family=IBM+Plex+Mono:wght@400;500' +
-  '&display=swap';
 
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
@@ -110,9 +113,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href={fontsHref} />
+    <link rel="preload" href={displayLatin} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={bodyLatin} as="font" type="font/woff2" crossorigin />
 
     {/* Page transitions. Without it every nav click is a full
         document load, which re-runs the webfont swap: the fallback face paints
