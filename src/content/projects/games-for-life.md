@@ -102,7 +102,7 @@ I reorganized the homepage around what the team makes. A video of players now op
       aria-label="The home page on a phone, scrolling down: a swipe up from the opening video to Featured work, then a second one on to Latest news."
     ></video>
   </div>
-  <figcaption>Featured work below the opening video, alongside the homepage on a phone.</figcaption>
+  <figcaption>Featured work below the opening video<span data-phone-hidden>, alongside the homepage on a phone</span>.</figcaption>
 </figure>
 
 <figure>
