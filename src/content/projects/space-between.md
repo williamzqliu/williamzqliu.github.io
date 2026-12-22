@@ -51,10 +51,6 @@ credits:
     - group: Instagram posts
       people:
         - Carmen Quintos
-    - group: Photos
-      people:
-        - Zhuoqi Liu
-        - Haolan Zhang
     - group: Faculty guidance
       people:
         - Thomas Starr

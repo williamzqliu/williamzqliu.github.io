@@ -114,7 +114,9 @@ const liveLinks = links.filter((link) => link.href !== '#');
       <ul class="prow__links">
         {
           liveLinks.map((link) => {
-            const external = link.href.startsWith('http');
+            // Leaving the portfolio: another site, or a PDF, which opens in a new
+            // tab wherever it is (the case study head and its prose do the same).
+            const external = link.href.startsWith('http') || /\.pdf$/i.test(link.href);
             return (
               <li>
                 <a
